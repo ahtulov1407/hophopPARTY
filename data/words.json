@@ -1,0 +1,3602 @@
+[
+  {
+    "id": "F-E-001",
+    "text": "Кошка",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-002",
+    "text": "Собака",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-003",
+    "text": "Слон",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-004",
+    "text": "Обезьяна",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-005",
+    "text": "Заяц",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-006",
+    "text": "Медведь",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-007",
+    "text": "Пингвин",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-008",
+    "text": "Лягушка",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-009",
+    "text": "Курица",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-010",
+    "text": "Лошадь",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-011",
+    "text": "Самолёт",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-012",
+    "text": "Поезд",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-013",
+    "text": "Велосипед",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-014",
+    "text": "Автобус",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-015",
+    "text": "Корабль",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-016",
+    "text": "Зонтик",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-017",
+    "text": "Телефон",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-018",
+    "text": "Зубная щётка",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-019",
+    "text": "Ножницы",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-020",
+    "text": "Чайник",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-021",
+    "text": "Футболист",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-022",
+    "text": "Повар",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-023",
+    "text": "Врач",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-024",
+    "text": "Учитель",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-025",
+    "text": "Пожарный",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-026",
+    "text": "Рыбак",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-027",
+    "text": "Балерина",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-028",
+    "text": "Художник",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-029",
+    "text": "Снеговик",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-030",
+    "text": "Дед Мороз",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-031",
+    "text": "Буратино",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-032",
+    "text": "Колобок",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-033",
+    "text": "Гриб",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-034",
+    "text": "Арбуз",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-035",
+    "text": "Мороженое",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-036",
+    "text": "Гитара",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-037",
+    "text": "Барабан",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-038",
+    "text": "Пылесос",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-039",
+    "text": "Часы",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-040",
+    "text": "Бинокль",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-M-001",
+    "text": "Сонный медведь",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-002",
+    "text": "Танцующий пингвин",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-003",
+    "text": "Кот в сапогах",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-004",
+    "text": "Голодный волк",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-005",
+    "text": "Говорящий попугай",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-006",
+    "text": "Черепаха на прогулке",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-007",
+    "text": "Пчелиный улей",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-008",
+    "text": "Паук плетёт паутину",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-009",
+    "text": "Запуск воздушного змея",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-010",
+    "text": "Лепка снеговика",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-011",
+    "text": "Катание на коньках",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-012",
+    "text": "Прыжок с парашютом",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-013",
+    "text": "Полёт на воздушном шаре",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-014",
+    "text": "Поездка на американских горках",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-015",
+    "text": "Переход через реку",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-016",
+    "text": "Поиск сокровищ",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-017",
+    "text": "Сбор грибов",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-018",
+    "text": "Приготовление блинов",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-019",
+    "text": "Украшение ёлки",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-020",
+    "text": "Распаковка подарка",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-021",
+    "text": "Уборка комнаты",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-022",
+    "text": "Опоздание в школу",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-023",
+    "text": "Потерянный ключ",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-024",
+    "text": "Разбитая чашка",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-025",
+    "text": "Сломанный велосипед",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-026",
+    "text": "Лопнувший воздушный шар",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-027",
+    "text": "Солнечный ожог",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-028",
+    "text": "Укус комара",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-029",
+    "text": "Зубная боль",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-030",
+    "text": "Космонавт в невесомости",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-031",
+    "text": "Дирижёр оркестра",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-032",
+    "text": "Фокусник с кроликом",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-033",
+    "text": "Археолог на раскопках",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-034",
+    "text": "Садовник поливает цветы",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-035",
+    "text": "Робот на зарядке",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-036",
+    "text": "Золушка на балу",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-037",
+    "text": "Русалка на берегу",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-038",
+    "text": "Рыцарь в доспехах",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-039",
+    "text": "Пиратский корабль",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-040",
+    "text": "Волшебная палочка",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-H-001",
+    "text": "Машина времени",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-002",
+    "text": "Солнечное затмение",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-003",
+    "text": "Северное сияние",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-004",
+    "text": "Извержение вулкана",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-005",
+    "text": "Мираж в пустыне",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-006",
+    "text": "Подводное царство",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-007",
+    "text": "Падающая звезда",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-008",
+    "text": "Круговорот воды в природе",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-009",
+    "text": "Магнитное притяжение",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-010",
+    "text": "Оптическая иллюзия",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-011",
+    "text": "Эхо в горах",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-012",
+    "text": "Невидимая стена",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-013",
+    "text": "Зеркальное отражение",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-014",
+    "text": "Замедленная съёмка",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-015",
+    "text": "Обратный отсчёт",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-016",
+    "text": "Замкнутый круг",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-017",
+    "text": "Цепная реакция",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-018",
+    "text": "Эффект домино",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-019",
+    "text": "Сила привычки",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-020",
+    "text": "Богатое воображение",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-021",
+    "text": "Взаимопомощь",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-022",
+    "text": "Сила воли",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-023",
+    "text": "Любопытство",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-024",
+    "text": "Нетерпение",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-025",
+    "text": "Вдохновение",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-026",
+    "text": "Воспоминание",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-027",
+    "text": "Чувство юмора",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-028",
+    "text": "Хорошие манеры",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-029",
+    "text": "Неожиданное совпадение",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-030",
+    "text": "Приятный сюрприз",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-031",
+    "text": "Делать из мухи слона",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-032",
+    "text": "Витать в облаках",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-033",
+    "text": "Искать иголку в стоге сена",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-034",
+    "text": "Водить за нос",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-035",
+    "text": "Держать язык за зубами",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-036",
+    "text": "Считать ворон",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-037",
+    "text": "Ломать голову",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-038",
+    "text": "Как снег на голову",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-039",
+    "text": "Семь раз отмерь, один раз отрежь",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-040",
+    "text": "Тише едешь — дальше будешь",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-2-001",
+    "audience": "FRIENDS",
+    "text": "Спальный мешок",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-2-002",
+    "audience": "FRIENDS",
+    "text": "Пропущенный звонок",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-2-003",
+    "audience": "FRIENDS",
+    "text": "Складной стул",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-2-004",
+    "audience": "FRIENDS",
+    "text": "Потерянная вещь: зубная щётка",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-2-005",
+    "audience": "FRIENDS",
+    "text": "Горячая пицца",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-2-006",
+    "audience": "FRIENDS",
+    "text": "Кружка с трещиной",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-2-007",
+    "audience": "FRIENDS",
+    "text": "Селфи на ветру",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-2-008",
+    "audience": "FRIENDS",
+    "text": "Карта метро",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-2-009",
+    "audience": "FRIENDS",
+    "text": "Дырявый носок",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-2-010",
+    "audience": "FRIENDS",
+    "text": "Связка ключей",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-2-011",
+    "audience": "FRIENDS",
+    "text": "Походный фонарь",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-2-012",
+    "audience": "FRIENDS",
+    "text": "Крышка термоса",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-2-013",
+    "audience": "FRIENDS",
+    "text": "Роликовые коньки",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-2-014",
+    "audience": "FRIENDS",
+    "text": "Кусок торта",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-2-015",
+    "audience": "FRIENDS",
+    "text": "Воздушный змей",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-2-016",
+    "audience": "FRIENDS",
+    "text": "Открытка другу",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-2-017",
+    "audience": "FRIENDS",
+    "text": "Шахматный конь",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-2-018",
+    "audience": "FRIENDS",
+    "text": "Кнопка лифта",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-2-019",
+    "audience": "FRIENDS",
+    "text": "Общий зонт",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-2-020",
+    "audience": "FRIENDS",
+    "text": "Пляжный мяч",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-2-021",
+    "audience": "FRIENDS",
+    "text": "Багажная тележка",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-2-022",
+    "audience": "FRIENDS",
+    "text": "Липкая лента",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-2-023",
+    "audience": "FRIENDS",
+    "text": "Надувная подушка",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-2-024",
+    "audience": "FRIENDS",
+    "text": "Пачка салфеток",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-2-025",
+    "audience": "FRIENDS",
+    "text": "Пустой кошелёк",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-2-026",
+    "audience": "FRIENDS",
+    "text": "Огромный бутерброд",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-2-027",
+    "audience": "FRIENDS",
+    "text": "Мокрый кроссовок",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-2-028",
+    "audience": "FRIENDS",
+    "text": "Карабин рюкзака",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-2-029",
+    "audience": "FRIENDS",
+    "text": "Руль самоката",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-2-030",
+    "audience": "FRIENDS",
+    "text": "Застрявшая молния",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-2-031",
+    "audience": "FRIENDS",
+    "text": "Голодный турист",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-2-032",
+    "audience": "FRIENDS",
+    "text": "Очки для плавания",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-2-033",
+    "audience": "FRIENDS",
+    "text": "Ласты на суше",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-2-034",
+    "audience": "FRIENDS",
+    "text": "Громкий будильник",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-2-035",
+    "audience": "FRIENDS",
+    "text": "Забытый шарф",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-2-036",
+    "audience": "FRIENDS",
+    "text": "Сломанный каблук",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-2-037",
+    "audience": "FRIENDS",
+    "text": "Чужая кепка",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-2-038",
+    "audience": "FRIENDS",
+    "text": "Билет в кино",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-2-039",
+    "audience": "FRIENDS",
+    "text": "Плакат болельщика",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-2-040",
+    "audience": "FRIENDS",
+    "text": "Лыжная палка",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-2-041",
+    "audience": "FRIENDS",
+    "text": "Опоздание на электричку",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-2-042",
+    "audience": "FRIENDS",
+    "text": "Последнее место в автобусе",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-2-043",
+    "audience": "FRIENDS",
+    "text": "Шёпот в библиотеке",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-2-044",
+    "audience": "FRIENDS",
+    "text": "Короткая очередь к кассе",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-2-045",
+    "audience": "FRIENDS",
+    "text": "Видеозвонок с плохой связью",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-2-046",
+    "audience": "FRIENDS",
+    "text": "Сюрприз под пледом",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-2-047",
+    "audience": "FRIENDS",
+    "text": "Обмен сувенирами",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-2-048",
+    "audience": "FRIENDS",
+    "text": "Тайный Санта",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-2-049",
+    "audience": "FRIENDS",
+    "text": "Ремонт велосипеда",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-2-050",
+    "audience": "FRIENDS",
+    "text": "Ночёвка на полу",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-2-051",
+    "audience": "FRIENDS",
+    "text": "Фото на таймере",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-2-052",
+    "audience": "FRIENDS",
+    "text": "Первая примерка коньков",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-2-053",
+    "audience": "FRIENDS",
+    "text": "Пакет с пакетами",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-2-054",
+    "audience": "FRIENDS",
+    "text": "Сборка шкафа вдвоём",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-2-055",
+    "audience": "FRIENDS",
+    "text": "Дружеское пари",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-2-056",
+    "audience": "FRIENDS",
+    "text": "Очередь за автографом",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-2-057",
+    "audience": "FRIENDS",
+    "text": "Голосовое на бегу",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-2-058",
+    "audience": "FRIENDS",
+    "text": "Неловкое рукопожатие",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-2-059",
+    "audience": "FRIENDS",
+    "text": "Встреча на перроне",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-2-060",
+    "audience": "FRIENDS",
+    "text": "Поиск места на пляже",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-2-061",
+    "audience": "FRIENDS",
+    "text": "Отдых в гамаке",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-2-062",
+    "audience": "FRIENDS",
+    "text": "Побег от дождя",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-2-063",
+    "audience": "FRIENDS",
+    "text": "Распутывание проводов",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-2-064",
+    "audience": "FRIENDS",
+    "text": "Книга с чужой закладкой",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-2-065",
+    "audience": "FRIENDS",
+    "text": "Групповое фото с собакой",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-2-066",
+    "audience": "FRIENDS",
+    "text": "Пузырь из жвачки",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-2-067",
+    "audience": "FRIENDS",
+    "text": "Проверка микрофона",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-2-068",
+    "audience": "FRIENDS",
+    "text": "Ловля попкорна ртом",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-2-069",
+    "audience": "FRIENDS",
+    "text": "Перепутанные чемоданы",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-2-070",
+    "audience": "FRIENDS",
+    "text": "Марафон настольных игр",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-2-071",
+    "audience": "FRIENDS",
+    "text": "Записка на холодильнике",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-2-072",
+    "audience": "FRIENDS",
+    "text": "Прятки в супермаркете",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-2-073",
+    "audience": "FRIENDS",
+    "text": "Тост с забытым именем",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-2-074",
+    "audience": "FRIENDS",
+    "text": "Возвращение долга монетами",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-2-075",
+    "audience": "FRIENDS",
+    "text": "Подарок в десяти коробках",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-2-076",
+    "audience": "FRIENDS",
+    "text": "Список покупок на ладони",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-2-077",
+    "audience": "FRIENDS",
+    "text": "Костёр после дождя",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-2-078",
+    "audience": "FRIENDS",
+    "text": "Поворот не в ту сторону",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-2-079",
+    "audience": "FRIENDS",
+    "text": "Ужин при фонарике",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-2-080",
+    "audience": "FRIENDS",
+    "text": "Пятно на белой рубашке",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-2-081",
+    "audience": "FRIENDS",
+    "text": "Смех в самый неподходящий момент",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-2-082",
+    "audience": "FRIENDS",
+    "text": "Непрочитанное сообщение",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-2-083",
+    "audience": "FRIENDS",
+    "text": "Спор о правилах после проигрыша",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-2-084",
+    "audience": "FRIENDS",
+    "text": "Сомнение перед прыжком",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-2-085",
+    "audience": "FRIENDS",
+    "text": "Чужая шутка с опозданием",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-2-086",
+    "audience": "FRIENDS",
+    "text": "Коллективное алиби",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-2-087",
+    "audience": "FRIENDS",
+    "text": "Дежавю на вокзале",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-2-088",
+    "audience": "FRIENDS",
+    "text": "Попытка незаметно уйти",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-2-089",
+    "audience": "FRIENDS",
+    "text": "Случайный спойлер",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-2-090",
+    "audience": "FRIENDS",
+    "text": "Радость проигравшего спор",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-2-091",
+    "audience": "FRIENDS",
+    "text": "Скрытое соперничество",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-2-092",
+    "audience": "FRIENDS",
+    "text": "Узнавание по походке",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-2-093",
+    "audience": "FRIENDS",
+    "text": "Кивок без понимания",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-2-094",
+    "audience": "FRIENDS",
+    "text": "Переоценка своих сил",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-2-095",
+    "audience": "FRIENDS",
+    "text": "Встреча спустя десять лет",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-2-096",
+    "audience": "FRIENDS",
+    "text": "Разговор глазами",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-2-097",
+    "audience": "FRIENDS",
+    "text": "Победа новичка над чемпионом",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-2-098",
+    "audience": "FRIENDS",
+    "text": "Молчание после розыгрыша",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-2-099",
+    "audience": "FRIENDS",
+    "text": "Отложенное обещание",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-2-100",
+    "audience": "FRIENDS",
+    "text": "Договорённость без слов",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-2-101",
+    "audience": "FRIENDS",
+    "text": "Перепутанный адрес сюрприза",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-2-102",
+    "audience": "FRIENDS",
+    "text": "Угощение из вежливости",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-2-103",
+    "audience": "FRIENDS",
+    "text": "План побега с экскурсии",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-2-104",
+    "audience": "FRIENDS",
+    "text": "Репетиция случайной встречи",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-2-105",
+    "audience": "FRIENDS",
+    "text": "Преувеличенный восторг",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-2-106",
+    "audience": "FRIENDS",
+    "text": "Легенда о пропавшем торте",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-2-107",
+    "audience": "FRIENDS",
+    "text": "Зависть к удачному кадру",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-2-108",
+    "audience": "FRIENDS",
+    "text": "Честное признание в читерстве",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-2-109",
+    "audience": "FRIENDS",
+    "text": "Вежливый отказ от добавки",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-2-110",
+    "audience": "FRIENDS",
+    "text": "Попытка вспомнить прозвище",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-2-111",
+    "audience": "FRIENDS",
+    "text": "Секрет на всю компанию",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-2-112",
+    "audience": "FRIENDS",
+    "text": "Неудачный намёк",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-2-113",
+    "audience": "FRIENDS",
+    "text": "Шутка только для своих",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-2-114",
+    "audience": "FRIENDS",
+    "text": "Радость от отмены планов",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-2-115",
+    "audience": "FRIENDS",
+    "text": "Иллюзия короткого пути",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-2-116",
+    "audience": "FRIENDS",
+    "text": "Фальстарт в настольной игре",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-2-117",
+    "audience": "FRIENDS",
+    "text": "Заразительная зевота",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-2-118",
+    "audience": "FRIENDS",
+    "text": "Примирение без извинений",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-2-119",
+    "audience": "FRIENDS",
+    "text": "Ностальгия по первой поездке",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-2-120",
+    "audience": "FRIENDS",
+    "text": "Последнее слово в споре",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-3-001",
+    "audience": "PARTY",
+    "text": "Мыльный пузырь размером с голову",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-3-002",
+    "audience": "PARTY",
+    "text": "Зеркальный шар",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-3-003",
+    "audience": "PARTY",
+    "text": "Бумажная гирлянда",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-3-004",
+    "audience": "PARTY",
+    "text": "Сломанная хлопушка",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-3-005",
+    "audience": "PARTY",
+    "text": "Золотой микрофон",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-3-006",
+    "audience": "PARTY",
+    "text": "Светящийся браслет",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-3-007",
+    "audience": "PARTY",
+    "text": "Пустая сцена",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-3-008",
+    "audience": "PARTY",
+    "text": "Сапоги клоуна",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-3-009",
+    "audience": "PARTY",
+    "text": "Снежное конфетти",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-3-010",
+    "audience": "PARTY",
+    "text": "Машина тумана",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-3-011",
+    "audience": "PARTY",
+    "text": "Картонная корона",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-3-012",
+    "audience": "PARTY",
+    "text": "Парик ведущего",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-3-013",
+    "audience": "PARTY",
+    "text": "Костюм ананаса",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-3-014",
+    "audience": "PARTY",
+    "text": "Розовый прожектор",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-3-015",
+    "audience": "PARTY",
+    "text": "Летающий стаканчик",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-3-016",
+    "audience": "PARTY",
+    "text": "Маска енота",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-3-017",
+    "audience": "PARTY",
+    "text": "Гигантский бант",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-3-018",
+    "audience": "PARTY",
+    "text": "Шляпа фокусника",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-3-019",
+    "audience": "PARTY",
+    "text": "Праздничный колпак",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-3-020",
+    "audience": "PARTY",
+    "text": "Серпантин на люстре",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-3-021",
+    "audience": "PARTY",
+    "text": "Торт со свечами",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-3-022",
+    "audience": "PARTY",
+    "text": "Музыкальная шкатулка",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-3-023",
+    "audience": "PARTY",
+    "text": "Дверь гримёрки",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-3-024",
+    "audience": "PARTY",
+    "text": "Труба оркестра",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-3-025",
+    "audience": "PARTY",
+    "text": "Чёрный цилиндр",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-3-026",
+    "audience": "PARTY",
+    "text": "Красная дорожка",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-3-027",
+    "audience": "PARTY",
+    "text": "Пульт диджея",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-3-028",
+    "audience": "PARTY",
+    "text": "Бубен под столом",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-3-029",
+    "audience": "PARTY",
+    "text": "Трещотка фаната",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-3-030",
+    "audience": "PARTY",
+    "text": "Фотобудка",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-3-031",
+    "audience": "PARTY",
+    "text": "Золотой билет",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-3-032",
+    "audience": "PARTY",
+    "text": "Сценический занавес",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-3-033",
+    "audience": "PARTY",
+    "text": "Блестящий пиджак",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-3-034",
+    "audience": "PARTY",
+    "text": "Касса цирка",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-3-035",
+    "audience": "PARTY",
+    "text": "Афиша концерта",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-3-036",
+    "audience": "PARTY",
+    "text": "Лимонный фонтан",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-3-037",
+    "audience": "PARTY",
+    "text": "Ковбойская шляпа",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-3-038",
+    "audience": "PARTY",
+    "text": "Крылья бабочки",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-3-039",
+    "audience": "PARTY",
+    "text": "Флаг фестиваля",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-3-040",
+    "audience": "PARTY",
+    "text": "Резиновая курица",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-3-041",
+    "audience": "PARTY",
+    "text": "Танец с невидимым партнёром",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-3-042",
+    "audience": "PARTY",
+    "text": "Сальто в замедленной съёмке",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-3-043",
+    "audience": "PARTY",
+    "text": "Дирижёр без оркестра",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-3-044",
+    "audience": "PARTY",
+    "text": "Фокус с исчезнувшей монетой",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-3-045",
+    "audience": "PARTY",
+    "text": "Припев на одной ноте",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-3-046",
+    "audience": "PARTY",
+    "text": "Караоке без экрана",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-3-047",
+    "audience": "PARTY",
+    "text": "Жонглёр на собеседовании",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-3-048",
+    "audience": "PARTY",
+    "text": "Подмена торта макетом",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-3-049",
+    "audience": "PARTY",
+    "text": "Занавес зацепился за пиджак",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-3-050",
+    "audience": "PARTY",
+    "text": "Конкурс двойников",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-3-051",
+    "audience": "PARTY",
+    "text": "Репетиция поклона",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-3-052",
+    "audience": "PARTY",
+    "text": "Танго на льду",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-3-053",
+    "audience": "PARTY",
+    "text": "Праздник в лифте",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-3-054",
+    "audience": "PARTY",
+    "text": "Ведущий потерял сценарий",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-3-055",
+    "audience": "PARTY",
+    "text": "Звукарь уснул за пультом",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-3-056",
+    "audience": "PARTY",
+    "text": "Очередь к фотобудке",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-3-057",
+    "audience": "PARTY",
+    "text": "Маскарад на коньках",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-3-058",
+    "audience": "PARTY",
+    "text": "Танец робота под вальс",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-3-059",
+    "audience": "PARTY",
+    "text": "Парад воздушных шаров",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-3-060",
+    "audience": "PARTY",
+    "text": "Приз в закрытой коробке",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-3-061",
+    "audience": "PARTY",
+    "text": "Песня с полным ртом",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-3-062",
+    "audience": "PARTY",
+    "text": "Акробат ищет равновесие",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-3-063",
+    "audience": "PARTY",
+    "text": "Флешмоб в очереди",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-3-064",
+    "audience": "PARTY",
+    "text": "Открытие фестиваля тишины",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-3-065",
+    "audience": "PARTY",
+    "text": "Гримёр перепутал брови",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-3-066",
+    "audience": "PARTY",
+    "text": "Костюм на два размера больше",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-3-067",
+    "audience": "PARTY",
+    "text": "Тайная подача торта",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-3-068",
+    "audience": "PARTY",
+    "text": "Укрощение микрофонной стойки",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-3-069",
+    "audience": "PARTY",
+    "text": "Вальс с метлой",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-3-070",
+    "audience": "PARTY",
+    "text": "Дождь из блёсток",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-3-071",
+    "audience": "PARTY",
+    "text": "Аплодисменты в варежках",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-3-072",
+    "audience": "PARTY",
+    "text": "Стоп-кадр на танцполе",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-3-073",
+    "audience": "PARTY",
+    "text": "Тамада застрял в декорации",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-3-074",
+    "audience": "PARTY",
+    "text": "Внезапная смена темпа",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-3-075",
+    "audience": "PARTY",
+    "text": "Примерка огромных крыльев",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-3-076",
+    "audience": "PARTY",
+    "text": "Потерянная вещь: обратный отсчёт",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-3-077",
+    "audience": "PARTY",
+    "text": "Ведущий на ходулях",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-3-078",
+    "audience": "PARTY",
+    "text": "Прожектор ищет солиста",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-3-079",
+    "audience": "PARTY",
+    "text": "Воздушная гитара",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-3-080",
+    "audience": "PARTY",
+    "text": "Салют из мыльных пузырей",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-3-081",
+    "audience": "PARTY",
+    "text": "Тишина после фанфар",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-3-082",
+    "audience": "PARTY",
+    "text": "Генеральная репетиция хаоса",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-3-083",
+    "audience": "PARTY",
+    "text": "Незаслуженные овации",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-3-084",
+    "audience": "PARTY",
+    "text": "Гримаса под маской",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-3-085",
+    "audience": "PARTY",
+    "text": "Ожидание выхода на бис",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-3-086",
+    "audience": "PARTY",
+    "text": "Триумф дублёра",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-3-087",
+    "audience": "PARTY",
+    "text": "Внезапная потеря ритма",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-3-088",
+    "audience": "PARTY",
+    "text": "Поздравление до объявления победителя",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-3-089",
+    "audience": "PARTY",
+    "text": "Кастинг на роль зрителя",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-3-090",
+    "audience": "PARTY",
+    "text": "Обман зрения на сцене",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-3-091",
+    "audience": "PARTY",
+    "text": "Скрытая паника режиссёра",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-3-092",
+    "audience": "PARTY",
+    "text": "Спор с собственным эхом",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-3-093",
+    "audience": "PARTY",
+    "text": "Пародия на пародию",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-3-094",
+    "audience": "PARTY",
+    "text": "Фокусник раскрыл чужой фокус",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-3-095",
+    "audience": "PARTY",
+    "text": "Импровизация по инструкции",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-3-096",
+    "audience": "PARTY",
+    "text": "Танцевальный батл теней",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-3-097",
+    "audience": "PARTY",
+    "text": "Пропавший последний аккорд",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-3-098",
+    "audience": "PARTY",
+    "text": "Беззвучная дискотека",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-3-099",
+    "audience": "PARTY",
+    "text": "Убегающий луч софита",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-3-100",
+    "audience": "PARTY",
+    "text": "Невидимый антракт",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-3-101",
+    "audience": "PARTY",
+    "text": "Сбой фонограммы на высокой ноте",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-3-102",
+    "audience": "PARTY",
+    "text": "Попытка изобразить вчерашний хит",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-3-103",
+    "audience": "PARTY",
+    "text": "Кульминация без финала",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-3-104",
+    "audience": "PARTY",
+    "text": "Ложная тревога за кулисами",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-3-105",
+    "audience": "PARTY",
+    "text": "Массовка в одиночестве",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-3-106",
+    "audience": "PARTY",
+    "text": "Перепутанные роли",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-3-107",
+    "audience": "PARTY",
+    "text": "Праздник собственной скромности",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-3-108",
+    "audience": "PARTY",
+    "text": "Церемония вручения пустого конверта",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-3-109",
+    "audience": "PARTY",
+    "text": "Режиссёр играет режиссёра",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-3-110",
+    "audience": "PARTY",
+    "text": "Буря в стакане конфетти",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-3-111",
+    "audience": "PARTY",
+    "text": "Комик забыл концовку",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-3-112",
+    "audience": "PARTY",
+    "text": "Телесуфлёр убежал вперёд",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-3-113",
+    "audience": "PARTY",
+    "text": "Последний зритель первого ряда",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-3-114",
+    "audience": "PARTY",
+    "text": "Репетиция внезапного появления",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-3-115",
+    "audience": "PARTY",
+    "text": "Синхронный танец вразнобой",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-3-116",
+    "audience": "PARTY",
+    "text": "Конферансье спорит с диктором",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-3-117",
+    "audience": "PARTY",
+    "text": "Премьера несуществующего фильма",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-3-118",
+    "audience": "PARTY",
+    "text": "Розыгрыш организатора розыгрыша",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-3-119",
+    "audience": "PARTY",
+    "text": "Поклон до начала спектакля",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-3-120",
+    "audience": "PARTY",
+    "text": "Битва за последнюю паузу",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-4-001",
+    "audience": "18+",
+    "text": "Сиськи",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-4-002",
+    "audience": "18+",
+    "text": "Жопа",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-4-003",
+    "audience": "18+",
+    "text": "Стояк",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-4-004",
+    "audience": "18+",
+    "text": "Оргазм",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-4-005",
+    "audience": "18+",
+    "text": "Мастурбация",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-4-006",
+    "audience": "18+",
+    "text": "Минет",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-4-007",
+    "audience": "18+",
+    "text": "Куни",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-4-008",
+    "audience": "18+",
+    "text": "Анал",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-4-009",
+    "audience": "18+",
+    "text": "69",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-4-010",
+    "audience": "18+",
+    "text": "Дрочка",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-4-011",
+    "audience": "18+",
+    "text": "Возбуждение",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-4-012",
+    "audience": "18+",
+    "text": "Импотенция",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-4-013",
+    "audience": "18+",
+    "text": "Преждевременная эякуляция",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-4-014",
+    "audience": "18+",
+    "text": "Вибратор",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-4-015",
+    "audience": "18+",
+    "text": "Дилдо",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-4-016",
+    "audience": "18+",
+    "text": "Презерватив",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-4-017",
+    "audience": "18+",
+    "text": "Смазка",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-4-018",
+    "audience": "18+",
+    "text": "Фетиш",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-4-019",
+    "audience": "18+",
+    "text": "БДСМ",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-4-020",
+    "audience": "18+",
+    "text": "Камасутра",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-4-021",
+    "audience": "18+",
+    "text": "Стриптиз",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-4-022",
+    "audience": "18+",
+    "text": "Оргия",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-4-023",
+    "audience": "18+",
+    "text": "Групповуха",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-4-024",
+    "audience": "18+",
+    "text": "Свингеры",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-4-025",
+    "audience": "18+",
+    "text": "Жених пишет валентинку",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-4-026",
+    "audience": "18+",
+    "text": "Жених роняет бокал",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-4-027",
+    "audience": "18+",
+    "text": "Жених рассыпает лепестки",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-4-028",
+    "audience": "18+",
+    "text": "Жених зажигает свечи",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-4-029",
+    "audience": "18+",
+    "text": "Гость пишет валентинку",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-4-030",
+    "audience": "18+",
+    "text": "Гость роняет бокал",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-4-031",
+    "audience": "18+",
+    "text": "Гость рассыпает лепестки",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-4-032",
+    "audience": "18+",
+    "text": "Гость зажигает свечи",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-4-033",
+    "audience": "18+",
+    "text": "Ревнивец пишет валентинку",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-4-034",
+    "audience": "18+",
+    "text": "Ревнивец роняет бокал",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-4-035",
+    "audience": "18+",
+    "text": "Ревнивец рассыпает лепестки",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-4-036",
+    "audience": "18+",
+    "text": "Ревнивец зажигает свечи",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-4-037",
+    "audience": "18+",
+    "text": "Сват пишет валентинку",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-4-038",
+    "audience": "18+",
+    "text": "Сват роняет бокал",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-4-039",
+    "audience": "18+",
+    "text": "Сват рассыпает лепестки",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-4-040",
+    "audience": "18+",
+    "text": "Сват зажигает свечи",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-4-041",
+    "audience": "18+",
+    "text": "Кавалер путает столики на свидании",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-4-042",
+    "audience": "18+",
+    "text": "Кавалер замечает след помады",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-4-043",
+    "audience": "18+",
+    "text": "Кавалер репетирует комплимент",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-4-044",
+    "audience": "18+",
+    "text": "Кавалер ловит такси на рассвете",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-4-045",
+    "audience": "18+",
+    "text": "Бармен путает столики на свидании",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-4-046",
+    "audience": "18+",
+    "text": "Бармен замечает след помады",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-4-047",
+    "audience": "18+",
+    "text": "Бармен репетирует комплимент",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-4-048",
+    "audience": "18+",
+    "text": "Бармен ловит такси на рассвете",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-4-049",
+    "audience": "18+",
+    "text": "Свидетель путает столики на свидании",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-4-050",
+    "audience": "18+",
+    "text": "Свидетель замечает след помады",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-4-051",
+    "audience": "18+",
+    "text": "Свидетель репетирует комплимент",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-4-052",
+    "audience": "18+",
+    "text": "Свидетель ловит такси на рассвете",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-4-053",
+    "audience": "18+",
+    "text": "Холостяк путает столики на свидании",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-4-054",
+    "audience": "18+",
+    "text": "Холостяк замечает след помады",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-4-055",
+    "audience": "18+",
+    "text": "Холостяк репетирует комплимент",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-4-056",
+    "audience": "18+",
+    "text": "Холостяк ловит такси на рассвете",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-4-057",
+    "audience": "18+",
+    "text": "Сваха путает столики на свидании",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-4-058",
+    "audience": "18+",
+    "text": "Сваха замечает след помады",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-4-059",
+    "audience": "18+",
+    "text": "Сваха репетирует комплимент",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-4-060",
+    "audience": "18+",
+    "text": "Сваха ловит такси на рассвете",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-4-061",
+    "audience": "18+",
+    "text": "Ухажёр путает столики на свидании",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-4-062",
+    "audience": "18+",
+    "text": "Ухажёр замечает след помады",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-4-063",
+    "audience": "18+",
+    "text": "Ухажёр репетирует комплимент",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-4-064",
+    "audience": "18+",
+    "text": "Ухажёр ловит такси на рассвете",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-4-065",
+    "audience": "18+",
+    "text": "Жених путает столики на свидании",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-4-066",
+    "audience": "18+",
+    "text": "Жених замечает след помады",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-4-067",
+    "audience": "18+",
+    "text": "Жених репетирует комплимент",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-4-068",
+    "audience": "18+",
+    "text": "Жених ловит такси на рассвете",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-4-069",
+    "audience": "18+",
+    "text": "Гость путает столики на свидании",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-4-070",
+    "audience": "18+",
+    "text": "Гость замечает след помады",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-4-071",
+    "audience": "18+",
+    "text": "Гость репетирует комплимент",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-4-072",
+    "audience": "18+",
+    "text": "Гость ловит такси на рассвете",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-4-073",
+    "audience": "18+",
+    "text": "Ревнивец путает столики на свидании",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-4-074",
+    "audience": "18+",
+    "text": "Ревнивец замечает след помады",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-4-075",
+    "audience": "18+",
+    "text": "Ревнивец репетирует комплимент",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-4-076",
+    "audience": "18+",
+    "text": "Ревнивец ловит такси на рассвете",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-4-077",
+    "audience": "18+",
+    "text": "Сват путает столики на свидании",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-4-078",
+    "audience": "18+",
+    "text": "Сват замечает след помады",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-4-079",
+    "audience": "18+",
+    "text": "Сват репетирует комплимент",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-4-080",
+    "audience": "18+",
+    "text": "Сват ловит такси на рассвете",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-4-081",
+    "audience": "18+",
+    "text": "Кавалер сочиняет алиби перед зеркалом",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-4-082",
+    "audience": "18+",
+    "text": "Кавалер узнаёт бывшую любовь в маске",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-4-083",
+    "audience": "18+",
+    "text": "Кавалер изображает взаимную симпатию",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-4-084",
+    "audience": "18+",
+    "text": "Кавалер отменяет свадьбу пантомимой",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-4-085",
+    "audience": "18+",
+    "text": "Бармен сочиняет алиби перед зеркалом",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-4-086",
+    "audience": "18+",
+    "text": "Бармен узнаёт бывшую любовь в маске",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-4-087",
+    "audience": "18+",
+    "text": "Бармен изображает взаимную симпатию",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-4-088",
+    "audience": "18+",
+    "text": "Бармен отменяет свадьбу пантомимой",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-4-089",
+    "audience": "18+",
+    "text": "Свидетель сочиняет алиби перед зеркалом",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-4-090",
+    "audience": "18+",
+    "text": "Свидетель узнаёт бывшую любовь в маске",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-4-091",
+    "audience": "18+",
+    "text": "Свидетель изображает взаимную симпатию",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-4-092",
+    "audience": "18+",
+    "text": "Свидетель отменяет свадьбу пантомимой",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-4-093",
+    "audience": "18+",
+    "text": "Холостяк сочиняет алиби перед зеркалом",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-4-094",
+    "audience": "18+",
+    "text": "Холостяк узнаёт бывшую любовь в маске",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-4-095",
+    "audience": "18+",
+    "text": "Холостяк изображает взаимную симпатию",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-4-096",
+    "audience": "18+",
+    "text": "Холостяк отменяет свадьбу пантомимой",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-4-097",
+    "audience": "18+",
+    "text": "Сваха сочиняет алиби перед зеркалом",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-4-098",
+    "audience": "18+",
+    "text": "Сваха узнаёт бывшую любовь в маске",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-4-099",
+    "audience": "18+",
+    "text": "Сваха изображает взаимную симпатию",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-4-100",
+    "audience": "18+",
+    "text": "Сваха отменяет свадьбу пантомимой",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-4-101",
+    "audience": "18+",
+    "text": "Ухажёр сочиняет алиби перед зеркалом",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-4-102",
+    "audience": "18+",
+    "text": "Ухажёр узнаёт бывшую любовь в маске",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-4-103",
+    "audience": "18+",
+    "text": "Ухажёр изображает взаимную симпатию",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-4-104",
+    "audience": "18+",
+    "text": "Ухажёр отменяет свадьбу пантомимой",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-4-105",
+    "audience": "18+",
+    "text": "Жених сочиняет алиби перед зеркалом",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-4-106",
+    "audience": "18+",
+    "text": "Жених узнаёт бывшую любовь в маске",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-4-107",
+    "audience": "18+",
+    "text": "Жених изображает взаимную симпатию",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-4-108",
+    "audience": "18+",
+    "text": "Жених отменяет свадьбу пантомимой",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-4-109",
+    "audience": "18+",
+    "text": "Гость сочиняет алиби перед зеркалом",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-4-110",
+    "audience": "18+",
+    "text": "Гость узнаёт бывшую любовь в маске",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-4-111",
+    "audience": "18+",
+    "text": "Гость изображает взаимную симпатию",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-4-112",
+    "audience": "18+",
+    "text": "Гость отменяет свадьбу пантомимой",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-4-113",
+    "audience": "18+",
+    "text": "Ревнивец сочиняет алиби перед зеркалом",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-4-114",
+    "audience": "18+",
+    "text": "Ревнивец узнаёт бывшую любовь в маске",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-4-115",
+    "audience": "18+",
+    "text": "Ревнивец изображает взаимную симпатию",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-4-116",
+    "audience": "18+",
+    "text": "Ревнивец отменяет свадьбу пантомимой",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-4-117",
+    "audience": "18+",
+    "text": "Сват сочиняет алиби перед зеркалом",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-4-118",
+    "audience": "18+",
+    "text": "Сват узнаёт бывшую любовь в маске",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-4-119",
+    "audience": "18+",
+    "text": "Сват изображает взаимную симпатию",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-4-120",
+    "audience": "18+",
+    "text": "Сват отменяет свадьбу пантомимой",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-5-001",
+    "audience": "UNDERGROUND",
+    "text": "Долбоёб",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-5-002",
+    "audience": "UNDERGROUND",
+    "text": "Распиздяй",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-5-003",
+    "audience": "UNDERGROUND",
+    "text": "Мудак",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-5-004",
+    "audience": "UNDERGROUND",
+    "text": "Пиздабол",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-5-005",
+    "audience": "UNDERGROUND",
+    "text": "Хуеплёт",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-5-006",
+    "audience": "UNDERGROUND",
+    "text": "Еблан",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-5-007",
+    "audience": "UNDERGROUND",
+    "text": "Гандон",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-5-008",
+    "audience": "UNDERGROUND",
+    "text": "Уёбок",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-5-009",
+    "audience": "UNDERGROUND",
+    "text": "Пиздец",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-5-010",
+    "audience": "UNDERGROUND",
+    "text": "Нахуй",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-5-011",
+    "audience": "UNDERGROUND",
+    "text": "Заебало",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-5-012",
+    "audience": "UNDERGROUND",
+    "text": "Охуевший",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-5-013",
+    "audience": "UNDERGROUND",
+    "text": "Распиздяйство",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-5-014",
+    "audience": "UNDERGROUND",
+    "text": "Похуизм",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-5-015",
+    "audience": "UNDERGROUND",
+    "text": "Дебилизм",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-5-016",
+    "audience": "UNDERGROUND",
+    "text": "Жополиз",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-5-017",
+    "audience": "UNDERGROUND",
+    "text": "Хитрожопость",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-5-018",
+    "audience": "UNDERGROUND",
+    "text": "Хуёвый начальник",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-5-019",
+    "audience": "UNDERGROUND",
+    "text": "Ебанутый сосед",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-5-020",
+    "audience": "UNDERGROUND",
+    "text": "Мозгоёбство",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-5-021",
+    "audience": "UNDERGROUND",
+    "text": "Лицемерие",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-5-022",
+    "audience": "UNDERGROUND",
+    "text": "Жадность",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-5-023",
+    "audience": "UNDERGROUND",
+    "text": "Зависть",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-5-024",
+    "audience": "UNDERGROUND",
+    "text": "Трусость",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-5-025",
+    "audience": "UNDERGROUND",
+    "text": "Шантаж",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-5-026",
+    "audience": "UNDERGROUND",
+    "text": "Двуличие",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-5-027",
+    "audience": "UNDERGROUND",
+    "text": "Расизм",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-5-028",
+    "audience": "UNDERGROUND",
+    "text": "Гомофобия",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-5-029",
+    "audience": "UNDERGROUND",
+    "text": "Мания величия",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-5-030",
+    "audience": "UNDERGROUND",
+    "text": "Моральное разложение",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-5-031",
+    "audience": "UNDERGROUND",
+    "text": "Продажная совесть",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-5-032",
+    "audience": "UNDERGROUND",
+    "text": "Самодурство",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-5-033",
+    "audience": "UNDERGROUND",
+    "text": "Двойные стандарты",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-5-034",
+    "audience": "UNDERGROUND",
+    "text": "Бомж",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-5-035",
+    "audience": "UNDERGROUND",
+    "text": "Алкаш",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-5-036",
+    "audience": "UNDERGROUND",
+    "text": "Наркоман",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-5-037",
+    "audience": "UNDERGROUND",
+    "text": "Притон",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-5-038",
+    "audience": "UNDERGROUND",
+    "text": "Бордель",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-5-039",
+    "audience": "UNDERGROUND",
+    "text": "Похмелье",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-5-040",
+    "audience": "UNDERGROUND",
+    "text": "Белая горячка",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "W-5-041",
+    "audience": "UNDERGROUND",
+    "text": "Доза",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-5-042",
+    "audience": "UNDERGROUND",
+    "text": "Передозировка",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-5-043",
+    "audience": "UNDERGROUND",
+    "text": "Помойка",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-5-044",
+    "audience": "UNDERGROUND",
+    "text": "Нищета",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-5-045",
+    "audience": "UNDERGROUND",
+    "text": "Коллектор",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-5-046",
+    "audience": "UNDERGROUND",
+    "text": "Микрозайм",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-5-047",
+    "audience": "UNDERGROUND",
+    "text": "Ломбард",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-5-048",
+    "audience": "UNDERGROUND",
+    "text": "Просрать зарплату",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-5-049",
+    "audience": "UNDERGROUND",
+    "text": "Деградация",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-5-050",
+    "audience": "UNDERGROUND",
+    "text": "Мошенник",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-5-051",
+    "audience": "UNDERGROUND",
+    "text": "Семейный дебош",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-5-052",
+    "audience": "UNDERGROUND",
+    "text": "Поддельный диплом",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-5-053",
+    "audience": "UNDERGROUND",
+    "text": "Палёная водка",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-5-054",
+    "audience": "UNDERGROUND",
+    "text": "Рэкет",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-5-055",
+    "audience": "UNDERGROUND",
+    "text": "Мёртвая шалава",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-5-056",
+    "audience": "UNDERGROUND",
+    "text": "Вымогательство",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-5-057",
+    "audience": "UNDERGROUND",
+    "text": "Аферист",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-5-058",
+    "audience": "UNDERGROUND",
+    "text": "Карманник",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-5-059",
+    "audience": "UNDERGROUND",
+    "text": "Угонщик",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-5-060",
+    "audience": "UNDERGROUND",
+    "text": "Вор в законе",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-5-061",
+    "audience": "UNDERGROUND",
+    "text": "Тюремная баланда",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-5-062",
+    "audience": "UNDERGROUND",
+    "text": "Подельник",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-5-063",
+    "audience": "UNDERGROUND",
+    "text": "Алиби",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-5-064",
+    "audience": "UNDERGROUND",
+    "text": "Контрабанда",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-5-065",
+    "audience": "UNDERGROUND",
+    "text": "Чёрный рынок",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-5-066",
+    "audience": "UNDERGROUND",
+    "text": "Финансовая пирамида",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-5-067",
+    "audience": "UNDERGROUND",
+    "text": "Подставное лицо",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-5-068",
+    "audience": "UNDERGROUND",
+    "text": "Отмывание денег",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-5-069",
+    "audience": "UNDERGROUND",
+    "text": "Продажный адвокат",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-5-070",
+    "audience": "UNDERGROUND",
+    "text": "Фальшивомонетчик",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-5-071",
+    "audience": "UNDERGROUND",
+    "text": "Побег из тюрьмы",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-5-072",
+    "audience": "UNDERGROUND",
+    "text": "Торговля органами",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-5-073",
+    "audience": "UNDERGROUND",
+    "text": "Каннибализм",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-5-074",
+    "audience": "UNDERGROUND",
+    "text": "Некрофилия",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-5-075",
+    "audience": "UNDERGROUND",
+    "text": "Откат",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-5-076",
+    "audience": "UNDERGROUND",
+    "text": "Распил бюджета",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-5-077",
+    "audience": "UNDERGROUND",
+    "text": "Взятка",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-5-078",
+    "audience": "UNDERGROUND",
+    "text": "Кумовство",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-5-079",
+    "audience": "UNDERGROUND",
+    "text": "Казнокрадство",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-5-080",
+    "audience": "UNDERGROUND",
+    "text": "Коррупция",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "W-5-081",
+    "audience": "UNDERGROUND",
+    "text": "Продажный чиновник",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-5-082",
+    "audience": "UNDERGROUND",
+    "text": "Показуха",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-5-083",
+    "audience": "UNDERGROUND",
+    "text": "Бюрократия",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-5-084",
+    "audience": "UNDERGROUND",
+    "text": "Доносы",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-5-085",
+    "audience": "UNDERGROUND",
+    "text": "Культ личности",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-5-086",
+    "audience": "UNDERGROUND",
+    "text": "Пропаганда",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-5-087",
+    "audience": "UNDERGROUND",
+    "text": "Принудительный энтузиазм",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-5-088",
+    "audience": "UNDERGROUND",
+    "text": "Диктатор",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-5-089",
+    "audience": "UNDERGROUND",
+    "text": "Государственный переворот",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-5-090",
+    "audience": "UNDERGROUND",
+    "text": "Фиктивные выборы",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-5-091",
+    "audience": "UNDERGROUND",
+    "text": "Политическая проститутка",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-5-092",
+    "audience": "UNDERGROUND",
+    "text": "Борьба с коррупцией за взятку",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-5-093",
+    "audience": "UNDERGROUND",
+    "text": "Налог на воздух",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-5-094",
+    "audience": "UNDERGROUND",
+    "text": "Депутатская неприкосновенность",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-5-095",
+    "audience": "UNDERGROUND",
+    "text": "Министерство бесполезных дел",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-5-096",
+    "audience": "UNDERGROUND",
+    "text": "Дембель",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-5-097",
+    "audience": "UNDERGROUND",
+    "text": "Залёт",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-5-098",
+    "audience": "UNDERGROUND",
+    "text": "Рапорт на посрать",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-5-099",
+    "audience": "UNDERGROUND",
+    "text": "Казарма",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-5-100",
+    "audience": "UNDERGROUND",
+    "text": "Тревожный чемодан",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-5-101",
+    "audience": "UNDERGROUND",
+    "text": "Копать отсюда и до обеда",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-5-102",
+    "audience": "UNDERGROUND",
+    "text": "Армейский долбоебизм",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-5-103",
+    "audience": "UNDERGROUND",
+    "text": "Дежурный по пиздецу",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-5-104",
+    "audience": "UNDERGROUND",
+    "text": "Квадратный сугроб",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-5-105",
+    "audience": "UNDERGROUND",
+    "text": "Пьяный командир",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-5-106",
+    "audience": "UNDERGROUND",
+    "text": "Проёбанный автомат",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-5-107",
+    "audience": "UNDERGROUND",
+    "text": "Круглое носить, квадратное катать",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-5-108",
+    "audience": "UNDERGROUND",
+    "text": "Строевой смотр трусов",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-5-109",
+    "audience": "UNDERGROUND",
+    "text": "Рапорт на рапорт",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-5-110",
+    "audience": "UNDERGROUND",
+    "text": "Внезапная проверка",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-5-111",
+    "audience": "UNDERGROUND",
+    "text": "Борьба с личным составом",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-5-112",
+    "audience": "UNDERGROUND",
+    "text": "Труп",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-5-113",
+    "audience": "UNDERGROUND",
+    "text": "Крематорий",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-5-114",
+    "audience": "UNDERGROUND",
+    "text": "Покойник",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-5-115",
+    "audience": "UNDERGROUND",
+    "text": "Поминки",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-5-116",
+    "audience": "UNDERGROUND",
+    "text": "Вскрытие",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-5-117",
+    "audience": "UNDERGROUND",
+    "text": "Завещание",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-5-118",
+    "audience": "UNDERGROUND",
+    "text": "Реинкарнация",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-5-119",
+    "audience": "UNDERGROUND",
+    "text": "Патологоанатом",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "W-5-120",
+    "audience": "UNDERGROUND",
+    "text": "Весёлые поминки",
+    "difficulty": "HARD"
+  }
+]

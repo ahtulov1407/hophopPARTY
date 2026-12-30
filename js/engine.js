@@ -1,0 +1,168 @@
+export const titles={1:'Крокодил',2:'Фанты',3:'Ассоциации',4:'HopHopQuiz',5:'PARTY MIX',6:'BigHopParty',7:'HopHopRapBattle'}
+export const levels=['EASY','MEDIUM','HARD']
+export const cats=['FAMILY','FRIENDS','PARTY','18+','UNDERGROUND']
+export const shuffle=items=>{
+  const result=[...items]
+  for(let i=result.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[result[i],result[j]]=[result[j],result[i]]}
+  return result
+}
+export const norm=s=>String(s??'').trim().toLowerCase().replaceAll('ё','е').replace(/\s+/g,' ')
+export const reward=d=>(levels.indexOf(d)+1)*10
+export function estimates(values,answer,max){
+  const distances=values.map(x=>x===null?Infinity:Math.abs(x-answer))
+  const best=Math.min(...distances)
+  return distances.map(x=>Number.isFinite(x)&&x===best?max:0)
+}
+export function splitPoints(total,count,cursor){
+  const shares=Array(count).fill(Math.floor(total/count))
+  for(let i=0;i<total%count;i++)shares[(cursor+i)%count]++
+  return [shares,(cursor+total%count)%count]
+}
+export function rapScore(n,r,votes){return Math.min(n,r)+Math.min(n,votes.reduce((a,b)=>a+b,0))}
+export function draw(s,key,items){
+  if(!items.length)throw Error('Для выбранных условий нет карточек.')
+  let used=s.used[key]??=[]
+  let pool=items.filter(x=>!used.includes(x.id))
+  if(!pool.length){const ids=new Set(items.map(x=>x.id));s.used[key]=used=used.filter(id=>!ids.has(id));pool=items}
+  const picked=pool[Math.floor(Math.random()*pool.length)];used.push(picked.id);return picked
+}
+export function create(cfg,db){
+  const people=cfg.players.map((p,i)=>({...p,id:i}))
+  const ids=shuffle(people.map(p=>p.id))
+  const sides=cfg.team?[0,1].map(t=>ids.filter(i=>people[i].team===t)):ids.map(i=>[i])
+  const s={id:crypto.randomUUID(),cfg,people,sides,scores:sides.map(()=>0),contenders:sides.map((_,i)=>i),stageBag:[],used:{},rot:{},cursor:0,round:0,log:[],review:[],mc:{},beat:cfg.beat}
+  nextStage(s,db);return s
+}
+const baseGames=s=>s.cfg.team&&s.sides.every(m=>m.length>=2)?[1,2,3,4,7]:[1,2,3,4]
+function nextStage(s,db){
+  const game=s.cfg.game;s.round++
+  if(game===5||game===6){
+    if(!s.stageBag.length)s.stageBag=shuffle(baseGames(s))
+    s.game=s.stageBag.pop()
+  }else s.game=game
+  s.turn=0;s.phase='handoff';s.remaining=0;s.pending=null
+  s.order=shuffle(s.contenders)
+  if(s.game===4){
+    s.qtype=(game===5||s.tiebreak)?shuffle(['exact','estimation'])[0]:'exact'
+    s.qIndex=0;s.qSide=0;s.answers={};prepareQuiz(s,db)
+  }else{
+    if(s.game===7)s.order=Array.from({length:s.cfg.rapRounds||1},()=>[...s.order]).flat()
+    if(s.game===2&&s.cfg.team){
+      const size=Math.max(...s.order.map(t=>s.sides[t].length))
+      s.order=Array.from({length:size},()=>[...s.order]).flat()
+    }
+    prepareTurn(s)
+  }
+}
+function rotate(s,key,ids){
+  if(!s.rot[key]?.length)s.rot[key]=shuffle(ids)
+  return s.rot[key].pop()
+}
+function prepareTurn(s){
+  s.side=s.order[s.turn];const team=s.sides[s.side]
+  s.actor=rotate(s,s.game+'-'+s.side,team)
+  s.skips=0;s.draft='';s.card=null;s.phase='handoff'
+  s.remaining=1000*(s.game===7?120:s.cfg.time[s.game]);s.pending=null
+}
+function eligible(s,db,key,diff){
+  return db[key].filter(x=>s.cfg.cats.includes(x.audience)&&(!diff||diff==='MIXED'||x.difficulty===diff))
+}
+export function newCard(s,db){
+  const key=s.game===2?'forfeits':'words'
+  const members=s.cfg.team?s.sides[s.side]:s.people.map(p=>p.id)
+  const pool=eligible(s,db,key,s.cfg.difficulty).filter(x=>!x.minParticipants||x.minParticipants<=members.length)
+  s.card=draw(s,key,pool);s.pending=null
+  if(s.game===2){
+    let rest=shuffle(members.filter(i=>i!==s.actor))
+    s.cast=[s.actor,...rest.slice(0,s.card.type==='group'?Math.max(2,Math.floor(Math.random()*rest.length)+1):s.card.type==='duo'?1:0)]
+  }
+}
+export function block(s,db){s.block=Array.from({length:5},()=>draw(s,'rap_words',eligible(s,db,'rap_words')).text)}
+export function reveal(s,db){
+  if(s.phase!=='handoff')return
+  s.phase='play'
+  if(s.game===7)block(s,db)
+  else if(s.game!==4)newCard(s,db)
+}
+function award(s,side,n){if(s.cfg.ranked)s.scores[side]+=n}
+function playerSide(s,id){return s.sides.findIndex(t=>t.includes(id))}
+export function actionCard(s,db,action,id){
+  if(s.phase!=='play'||![1,2,3].includes(s.game))return
+  if(action==='skip'&&s.game!==2){if(s.skips===3)return;s.skips++}
+  else if(action==='fault'||action==='skip')award(s,s.game===2&&id!=null?playerSide(s,id):s.side,-10)
+  else if(action==='ok'){
+    if(s.game===2&&!s.cfg.team){
+      const [shares,next]=splitPoints(10,s.cast.length,s.cursor);s.cursor=next
+      ;[...s.cast].sort((a,b)=>a-b).forEach((v,i)=>award(s,playerSide(s,v),shares[i]))
+    }else{
+      if(!s.cfg.team&&(id==null||id===s.actor))return
+      award(s,s.side,10);if(!s.cfg.team)award(s,playerSide(s,id),10)
+    }
+  }else return
+  newCard(s,db)
+}
+function quizCount(s){return s.cfg.game===5||s.tiebreak?1:s.cfg.quiz[s.qtype].count}
+function prepareQuiz(s,db){
+  const exact=s.qtype==='exact',opts=s.cfg.quiz[s.qtype],key=exact?'quiz_exact':'quiz_estimation'
+  const topic=s.cfg.topics?.[s.qtype]
+  const pool=eligible(s,db,key,opts.diff).filter(x=>!topic||topic==='Все темы'||x.topic===topic)
+  if(s.qSide===0&&s.qIndex===0){
+    s.plan=Array.from({length:quizCount(s)},()=>opts.diff==='MIXED'?shuffle([...new Set(pool.map(x=>x.difficulty))])[0]:opts.diff)
+    s.quizFirst=s.cfg.team?[...s.order].sort((a,b)=>a-b):[...s.order]
+  }
+  s.side=(exact||s.qIndex%2===0?s.quizFirst:[...s.quizFirst].reverse())[s.qSide]
+  s.actor=null;s.phase='handoff';s.remaining=opts.seconds*1000;s.draft=''
+  if(exact||s.qSide===0)s.card=draw(s,key,pool.filter(x=>x.difficulty===s.plan[s.qIndex]))
+}
+export function quizAnswer(s,db,value,manual=false){
+  if(s.game!==4||!['play','judge'].includes(s.phase))return
+  const exact=s.qtype==='exact',c=s.card,max=reward(c.difficulty)
+  if(exact){
+    const correct=norm(value)!==''&&c.acceptedAnswers.some(x=>norm(x)===norm(value))
+    if(!correct&&!manual&&norm(value)&&s.phase==='play'){s.phase='judge';s.draft=value;return}
+    const points=manual||correct?max:0
+    award(s,s.side,points);s.review.push({q:c.question,a:c.acceptedAnswers[0],unit:'',entries:[[s.side,value,points]],why:c.explanation})
+    if(++s.qIndex===quizCount(s)){s.qIndex=0;s.qSide++}
+    if(s.qSide===s.order.length){
+      if(s.cfg.game===5||s.tiebreak)return finishStage(s)
+      s.qtype='estimation';s.qSide=0;s.answers={}
+    }
+  }else{
+    s.answers[s.side]=value
+    if(++s.qSide===s.order.length){
+      const vals=s.quizFirst.map(id=>s.answers[id]);const pts=estimates(vals,c.answer,max)
+      s.quizFirst.forEach((id,i)=>award(s,id,pts[i]))
+      s.review.push({q:c.question,a:c.answer,unit:c.unit,entries:s.quizFirst.map((id,i)=>[id,vals[i],pts[i]]),why:c.explanation})
+      s.answers={};s.qSide=0
+      if(++s.qIndex===quizCount(s))return finishStage(s)
+    }
+  }
+  prepareQuiz(s,db)
+}
+export function endTurn(s){
+  if(s.phase!=='play'&&s.phase!=='perform')return
+  if(++s.turn>=s.order.length)return finishStage(s)
+  prepareTurn(s)
+}
+export function timeout(s,db){
+  if(s.phase!=='play')return
+  if(s.game===7){s.phase='mcHandoff';return}
+  if(s.game===4)return quizAnswer(s,db,s.qtype==='exact'?'':null)
+  endTurn(s)
+}
+export function judgeRap(s,n,r,v){if(s.phase==='perform'){award(s,s.side,rapScore(n,r,v));endTurn(s)}}
+function finishStage(s){
+  s.log.push({game:s.game,scores:[...s.scores]});s.phase='table'
+}
+export function advance(s,db){
+  if(s.phase!=='table')return
+  const max=Math.max(...s.scores.filter((_,i)=>s.contenders.includes(i)))
+  const done=s.tiebreak|| (s.cfg.game===5?max>=s.cfg.goal:s.cfg.game===6?!s.stageBag.length:true)
+  if(done&&s.cfg.ranked){
+    const top=s.contenders.filter(i=>s.scores[i]===max)
+    if(top.length===1){s.phase='end';return}
+    s.contenders=top;s.tiebreak=true
+    if([5,6].includes(s.cfg.game))s.stageBag=[]
+  }else if(!s.cfg.ranked&&s.cfg.game!==5&&done){s.phase='end';return}
+  nextStage(s,db)
+}

@@ -1,0 +1,1602 @@
+[
+  {
+    "id": "FNT-1-001",
+    "audience": "FAMILY",
+    "text": "Покажи, как просыпается музейный экспонат «плюшевый ёж». В финале он замечает зрителя.",
+    "difficulty": "EASY",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-1-002",
+    "audience": "FAMILY",
+    "text": "Озвучь позывные радиостанции «будильник» в стиле колыбельной, а затем спортивной трансляции.",
+    "difficulty": "EASY",
+    "type": "creative",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-1-003",
+    "audience": "FAMILY",
+    "text": "Продавай вымышленную вещь «сахарница» как ведущий телемагазина, используя только вопросы.",
+    "difficulty": "EASY",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-1-004",
+    "audience": "FAMILY",
+    "text": "Один изображает объект «кактус», другой берёт у него интервью про тяжёлый понедельник.",
+    "difficulty": "EASY",
+    "type": "duo",
+    "minParticipants": 2
+  },
+  {
+    "id": "FNT-1-005",
+    "audience": "FAMILY",
+    "text": "Постройте живую машину, которая выпускает товар «чемодан». Каждый добавляет отдельное движение.",
+    "difficulty": "EASY",
+    "type": "group",
+    "minParticipants": 3
+  },
+  {
+    "id": "FNT-1-006",
+    "audience": "FAMILY",
+    "text": "Сыграй три возраста героя по имени «плюшевый ёж» за одну пантомиму.",
+    "difficulty": "EASY",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-1-007",
+    "audience": "FAMILY",
+    "text": "Сочини двустишие с названием «будильник» и прочитай его шёпотом спортивного комментатора.",
+    "difficulty": "EASY",
+    "type": "creative",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-1-008",
+    "audience": "FAMILY",
+    "text": "Покажите инструктаж по освоению устройства «сахарница» на придуманном языке с переводчиком.",
+    "difficulty": "EASY",
+    "type": "duo",
+    "minParticipants": 2
+  },
+  {
+    "id": "FNT-1-009",
+    "audience": "FAMILY",
+    "text": "Скажи «Это кактус» пятью интонациями от удивления до скуки.",
+    "difficulty": "EASY",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-1-010",
+    "audience": "FAMILY",
+    "text": "Изобразите семейный портрет для выставки «чемодан». По хлопку каждый меняет позу.",
+    "difficulty": "EASY",
+    "type": "group",
+    "minParticipants": 3
+  },
+  {
+    "id": "FNT-1-011",
+    "audience": "FAMILY",
+    "text": "Представь, что «плюшевый ёж» — пароль. Покажи трёх охранников, которые его услышали.",
+    "difficulty": "EASY",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-1-012",
+    "audience": "FAMILY",
+    "text": "Вы — дикторы прогноза погоды. У одного в студии солнечно, у второго с неба падает предмет «будильник».",
+    "difficulty": "EASY",
+    "type": "duo",
+    "minParticipants": 2
+  },
+  {
+    "id": "FNT-1-013",
+    "audience": "FAMILY",
+    "text": "Сделайте из голосов оркестр, который встречает объект «сахарница» торжественным маршем.",
+    "difficulty": "EASY",
+    "type": "group",
+    "minParticipants": 3
+  },
+  {
+    "id": "FNT-1-014",
+    "audience": "FAMILY",
+    "text": "Изобрази рекламную фотографию «кактус», затем её неудачный дубль.",
+    "difficulty": "EASY",
+    "type": "creative",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-1-015",
+    "audience": "FAMILY",
+    "text": "Сыграй человека, который ищет объект «чемодан» с помощью слишком оптимистичного навигатора.",
+    "difficulty": "MEDIUM",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-1-016",
+    "audience": "FAMILY",
+    "text": "Первый — музейный гид, второй — упрямый экспонат «плюшевый ёж». Закончите сцену обменом ролями.",
+    "difficulty": "MEDIUM",
+    "type": "duo",
+    "minParticipants": 2
+  },
+  {
+    "id": "FNT-1-017",
+    "audience": "FAMILY",
+    "text": "Озвучь заставку детектива «будильник исчезает в полдень» голосом сонного рассказчика.",
+    "difficulty": "MEDIUM",
+    "type": "creative",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-1-018",
+    "audience": "FAMILY",
+    "text": "Снимите воображаемый немой фильм «сахарница спасает город». В конце замрите на общем плане.",
+    "difficulty": "MEDIUM",
+    "type": "group",
+    "minParticipants": 3
+  },
+  {
+    "id": "FNT-1-019",
+    "audience": "FAMILY",
+    "text": "Проведи прямой репортаж о первом полёте предмета «кактус». Посадка должна удивить комментатора.",
+    "difficulty": "MEDIUM",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-1-020",
+    "audience": "FAMILY",
+    "text": "Спой вымышленный гимн клуба «чемодан» сначала как марш, затем как вальс.",
+    "difficulty": "MEDIUM",
+    "type": "creative",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-1-021",
+    "audience": "FAMILY",
+    "text": "Покажите спор двух дизайнеров о том, нужны ли крылья изделию «плюшевый ёж». Говорите по очереди.",
+    "difficulty": "MEDIUM",
+    "type": "duo",
+    "minParticipants": 2
+  },
+  {
+    "id": "FNT-1-022",
+    "audience": "FAMILY",
+    "text": "Проведи мастер-класс «Как правильно бояться предмета “будильник”», изображая храброго лектора.",
+    "difficulty": "MEDIUM",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-1-023",
+    "audience": "FAMILY",
+    "text": "Придумайте трёхзвучный сигнал тревоги для случая «пропал сахарница». Исполните его вместе.",
+    "difficulty": "MEDIUM",
+    "type": "group",
+    "minParticipants": 3
+  },
+  {
+    "id": "FNT-1-024",
+    "audience": "FAMILY",
+    "text": "Сыграй сборку изделия «кактус» по инструкции, которую держишь вверх ногами.",
+    "difficulty": "MEDIUM",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-1-025",
+    "audience": "FAMILY",
+    "text": "Покажите ток-шоу, в котором ведущий задаёт один короткий вопрос, а герой «чемодан» отвечает только жестами.",
+    "difficulty": "MEDIUM",
+    "type": "duo",
+    "minParticipants": 2
+  },
+  {
+    "id": "FNT-1-026",
+    "audience": "FAMILY",
+    "text": "Нарисуй пальцем в воздухе афишу «плюшевый ёж» и озвучь её как трейлер.",
+    "difficulty": "MEDIUM",
+    "type": "creative",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-1-027",
+    "audience": "FAMILY",
+    "text": "Произнеси благодарственную речь за награду «будильник». Поблагодари три неодушевлённых предмета.",
+    "difficulty": "MEDIUM",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-1-028",
+    "audience": "FAMILY",
+    "text": "Сыграйте очередь за последним экземпляром «сахарница». У каждого своя смешная причина спешить.",
+    "difficulty": "HARD",
+    "type": "group",
+    "minParticipants": 3
+  },
+  {
+    "id": "FNT-1-029",
+    "audience": "FAMILY",
+    "text": "Один изображает ускоренную запись доставки объекта «кактус», другой комментирует её в замедленном темпе.",
+    "difficulty": "HARD",
+    "type": "duo",
+    "minParticipants": 2
+  },
+  {
+    "id": "FNT-1-030",
+    "audience": "FAMILY",
+    "text": "Расскажи историю «чемодан потерялся» в трёх жанрах по одному предложению на жанр.",
+    "difficulty": "HARD",
+    "type": "creative",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-1-031",
+    "audience": "FAMILY",
+    "text": "Изобрази секретного агента, которому нужно незаметно пронести через сцену огромный предмет «плюшевый ёж».",
+    "difficulty": "HARD",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-1-032",
+    "audience": "FAMILY",
+    "text": "Сыграйте совет директоров театра «будильник». Каждый предлагает одно нелепое правило для зрителей.",
+    "difficulty": "HARD",
+    "type": "group",
+    "minParticipants": 3
+  },
+  {
+    "id": "FNT-1-033",
+    "audience": "FAMILY",
+    "text": "Разыграйте урок этикета для объекта «сахарница». Учитель уверен в себе, ученик понимает всё буквально.",
+    "difficulty": "HARD",
+    "type": "duo",
+    "minParticipants": 2
+  },
+  {
+    "id": "FNT-1-034",
+    "audience": "FAMILY",
+    "text": "Дай интервью от имени объекта «кактус». На каждую собственную реплику отвечай другим голосом.",
+    "difficulty": "HARD",
+    "type": "creative",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-1-035",
+    "audience": "FAMILY",
+    "text": "Расскажи экскурсию по воображаемому городу «чемодан», показывая рукой три совершенно разные достопримечательности.",
+    "difficulty": "HARD",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-1-036",
+    "audience": "FAMILY",
+    "text": "Сыграйте звуковую дорожку к фильму «плюшевый ёж в грозу». Назначьте голоса ветра, дождя и главного героя.",
+    "difficulty": "HARD",
+    "type": "group",
+    "minParticipants": 3
+  },
+  {
+    "id": "FNT-1-037",
+    "audience": "FAMILY",
+    "text": "Покажите спор двух реставраторов, нашедших артефакт «будильник». Один видит древность, другой — вчерашнюю покупку.",
+    "difficulty": "HARD",
+    "type": "duo",
+    "minParticipants": 2
+  },
+  {
+    "id": "FNT-1-038",
+    "audience": "FAMILY",
+    "text": "Сочини короткую сказку, где «сахарница» сначала злодей, потом герой, а в финале рассказчик.",
+    "difficulty": "HARD",
+    "type": "creative",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-1-039",
+    "audience": "FAMILY",
+    "text": "Изобрази вручение приза «кактус» самому себе, чередуя ведущего, лауреата и зрительный зал.",
+    "difficulty": "HARD",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-1-040",
+    "audience": "FAMILY",
+    "text": "Создайте живой трейлер спектакля «чемодан». Один задаёт ритм, остальные показывают начало, поворот и финал.",
+    "difficulty": "HARD",
+    "type": "group",
+    "minParticipants": 3
+  },
+  {
+    "id": "FNT-2-001",
+    "audience": "FRIENDS",
+    "text": "Покажи, как просыпается музейный экспонат «термос». В финале он замечает зрителя.",
+    "difficulty": "EASY",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-2-002",
+    "audience": "FRIENDS",
+    "text": "Озвучь позывные радиостанции «билет на поезд» в стиле колыбельной, а затем спортивной трансляции.",
+    "difficulty": "EASY",
+    "type": "creative",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-2-003",
+    "audience": "FRIENDS",
+    "text": "Продавай вымышленную вещь «плед» как ведущий телемагазина, используя только вопросы.",
+    "difficulty": "EASY",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-2-004",
+    "audience": "FRIENDS",
+    "text": "Один изображает объект «наушники», другой берёт у него интервью про тяжёлый понедельник.",
+    "difficulty": "EASY",
+    "type": "duo",
+    "minParticipants": 2
+  },
+  {
+    "id": "FNT-2-005",
+    "audience": "FRIENDS",
+    "text": "Постройте живую машину, которая выпускает товар «походный рюкзак». Каждый добавляет отдельное движение.",
+    "difficulty": "EASY",
+    "type": "group",
+    "minParticipants": 3
+  },
+  {
+    "id": "FNT-2-006",
+    "audience": "FRIENDS",
+    "text": "Сыграй три возраста героя по имени «термос» за одну пантомиму.",
+    "difficulty": "EASY",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-2-007",
+    "audience": "FRIENDS",
+    "text": "Сочини двустишие с названием «билет на поезд» и прочитай его шёпотом спортивного комментатора.",
+    "difficulty": "EASY",
+    "type": "creative",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-2-008",
+    "audience": "FRIENDS",
+    "text": "Покажите инструктаж по освоению устройства «плед» на придуманном языке с переводчиком.",
+    "difficulty": "EASY",
+    "type": "duo",
+    "minParticipants": 2
+  },
+  {
+    "id": "FNT-2-009",
+    "audience": "FRIENDS",
+    "text": "Скажи «Это наушники» пятью интонациями от удивления до скуки.",
+    "difficulty": "EASY",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-2-010",
+    "audience": "FRIENDS",
+    "text": "Изобразите семейный портрет для выставки «походный рюкзак». По хлопку каждый меняет позу.",
+    "difficulty": "EASY",
+    "type": "group",
+    "minParticipants": 3
+  },
+  {
+    "id": "FNT-2-011",
+    "audience": "FRIENDS",
+    "text": "Представь, что «термос» — пароль. Покажи трёх охранников, которые его услышали.",
+    "difficulty": "EASY",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-2-012",
+    "audience": "FRIENDS",
+    "text": "Вы — дикторы прогноза погоды. У одного в студии солнечно, у второго с неба падает предмет «билет на поезд».",
+    "difficulty": "EASY",
+    "type": "duo",
+    "minParticipants": 2
+  },
+  {
+    "id": "FNT-2-013",
+    "audience": "FRIENDS",
+    "text": "Сделайте из голосов оркестр, который встречает объект «плед» торжественным маршем.",
+    "difficulty": "EASY",
+    "type": "group",
+    "minParticipants": 3
+  },
+  {
+    "id": "FNT-2-014",
+    "audience": "FRIENDS",
+    "text": "Изобрази рекламную фотографию «наушники», затем её неудачный дубль.",
+    "difficulty": "EASY",
+    "type": "creative",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-2-015",
+    "audience": "FRIENDS",
+    "text": "Сыграй человека, который ищет объект «походный рюкзак» с помощью слишком оптимистичного навигатора.",
+    "difficulty": "MEDIUM",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-2-016",
+    "audience": "FRIENDS",
+    "text": "Первый — музейный гид, второй — упрямый экспонат «термос». Закончите сцену обменом ролями.",
+    "difficulty": "MEDIUM",
+    "type": "duo",
+    "minParticipants": 2
+  },
+  {
+    "id": "FNT-2-017",
+    "audience": "FRIENDS",
+    "text": "Озвучь заставку детектива «билет на поезд исчезает в полдень» голосом сонного рассказчика.",
+    "difficulty": "MEDIUM",
+    "type": "creative",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-2-018",
+    "audience": "FRIENDS",
+    "text": "Снимите воображаемый немой фильм «плед спасает город». В конце замрите на общем плане.",
+    "difficulty": "MEDIUM",
+    "type": "group",
+    "minParticipants": 3
+  },
+  {
+    "id": "FNT-2-019",
+    "audience": "FRIENDS",
+    "text": "Проведи прямой репортаж о первом полёте предмета «наушники». Посадка должна удивить комментатора.",
+    "difficulty": "MEDIUM",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-2-020",
+    "audience": "FRIENDS",
+    "text": "Спой вымышленный гимн клуба «походный рюкзак» сначала как марш, затем как вальс.",
+    "difficulty": "MEDIUM",
+    "type": "creative",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-2-021",
+    "audience": "FRIENDS",
+    "text": "Покажите спор двух дизайнеров о том, нужны ли крылья изделию «термос». Говорите по очереди.",
+    "difficulty": "MEDIUM",
+    "type": "duo",
+    "minParticipants": 2
+  },
+  {
+    "id": "FNT-2-022",
+    "audience": "FRIENDS",
+    "text": "Проведи мастер-класс «Как правильно бояться предмета “билет на поезд”», изображая храброго лектора.",
+    "difficulty": "MEDIUM",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-2-023",
+    "audience": "FRIENDS",
+    "text": "Придумайте трёхзвучный сигнал тревоги для случая «пропал плед». Исполните его вместе.",
+    "difficulty": "MEDIUM",
+    "type": "group",
+    "minParticipants": 3
+  },
+  {
+    "id": "FNT-2-024",
+    "audience": "FRIENDS",
+    "text": "Сыграй сборку изделия «наушники» по инструкции, которую держишь вверх ногами.",
+    "difficulty": "MEDIUM",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-2-025",
+    "audience": "FRIENDS",
+    "text": "Покажите ток-шоу, в котором ведущий задаёт один короткий вопрос, а герой «походный рюкзак» отвечает только жестами.",
+    "difficulty": "MEDIUM",
+    "type": "duo",
+    "minParticipants": 2
+  },
+  {
+    "id": "FNT-2-026",
+    "audience": "FRIENDS",
+    "text": "Нарисуй пальцем в воздухе афишу «термос» и озвучь её как трейлер.",
+    "difficulty": "MEDIUM",
+    "type": "creative",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-2-027",
+    "audience": "FRIENDS",
+    "text": "Произнеси благодарственную речь за награду «билет на поезд». Поблагодари три неодушевлённых предмета.",
+    "difficulty": "MEDIUM",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-2-028",
+    "audience": "FRIENDS",
+    "text": "Сыграйте очередь за последним экземпляром «плед». У каждого своя смешная причина спешить.",
+    "difficulty": "HARD",
+    "type": "group",
+    "minParticipants": 3
+  },
+  {
+    "id": "FNT-2-029",
+    "audience": "FRIENDS",
+    "text": "Один изображает ускоренную запись доставки объекта «наушники», другой комментирует её в замедленном темпе.",
+    "difficulty": "HARD",
+    "type": "duo",
+    "minParticipants": 2
+  },
+  {
+    "id": "FNT-2-030",
+    "audience": "FRIENDS",
+    "text": "Расскажи историю «походный рюкзак потерялся» в трёх жанрах по одному предложению на жанр.",
+    "difficulty": "HARD",
+    "type": "creative",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-2-031",
+    "audience": "FRIENDS",
+    "text": "Изобрази секретного агента, которому нужно незаметно пронести через сцену огромный предмет «термос».",
+    "difficulty": "HARD",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-2-032",
+    "audience": "FRIENDS",
+    "text": "Сыграйте совет директоров театра «билет на поезд». Каждый предлагает одно нелепое правило для зрителей.",
+    "difficulty": "HARD",
+    "type": "group",
+    "minParticipants": 3
+  },
+  {
+    "id": "FNT-2-033",
+    "audience": "FRIENDS",
+    "text": "Разыграйте урок этикета для объекта «плед». Учитель уверен в себе, ученик понимает всё буквально.",
+    "difficulty": "HARD",
+    "type": "duo",
+    "minParticipants": 2
+  },
+  {
+    "id": "FNT-2-034",
+    "audience": "FRIENDS",
+    "text": "Дай интервью от имени объекта «наушники». На каждую собственную реплику отвечай другим голосом.",
+    "difficulty": "HARD",
+    "type": "creative",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-2-035",
+    "audience": "FRIENDS",
+    "text": "Расскажи экскурсию по воображаемому городу «походный рюкзак», показывая рукой три совершенно разные достопримечательности.",
+    "difficulty": "HARD",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-2-036",
+    "audience": "FRIENDS",
+    "text": "Сыграйте звуковую дорожку к фильму «термос в грозу». Назначьте голоса ветра, дождя и главного героя.",
+    "difficulty": "HARD",
+    "type": "group",
+    "minParticipants": 3
+  },
+  {
+    "id": "FNT-2-037",
+    "audience": "FRIENDS",
+    "text": "Покажите спор двух реставраторов, нашедших артефакт «билет на поезд». Один видит древность, другой — вчерашнюю покупку.",
+    "difficulty": "HARD",
+    "type": "duo",
+    "minParticipants": 2
+  },
+  {
+    "id": "FNT-2-038",
+    "audience": "FRIENDS",
+    "text": "Сочини короткую сказку, где «плед» сначала злодей, потом герой, а в финале рассказчик.",
+    "difficulty": "HARD",
+    "type": "creative",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-2-039",
+    "audience": "FRIENDS",
+    "text": "Изобрази вручение приза «наушники» самому себе, чередуя ведущего, лауреата и зрительный зал.",
+    "difficulty": "HARD",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-2-040",
+    "audience": "FRIENDS",
+    "text": "Создайте живой трейлер спектакля «походный рюкзак». Один задаёт ритм, остальные показывают начало, поворот и финал.",
+    "difficulty": "HARD",
+    "type": "group",
+    "minParticipants": 3
+  },
+  {
+    "id": "FNT-3-001",
+    "audience": "PARTY",
+    "text": "Покажи, как просыпается музейный экспонат «серпантин». В финале он замечает зрителя.",
+    "difficulty": "EASY",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-3-002",
+    "audience": "PARTY",
+    "text": "Озвучь позывные радиостанции «зеркальный костюм» в стиле колыбельной, а затем спортивной трансляции.",
+    "difficulty": "EASY",
+    "type": "creative",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-3-003",
+    "audience": "PARTY",
+    "text": "Продавай вымышленную вещь «прожектор» как ведущий телемагазина, используя только вопросы.",
+    "difficulty": "EASY",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-3-004",
+    "audience": "PARTY",
+    "text": "Один изображает объект «диско-шар», другой берёт у него интервью про тяжёлый понедельник.",
+    "difficulty": "EASY",
+    "type": "duo",
+    "minParticipants": 2
+  },
+  {
+    "id": "FNT-3-005",
+    "audience": "PARTY",
+    "text": "Постройте живую машину, которая выпускает товар «микрофон». Каждый добавляет отдельное движение.",
+    "difficulty": "EASY",
+    "type": "group",
+    "minParticipants": 3
+  },
+  {
+    "id": "FNT-3-006",
+    "audience": "PARTY",
+    "text": "Сыграй три возраста героя по имени «серпантин» за одну пантомиму.",
+    "difficulty": "EASY",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-3-007",
+    "audience": "PARTY",
+    "text": "Сочини двустишие с названием «зеркальный костюм» и прочитай его шёпотом спортивного комментатора.",
+    "difficulty": "EASY",
+    "type": "creative",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-3-008",
+    "audience": "PARTY",
+    "text": "Покажите инструктаж по освоению устройства «прожектор» на придуманном языке с переводчиком.",
+    "difficulty": "EASY",
+    "type": "duo",
+    "minParticipants": 2
+  },
+  {
+    "id": "FNT-3-009",
+    "audience": "PARTY",
+    "text": "Скажи «Это диско-шар» пятью интонациями от удивления до скуки.",
+    "difficulty": "EASY",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-3-010",
+    "audience": "PARTY",
+    "text": "Изобразите семейный портрет для выставки «микрофон». По хлопку каждый меняет позу.",
+    "difficulty": "EASY",
+    "type": "group",
+    "minParticipants": 3
+  },
+  {
+    "id": "FNT-3-011",
+    "audience": "PARTY",
+    "text": "Представь, что «серпантин» — пароль. Покажи трёх охранников, которые его услышали.",
+    "difficulty": "EASY",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-3-012",
+    "audience": "PARTY",
+    "text": "Вы — дикторы прогноза погоды. У одного в студии солнечно, у второго с неба падает предмет «зеркальный костюм».",
+    "difficulty": "EASY",
+    "type": "duo",
+    "minParticipants": 2
+  },
+  {
+    "id": "FNT-3-013",
+    "audience": "PARTY",
+    "text": "Сделайте из голосов оркестр, который встречает объект «прожектор» торжественным маршем.",
+    "difficulty": "EASY",
+    "type": "group",
+    "minParticipants": 3
+  },
+  {
+    "id": "FNT-3-014",
+    "audience": "PARTY",
+    "text": "Изобрази рекламную фотографию «диско-шар», затем её неудачный дубль.",
+    "difficulty": "EASY",
+    "type": "creative",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-3-015",
+    "audience": "PARTY",
+    "text": "Сыграй человека, который ищет объект «микрофон» с помощью слишком оптимистичного навигатора.",
+    "difficulty": "MEDIUM",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-3-016",
+    "audience": "PARTY",
+    "text": "Первый — музейный гид, второй — упрямый экспонат «серпантин». Закончите сцену обменом ролями.",
+    "difficulty": "MEDIUM",
+    "type": "duo",
+    "minParticipants": 2
+  },
+  {
+    "id": "FNT-3-017",
+    "audience": "PARTY",
+    "text": "Озвучь заставку детектива «зеркальный костюм исчезает в полдень» голосом сонного рассказчика.",
+    "difficulty": "MEDIUM",
+    "type": "creative",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-3-018",
+    "audience": "PARTY",
+    "text": "Снимите воображаемый немой фильм «прожектор спасает город». В конце замрите на общем плане.",
+    "difficulty": "MEDIUM",
+    "type": "group",
+    "minParticipants": 3
+  },
+  {
+    "id": "FNT-3-019",
+    "audience": "PARTY",
+    "text": "Проведи прямой репортаж о первом полёте предмета «диско-шар». Посадка должна удивить комментатора.",
+    "difficulty": "MEDIUM",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-3-020",
+    "audience": "PARTY",
+    "text": "Спой вымышленный гимн клуба «микрофон» сначала как марш, затем как вальс.",
+    "difficulty": "MEDIUM",
+    "type": "creative",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-3-021",
+    "audience": "PARTY",
+    "text": "Покажите спор двух дизайнеров о том, нужны ли крылья изделию «серпантин». Говорите по очереди.",
+    "difficulty": "MEDIUM",
+    "type": "duo",
+    "minParticipants": 2
+  },
+  {
+    "id": "FNT-3-022",
+    "audience": "PARTY",
+    "text": "Проведи мастер-класс «Как правильно бояться предмета “зеркальный костюм”», изображая храброго лектора.",
+    "difficulty": "MEDIUM",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-3-023",
+    "audience": "PARTY",
+    "text": "Придумайте трёхзвучный сигнал тревоги для случая «пропал прожектор». Исполните его вместе.",
+    "difficulty": "MEDIUM",
+    "type": "group",
+    "minParticipants": 3
+  },
+  {
+    "id": "FNT-3-024",
+    "audience": "PARTY",
+    "text": "Сыграй сборку изделия «диско-шар» по инструкции, которую держишь вверх ногами.",
+    "difficulty": "MEDIUM",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-3-025",
+    "audience": "PARTY",
+    "text": "Покажите ток-шоу, в котором ведущий задаёт один короткий вопрос, а герой «микрофон» отвечает только жестами.",
+    "difficulty": "MEDIUM",
+    "type": "duo",
+    "minParticipants": 2
+  },
+  {
+    "id": "FNT-3-026",
+    "audience": "PARTY",
+    "text": "Нарисуй пальцем в воздухе афишу «серпантин» и озвучь её как трейлер.",
+    "difficulty": "MEDIUM",
+    "type": "creative",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-3-027",
+    "audience": "PARTY",
+    "text": "Произнеси благодарственную речь за награду «зеркальный костюм». Поблагодари три неодушевлённых предмета.",
+    "difficulty": "MEDIUM",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-3-028",
+    "audience": "PARTY",
+    "text": "Сыграйте очередь за последним экземпляром «прожектор». У каждого своя смешная причина спешить.",
+    "difficulty": "HARD",
+    "type": "group",
+    "minParticipants": 3
+  },
+  {
+    "id": "FNT-3-029",
+    "audience": "PARTY",
+    "text": "Один изображает ускоренную запись доставки объекта «диско-шар», другой комментирует её в замедленном темпе.",
+    "difficulty": "HARD",
+    "type": "duo",
+    "minParticipants": 2
+  },
+  {
+    "id": "FNT-3-030",
+    "audience": "PARTY",
+    "text": "Расскажи историю «микрофон потерялся» в трёх жанрах по одному предложению на жанр.",
+    "difficulty": "HARD",
+    "type": "creative",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-3-031",
+    "audience": "PARTY",
+    "text": "Изобрази секретного агента, которому нужно незаметно пронести через сцену огромный предмет «серпантин».",
+    "difficulty": "HARD",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-3-032",
+    "audience": "PARTY",
+    "text": "Сыграйте совет директоров театра «зеркальный костюм». Каждый предлагает одно нелепое правило для зрителей.",
+    "difficulty": "HARD",
+    "type": "group",
+    "minParticipants": 3
+  },
+  {
+    "id": "FNT-3-033",
+    "audience": "PARTY",
+    "text": "Разыграйте урок этикета для объекта «прожектор». Учитель уверен в себе, ученик понимает всё буквально.",
+    "difficulty": "HARD",
+    "type": "duo",
+    "minParticipants": 2
+  },
+  {
+    "id": "FNT-3-034",
+    "audience": "PARTY",
+    "text": "Дай интервью от имени объекта «диско-шар». На каждую собственную реплику отвечай другим голосом.",
+    "difficulty": "HARD",
+    "type": "creative",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-3-035",
+    "audience": "PARTY",
+    "text": "Расскажи экскурсию по воображаемому городу «микрофон», показывая рукой три совершенно разные достопримечательности.",
+    "difficulty": "HARD",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-3-036",
+    "audience": "PARTY",
+    "text": "Сыграйте звуковую дорожку к фильму «серпантин в грозу». Назначьте голоса ветра, дождя и главного героя.",
+    "difficulty": "HARD",
+    "type": "group",
+    "minParticipants": 3
+  },
+  {
+    "id": "FNT-3-037",
+    "audience": "PARTY",
+    "text": "Покажите спор двух реставраторов, нашедших артефакт «зеркальный костюм». Один видит древность, другой — вчерашнюю покупку.",
+    "difficulty": "HARD",
+    "type": "duo",
+    "minParticipants": 2
+  },
+  {
+    "id": "FNT-3-038",
+    "audience": "PARTY",
+    "text": "Сочини короткую сказку, где «прожектор» сначала злодей, потом герой, а в финале рассказчик.",
+    "difficulty": "HARD",
+    "type": "creative",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-3-039",
+    "audience": "PARTY",
+    "text": "Изобрази вручение приза «диско-шар» самому себе, чередуя ведущего, лауреата и зрительный зал.",
+    "difficulty": "HARD",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-3-040",
+    "audience": "PARTY",
+    "text": "Создайте живой трейлер спектакля «микрофон». Один задаёт ритм, остальные показывают начало, поворот и финал.",
+    "difficulty": "HARD",
+    "type": "group",
+    "minParticipants": 3
+  },
+  {
+    "id": "FNT-4-001",
+    "audience": "18+",
+    "text": "Покажи, как просыпается музейный экспонат «маска для сна». В финале он замечает зрителя.",
+    "difficulty": "EASY",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-4-002",
+    "audience": "18+",
+    "text": "Озвучь позывные радиостанции «флакон духов» в стиле колыбельной, а затем спортивной трансляции.",
+    "difficulty": "EASY",
+    "type": "creative",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-4-003",
+    "audience": "18+",
+    "text": "Продавай вымышленную вещь «букет на свидание» как ведущий телемагазина, используя только вопросы.",
+    "difficulty": "EASY",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-4-004",
+    "audience": "18+",
+    "text": "Один изображает объект «записка поклонника», другой берёт у него интервью про тяжёлый понедельник.",
+    "difficulty": "EASY",
+    "type": "duo",
+    "minParticipants": 2
+  },
+  {
+    "id": "FNT-4-005",
+    "audience": "18+",
+    "text": "Постройте живую машину, которая выпускает товар «кольцо». Каждый добавляет отдельное движение.",
+    "difficulty": "EASY",
+    "type": "group",
+    "minParticipants": 3
+  },
+  {
+    "id": "FNT-4-006",
+    "audience": "18+",
+    "text": "Сыграй три возраста героя по имени «маска для сна» за одну пантомиму.",
+    "difficulty": "EASY",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-4-007",
+    "audience": "18+",
+    "text": "Сочини двустишие с названием «флакон духов» и прочитай его шёпотом спортивного комментатора.",
+    "difficulty": "EASY",
+    "type": "creative",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-4-008",
+    "audience": "18+",
+    "text": "Покажите инструктаж по освоению устройства «букет на свидание» на придуманном языке с переводчиком.",
+    "difficulty": "EASY",
+    "type": "duo",
+    "minParticipants": 2
+  },
+  {
+    "id": "FNT-4-009",
+    "audience": "18+",
+    "text": "Скажи «Это записка поклонника» пятью интонациями от удивления до скуки.",
+    "difficulty": "EASY",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-4-010",
+    "audience": "18+",
+    "text": "Изобразите семейный портрет для выставки «кольцо». По хлопку каждый меняет позу.",
+    "difficulty": "EASY",
+    "type": "group",
+    "minParticipants": 3
+  },
+  {
+    "id": "FNT-4-011",
+    "audience": "18+",
+    "text": "Представь, что «маска для сна» — пароль. Покажи трёх охранников, которые его услышали.",
+    "difficulty": "EASY",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-4-012",
+    "audience": "18+",
+    "text": "Вы — дикторы прогноза погоды. У одного в студии солнечно, у второго с неба падает предмет «флакон духов».",
+    "difficulty": "EASY",
+    "type": "duo",
+    "minParticipants": 2
+  },
+  {
+    "id": "FNT-4-013",
+    "audience": "18+",
+    "text": "Сделайте из голосов оркестр, который встречает объект «букет на свидание» торжественным маршем.",
+    "difficulty": "EASY",
+    "type": "group",
+    "minParticipants": 3
+  },
+  {
+    "id": "FNT-4-014",
+    "audience": "18+",
+    "text": "Изобрази рекламную фотографию «записка поклонника», затем её неудачный дубль.",
+    "difficulty": "EASY",
+    "type": "creative",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-4-015",
+    "audience": "18+",
+    "text": "Сыграй человека, который ищет объект «кольцо» с помощью слишком оптимистичного навигатора.",
+    "difficulty": "MEDIUM",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-4-016",
+    "audience": "18+",
+    "text": "Первый — музейный гид, второй — упрямый экспонат «маска для сна». Закончите сцену обменом ролями.",
+    "difficulty": "MEDIUM",
+    "type": "duo",
+    "minParticipants": 2
+  },
+  {
+    "id": "FNT-4-017",
+    "audience": "18+",
+    "text": "Озвучь заставку детектива «флакон духов исчезает в полдень» голосом сонного рассказчика.",
+    "difficulty": "MEDIUM",
+    "type": "creative",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-4-018",
+    "audience": "18+",
+    "text": "Снимите воображаемый немой фильм «букет на свидание спасает город». В конце замрите на общем плане.",
+    "difficulty": "MEDIUM",
+    "type": "group",
+    "minParticipants": 3
+  },
+  {
+    "id": "FNT-4-019",
+    "audience": "18+",
+    "text": "Проведи прямой репортаж о первом полёте предмета «записка поклонника». Посадка должна удивить комментатора.",
+    "difficulty": "MEDIUM",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-4-020",
+    "audience": "18+",
+    "text": "Спой вымышленный гимн клуба «кольцо» сначала как марш, затем как вальс.",
+    "difficulty": "MEDIUM",
+    "type": "creative",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-4-021",
+    "audience": "18+",
+    "text": "Покажите спор двух дизайнеров о том, нужны ли крылья изделию «маска для сна». Говорите по очереди.",
+    "difficulty": "MEDIUM",
+    "type": "duo",
+    "minParticipants": 2
+  },
+  {
+    "id": "FNT-4-022",
+    "audience": "18+",
+    "text": "Проведи мастер-класс «Как правильно бояться предмета “флакон духов”», изображая храброго лектора.",
+    "difficulty": "MEDIUM",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-4-023",
+    "audience": "18+",
+    "text": "Придумайте трёхзвучный сигнал тревоги для случая «пропал букет на свидание». Исполните его вместе.",
+    "difficulty": "MEDIUM",
+    "type": "group",
+    "minParticipants": 3
+  },
+  {
+    "id": "FNT-4-024",
+    "audience": "18+",
+    "text": "Сыграй сборку изделия «записка поклонника» по инструкции, которую держишь вверх ногами.",
+    "difficulty": "MEDIUM",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-4-025",
+    "audience": "18+",
+    "text": "Покажите ток-шоу, в котором ведущий задаёт один короткий вопрос, а герой «кольцо» отвечает только жестами.",
+    "difficulty": "MEDIUM",
+    "type": "duo",
+    "minParticipants": 2
+  },
+  {
+    "id": "FNT-4-026",
+    "audience": "18+",
+    "text": "Нарисуй пальцем в воздухе афишу «маска для сна» и озвучь её как трейлер.",
+    "difficulty": "MEDIUM",
+    "type": "creative",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-4-027",
+    "audience": "18+",
+    "text": "Произнеси благодарственную речь за награду «флакон духов». Поблагодари три неодушевлённых предмета.",
+    "difficulty": "MEDIUM",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-4-028",
+    "audience": "18+",
+    "text": "Сыграйте очередь за последним экземпляром «букет на свидание». У каждого своя смешная причина спешить.",
+    "difficulty": "HARD",
+    "type": "group",
+    "minParticipants": 3
+  },
+  {
+    "id": "FNT-4-029",
+    "audience": "18+",
+    "text": "Один изображает ускоренную запись доставки объекта «записка поклонника», другой комментирует её в замедленном темпе.",
+    "difficulty": "HARD",
+    "type": "duo",
+    "minParticipants": 2
+  },
+  {
+    "id": "FNT-4-030",
+    "audience": "18+",
+    "text": "Расскажи историю «кольцо потерялся» в трёх жанрах по одному предложению на жанр.",
+    "difficulty": "HARD",
+    "type": "creative",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-4-031",
+    "audience": "18+",
+    "text": "Изобрази секретного агента, которому нужно незаметно пронести через сцену огромный предмет «маска для сна».",
+    "difficulty": "HARD",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-4-032",
+    "audience": "18+",
+    "text": "Сыграйте совет директоров театра «флакон духов». Каждый предлагает одно нелепое правило для зрителей.",
+    "difficulty": "HARD",
+    "type": "group",
+    "minParticipants": 3
+  },
+  {
+    "id": "FNT-4-033",
+    "audience": "18+",
+    "text": "Разыграйте урок этикета для объекта «букет на свидание». Учитель уверен в себе, ученик понимает всё буквально.",
+    "difficulty": "HARD",
+    "type": "duo",
+    "minParticipants": 2
+  },
+  {
+    "id": "FNT-4-034",
+    "audience": "18+",
+    "text": "Дай интервью от имени объекта «записка поклонника». На каждую собственную реплику отвечай другим голосом.",
+    "difficulty": "HARD",
+    "type": "creative",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-4-035",
+    "audience": "18+",
+    "text": "Расскажи экскурсию по воображаемому городу «кольцо», показывая рукой три совершенно разные достопримечательности.",
+    "difficulty": "HARD",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-4-036",
+    "audience": "18+",
+    "text": "Сыграйте звуковую дорожку к фильму «маска для сна в грозу». Назначьте голоса ветра, дождя и главного героя.",
+    "difficulty": "HARD",
+    "type": "group",
+    "minParticipants": 3
+  },
+  {
+    "id": "FNT-4-037",
+    "audience": "18+",
+    "text": "Покажите спор двух реставраторов, нашедших артефакт «флакон духов». Один видит древность, другой — вчерашнюю покупку.",
+    "difficulty": "HARD",
+    "type": "duo",
+    "minParticipants": 2
+  },
+  {
+    "id": "FNT-4-038",
+    "audience": "18+",
+    "text": "Сочини короткую сказку, где «букет на свидание» сначала злодей, потом герой, а в финале рассказчик.",
+    "difficulty": "HARD",
+    "type": "creative",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-4-039",
+    "audience": "18+",
+    "text": "Изобрази вручение приза «записка поклонника» самому себе, чередуя ведущего, лауреата и зрительный зал.",
+    "difficulty": "HARD",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-4-040",
+    "audience": "18+",
+    "text": "Создайте живой трейлер спектакля «кольцо». Один задаёт ритм, остальные показывают начало, поворот и финал.",
+    "difficulty": "HARD",
+    "type": "group",
+    "minParticipants": 3
+  },
+  {
+    "id": "FNT-5-001",
+    "audience": "UNDERGROUND",
+    "text": "Покажи, как просыпается музейный экспонат «штамп начальника». В финале он замечает зрителя.",
+    "difficulty": "EASY",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-5-002",
+    "audience": "UNDERGROUND",
+    "text": "Озвучь позывные радиостанции «сломанная печать» в стиле колыбельной, а затем спортивной трансляции.",
+    "difficulty": "EASY",
+    "type": "creative",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-5-003",
+    "audience": "UNDERGROUND",
+    "text": "Продавай вымышленную вещь «казённая табуретка» как ведущий телемагазина, используя только вопросы.",
+    "difficulty": "EASY",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-5-004",
+    "audience": "UNDERGROUND",
+    "text": "Один изображает объект «пустой сейф», другой берёт у него интервью про тяжёлый понедельник.",
+    "difficulty": "EASY",
+    "type": "duo",
+    "minParticipants": 2
+  },
+  {
+    "id": "FNT-5-005",
+    "audience": "UNDERGROUND",
+    "text": "Постройте живую машину, которая выпускает товар «трон». Каждый добавляет отдельное движение.",
+    "difficulty": "EASY",
+    "type": "group",
+    "minParticipants": 3
+  },
+  {
+    "id": "FNT-5-006",
+    "audience": "UNDERGROUND",
+    "text": "Сыграй три возраста героя по имени «штамп начальника» за одну пантомиму.",
+    "difficulty": "EASY",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-5-007",
+    "audience": "UNDERGROUND",
+    "text": "Сочини двустишие с названием «сломанная печать» и прочитай его шёпотом спортивного комментатора.",
+    "difficulty": "EASY",
+    "type": "creative",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-5-008",
+    "audience": "UNDERGROUND",
+    "text": "Покажите инструктаж по освоению устройства «казённая табуретка» на придуманном языке с переводчиком.",
+    "difficulty": "EASY",
+    "type": "duo",
+    "minParticipants": 2
+  },
+  {
+    "id": "FNT-5-009",
+    "audience": "UNDERGROUND",
+    "text": "Скажи «Это пустой сейф» пятью интонациями от удивления до скуки.",
+    "difficulty": "EASY",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-5-010",
+    "audience": "UNDERGROUND",
+    "text": "Изобразите семейный портрет для выставки «трон». По хлопку каждый меняет позу.",
+    "difficulty": "EASY",
+    "type": "group",
+    "minParticipants": 3
+  },
+  {
+    "id": "FNT-5-011",
+    "audience": "UNDERGROUND",
+    "text": "Представь, что «штамп начальника» — пароль. Покажи трёх охранников, которые его услышали.",
+    "difficulty": "EASY",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-5-012",
+    "audience": "UNDERGROUND",
+    "text": "Вы — дикторы прогноза погоды. У одного в студии солнечно, у второго с неба падает предмет «сломанная печать».",
+    "difficulty": "EASY",
+    "type": "duo",
+    "minParticipants": 2
+  },
+  {
+    "id": "FNT-5-013",
+    "audience": "UNDERGROUND",
+    "text": "Сделайте из голосов оркестр, который встречает объект «казённая табуретка» торжественным маршем.",
+    "difficulty": "EASY",
+    "type": "group",
+    "minParticipants": 3
+  },
+  {
+    "id": "FNT-5-014",
+    "audience": "UNDERGROUND",
+    "text": "Изобрази рекламную фотографию «пустой сейф», затем её неудачный дубль.",
+    "difficulty": "EASY",
+    "type": "creative",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-5-015",
+    "audience": "UNDERGROUND",
+    "text": "Сыграй человека, который ищет объект «трон» с помощью слишком оптимистичного навигатора.",
+    "difficulty": "MEDIUM",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-5-016",
+    "audience": "UNDERGROUND",
+    "text": "Первый — музейный гид, второй — упрямый экспонат «штамп начальника». Закончите сцену обменом ролями.",
+    "difficulty": "MEDIUM",
+    "type": "duo",
+    "minParticipants": 2
+  },
+  {
+    "id": "FNT-5-017",
+    "audience": "UNDERGROUND",
+    "text": "Озвучь заставку детектива «сломанная печать исчезает в полдень» голосом сонного рассказчика.",
+    "difficulty": "MEDIUM",
+    "type": "creative",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-5-018",
+    "audience": "UNDERGROUND",
+    "text": "Снимите воображаемый немой фильм «казённая табуретка спасает город». В конце замрите на общем плане.",
+    "difficulty": "MEDIUM",
+    "type": "group",
+    "minParticipants": 3
+  },
+  {
+    "id": "FNT-5-019",
+    "audience": "UNDERGROUND",
+    "text": "Проведи прямой репортаж о первом полёте предмета «пустой сейф». Посадка должна удивить комментатора.",
+    "difficulty": "MEDIUM",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-5-020",
+    "audience": "UNDERGROUND",
+    "text": "Спой вымышленный гимн клуба «трон» сначала как марш, затем как вальс.",
+    "difficulty": "MEDIUM",
+    "type": "creative",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-5-021",
+    "audience": "UNDERGROUND",
+    "text": "Покажите спор двух дизайнеров о том, нужны ли крылья изделию «штамп начальника». Говорите по очереди.",
+    "difficulty": "MEDIUM",
+    "type": "duo",
+    "minParticipants": 2
+  },
+  {
+    "id": "FNT-5-022",
+    "audience": "UNDERGROUND",
+    "text": "Проведи мастер-класс «Как правильно бояться предмета “сломанная печать”», изображая храброго лектора.",
+    "difficulty": "MEDIUM",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-5-023",
+    "audience": "UNDERGROUND",
+    "text": "Придумайте трёхзвучный сигнал тревоги для случая «пропал казённая табуретка». Исполните его вместе.",
+    "difficulty": "MEDIUM",
+    "type": "group",
+    "minParticipants": 3
+  },
+  {
+    "id": "FNT-5-024",
+    "audience": "UNDERGROUND",
+    "text": "Сыграй сборку изделия «пустой сейф» по инструкции, которую держишь вверх ногами.",
+    "difficulty": "MEDIUM",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-5-025",
+    "audience": "UNDERGROUND",
+    "text": "Покажите ток-шоу, в котором ведущий задаёт один короткий вопрос, а герой «трон» отвечает только жестами.",
+    "difficulty": "MEDIUM",
+    "type": "duo",
+    "minParticipants": 2
+  },
+  {
+    "id": "FNT-5-026",
+    "audience": "UNDERGROUND",
+    "text": "Нарисуй пальцем в воздухе афишу «штамп начальника» и озвучь её как трейлер.",
+    "difficulty": "MEDIUM",
+    "type": "creative",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-5-027",
+    "audience": "UNDERGROUND",
+    "text": "Произнеси благодарственную речь за награду «сломанная печать». Поблагодари три неодушевлённых предмета.",
+    "difficulty": "MEDIUM",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-5-028",
+    "audience": "UNDERGROUND",
+    "text": "Сыграйте очередь за последним экземпляром «казённая табуретка». У каждого своя смешная причина спешить.",
+    "difficulty": "HARD",
+    "type": "group",
+    "minParticipants": 3
+  },
+  {
+    "id": "FNT-5-029",
+    "audience": "UNDERGROUND",
+    "text": "Один изображает ускоренную запись доставки объекта «пустой сейф», другой комментирует её в замедленном темпе.",
+    "difficulty": "HARD",
+    "type": "duo",
+    "minParticipants": 2
+  },
+  {
+    "id": "FNT-5-030",
+    "audience": "UNDERGROUND",
+    "text": "Расскажи историю «трон потерялся» в трёх жанрах по одному предложению на жанр.",
+    "difficulty": "HARD",
+    "type": "creative",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-5-031",
+    "audience": "UNDERGROUND",
+    "text": "Изобрази секретного агента, которому нужно незаметно пронести через сцену огромный предмет «штамп начальника».",
+    "difficulty": "HARD",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-5-032",
+    "audience": "UNDERGROUND",
+    "text": "Сыграйте совет директоров театра «сломанная печать». Каждый предлагает одно нелепое правило для зрителей.",
+    "difficulty": "HARD",
+    "type": "group",
+    "minParticipants": 3
+  },
+  {
+    "id": "FNT-5-033",
+    "audience": "UNDERGROUND",
+    "text": "Разыграйте урок этикета для объекта «казённая табуретка». Учитель уверен в себе, ученик понимает всё буквально.",
+    "difficulty": "HARD",
+    "type": "duo",
+    "minParticipants": 2
+  },
+  {
+    "id": "FNT-5-034",
+    "audience": "UNDERGROUND",
+    "text": "Дай интервью от имени объекта «пустой сейф». На каждую собственную реплику отвечай другим голосом.",
+    "difficulty": "HARD",
+    "type": "creative",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-5-035",
+    "audience": "UNDERGROUND",
+    "text": "Расскажи экскурсию по воображаемому городу «трон», показывая рукой три совершенно разные достопримечательности.",
+    "difficulty": "HARD",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-5-036",
+    "audience": "UNDERGROUND",
+    "text": "Сыграйте звуковую дорожку к фильму «штамп начальника в грозу». Назначьте голоса ветра, дождя и главного героя.",
+    "difficulty": "HARD",
+    "type": "group",
+    "minParticipants": 3
+  },
+  {
+    "id": "FNT-5-037",
+    "audience": "UNDERGROUND",
+    "text": "Покажите спор двух реставраторов, нашедших артефакт «сломанная печать». Один видит древность, другой — вчерашнюю покупку.",
+    "difficulty": "HARD",
+    "type": "duo",
+    "minParticipants": 2
+  },
+  {
+    "id": "FNT-5-038",
+    "audience": "UNDERGROUND",
+    "text": "Сочини короткую сказку, где «казённая табуретка» сначала злодей, потом герой, а в финале рассказчик.",
+    "difficulty": "HARD",
+    "type": "creative",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-5-039",
+    "audience": "UNDERGROUND",
+    "text": "Изобрази вручение приза «пустой сейф» самому себе, чередуя ведущего, лауреата и зрительный зал.",
+    "difficulty": "HARD",
+    "type": "solo",
+    "minParticipants": 1
+  },
+  {
+    "id": "FNT-5-040",
+    "audience": "UNDERGROUND",
+    "text": "Создайте живой трейлер спектакля «трон». Один задаёт ритм, остальные показывают начало, поворот и финал.",
+    "difficulty": "HARD",
+    "type": "group",
+    "minParticipants": 3
+  }
+]

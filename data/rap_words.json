@@ -1,0 +1,2502 @@
+[
+  {
+    "id": "R-1-001",
+    "audience": "FAMILY",
+    "text": "облако"
+  },
+  {
+    "id": "R-1-002",
+    "audience": "FAMILY",
+    "text": "лужа"
+  },
+  {
+    "id": "R-1-003",
+    "audience": "FAMILY",
+    "text": "искра"
+  },
+  {
+    "id": "R-1-004",
+    "audience": "FAMILY",
+    "text": "радуга"
+  },
+  {
+    "id": "R-1-005",
+    "audience": "FAMILY",
+    "text": "капля"
+  },
+  {
+    "id": "R-1-006",
+    "audience": "FAMILY",
+    "text": "ручей"
+  },
+  {
+    "id": "R-1-007",
+    "audience": "FAMILY",
+    "text": "озеро"
+  },
+  {
+    "id": "R-1-008",
+    "audience": "FAMILY",
+    "text": "море"
+  },
+  {
+    "id": "R-1-009",
+    "audience": "FAMILY",
+    "text": "волна"
+  },
+  {
+    "id": "R-1-010",
+    "audience": "FAMILY",
+    "text": "песок"
+  },
+  {
+    "id": "R-1-011",
+    "audience": "FAMILY",
+    "text": "галька"
+  },
+  {
+    "id": "R-1-012",
+    "audience": "FAMILY",
+    "text": "ракушка"
+  },
+  {
+    "id": "R-1-013",
+    "audience": "FAMILY",
+    "text": "чайка"
+  },
+  {
+    "id": "R-1-014",
+    "audience": "FAMILY",
+    "text": "парус"
+  },
+  {
+    "id": "R-1-015",
+    "audience": "FAMILY",
+    "text": "лодка"
+  },
+  {
+    "id": "R-1-016",
+    "audience": "FAMILY",
+    "text": "берег"
+  },
+  {
+    "id": "R-1-017",
+    "audience": "FAMILY",
+    "text": "остров"
+  },
+  {
+    "id": "R-1-018",
+    "audience": "FAMILY",
+    "text": "маяк"
+  },
+  {
+    "id": "R-1-019",
+    "audience": "FAMILY",
+    "text": "бухта"
+  },
+  {
+    "id": "R-1-020",
+    "audience": "FAMILY",
+    "text": "прибой"
+  },
+  {
+    "id": "R-1-021",
+    "audience": "FAMILY",
+    "text": "звезда"
+  },
+  {
+    "id": "R-1-022",
+    "audience": "FAMILY",
+    "text": "комета"
+  },
+  {
+    "id": "R-1-023",
+    "audience": "FAMILY",
+    "text": "ракета"
+  },
+  {
+    "id": "R-1-024",
+    "audience": "FAMILY",
+    "text": "планета"
+  },
+  {
+    "id": "R-1-025",
+    "audience": "FAMILY",
+    "text": "орбита"
+  },
+  {
+    "id": "R-1-026",
+    "audience": "FAMILY",
+    "text": "космос"
+  },
+  {
+    "id": "R-1-027",
+    "audience": "FAMILY",
+    "text": "кратер"
+  },
+  {
+    "id": "R-1-028",
+    "audience": "FAMILY",
+    "text": "спутник"
+  },
+  {
+    "id": "R-1-029",
+    "audience": "FAMILY",
+    "text": "луна"
+  },
+  {
+    "id": "R-1-030",
+    "audience": "FAMILY",
+    "text": "солнце"
+  },
+  {
+    "id": "R-1-031",
+    "audience": "FAMILY",
+    "text": "небо"
+  },
+  {
+    "id": "R-1-032",
+    "audience": "FAMILY",
+    "text": "ветер"
+  },
+  {
+    "id": "R-1-033",
+    "audience": "FAMILY",
+    "text": "туча"
+  },
+  {
+    "id": "R-1-034",
+    "audience": "FAMILY",
+    "text": "гроза"
+  },
+  {
+    "id": "R-1-035",
+    "audience": "FAMILY",
+    "text": "гром"
+  },
+  {
+    "id": "R-1-036",
+    "audience": "FAMILY",
+    "text": "молния"
+  },
+  {
+    "id": "R-1-037",
+    "audience": "FAMILY",
+    "text": "ливень"
+  },
+  {
+    "id": "R-1-038",
+    "audience": "FAMILY",
+    "text": "иней"
+  },
+  {
+    "id": "R-1-039",
+    "audience": "FAMILY",
+    "text": "мороз"
+  },
+  {
+    "id": "R-1-040",
+    "audience": "FAMILY",
+    "text": "снежинка"
+  },
+  {
+    "id": "R-1-041",
+    "audience": "FAMILY",
+    "text": "сугроб"
+  },
+  {
+    "id": "R-1-042",
+    "audience": "FAMILY",
+    "text": "санки"
+  },
+  {
+    "id": "R-1-043",
+    "audience": "FAMILY",
+    "text": "лыжи"
+  },
+  {
+    "id": "R-1-044",
+    "audience": "FAMILY",
+    "text": "коньки"
+  },
+  {
+    "id": "R-1-045",
+    "audience": "FAMILY",
+    "text": "каток"
+  },
+  {
+    "id": "R-1-046",
+    "audience": "FAMILY",
+    "text": "горка"
+  },
+  {
+    "id": "R-1-047",
+    "audience": "FAMILY",
+    "text": "сосна"
+  },
+  {
+    "id": "R-1-048",
+    "audience": "FAMILY",
+    "text": "ель"
+  },
+  {
+    "id": "R-1-049",
+    "audience": "FAMILY",
+    "text": "берёза"
+  },
+  {
+    "id": "R-1-050",
+    "audience": "FAMILY",
+    "text": "дуб"
+  },
+  {
+    "id": "R-1-051",
+    "audience": "FAMILY",
+    "text": "клён"
+  },
+  {
+    "id": "R-1-052",
+    "audience": "FAMILY",
+    "text": "жёлудь"
+  },
+  {
+    "id": "R-1-053",
+    "audience": "FAMILY",
+    "text": "каштан"
+  },
+  {
+    "id": "R-1-054",
+    "audience": "FAMILY",
+    "text": "лист"
+  },
+  {
+    "id": "R-1-055",
+    "audience": "FAMILY",
+    "text": "ветка"
+  },
+  {
+    "id": "R-1-056",
+    "audience": "FAMILY",
+    "text": "кора"
+  },
+  {
+    "id": "R-1-057",
+    "audience": "FAMILY",
+    "text": "почка"
+  },
+  {
+    "id": "R-1-058",
+    "audience": "FAMILY",
+    "text": "росток"
+  },
+  {
+    "id": "R-1-059",
+    "audience": "FAMILY",
+    "text": "трава"
+  },
+  {
+    "id": "R-1-060",
+    "audience": "FAMILY",
+    "text": "цветок"
+  },
+  {
+    "id": "R-1-061",
+    "audience": "FAMILY",
+    "text": "тюльпан"
+  },
+  {
+    "id": "R-1-062",
+    "audience": "FAMILY",
+    "text": "ромашка"
+  },
+  {
+    "id": "R-1-063",
+    "audience": "FAMILY",
+    "text": "василёк"
+  },
+  {
+    "id": "R-1-064",
+    "audience": "FAMILY",
+    "text": "сирень"
+  },
+  {
+    "id": "R-1-065",
+    "audience": "FAMILY",
+    "text": "ягода"
+  },
+  {
+    "id": "R-1-066",
+    "audience": "FAMILY",
+    "text": "малина"
+  },
+  {
+    "id": "R-1-067",
+    "audience": "FAMILY",
+    "text": "вишня"
+  },
+  {
+    "id": "R-1-068",
+    "audience": "FAMILY",
+    "text": "груша"
+  },
+  {
+    "id": "R-1-069",
+    "audience": "FAMILY",
+    "text": "яблоко"
+  },
+  {
+    "id": "R-1-070",
+    "audience": "FAMILY",
+    "text": "слива"
+  },
+  {
+    "id": "R-1-071",
+    "audience": "FAMILY",
+    "text": "лимон"
+  },
+  {
+    "id": "R-1-072",
+    "audience": "FAMILY",
+    "text": "персик"
+  },
+  {
+    "id": "R-1-073",
+    "audience": "FAMILY",
+    "text": "дыня"
+  },
+  {
+    "id": "R-1-074",
+    "audience": "FAMILY",
+    "text": "арбуз"
+  },
+  {
+    "id": "R-1-075",
+    "audience": "FAMILY",
+    "text": "тыква"
+  },
+  {
+    "id": "R-1-076",
+    "audience": "FAMILY",
+    "text": "морковь"
+  },
+  {
+    "id": "R-1-077",
+    "audience": "FAMILY",
+    "text": "свёкла"
+  },
+  {
+    "id": "R-1-078",
+    "audience": "FAMILY",
+    "text": "редис"
+  },
+  {
+    "id": "R-1-079",
+    "audience": "FAMILY",
+    "text": "горох"
+  },
+  {
+    "id": "R-1-080",
+    "audience": "FAMILY",
+    "text": "укроп"
+  },
+  {
+    "id": "R-1-081",
+    "audience": "FAMILY",
+    "text": "блюдце"
+  },
+  {
+    "id": "R-1-082",
+    "audience": "FAMILY",
+    "text": "чашка"
+  },
+  {
+    "id": "R-1-083",
+    "audience": "FAMILY",
+    "text": "ложка"
+  },
+  {
+    "id": "R-1-084",
+    "audience": "FAMILY",
+    "text": "сито"
+  },
+  {
+    "id": "R-1-085",
+    "audience": "FAMILY",
+    "text": "миска"
+  },
+  {
+    "id": "R-1-086",
+    "audience": "FAMILY",
+    "text": "чайник"
+  },
+  {
+    "id": "R-1-087",
+    "audience": "FAMILY",
+    "text": "ковш"
+  },
+  {
+    "id": "R-1-088",
+    "audience": "FAMILY",
+    "text": "тарелка"
+  },
+  {
+    "id": "R-1-089",
+    "audience": "FAMILY",
+    "text": "кувшин"
+  },
+  {
+    "id": "R-1-090",
+    "audience": "FAMILY",
+    "text": "кружка"
+  },
+  {
+    "id": "R-1-091",
+    "audience": "FAMILY",
+    "text": "азбука"
+  },
+  {
+    "id": "R-1-092",
+    "audience": "FAMILY",
+    "text": "сказка"
+  },
+  {
+    "id": "R-1-093",
+    "audience": "FAMILY",
+    "text": "буква"
+  },
+  {
+    "id": "R-1-094",
+    "audience": "FAMILY",
+    "text": "строка"
+  },
+  {
+    "id": "R-1-095",
+    "audience": "FAMILY",
+    "text": "глава"
+  },
+  {
+    "id": "R-1-096",
+    "audience": "FAMILY",
+    "text": "обложка"
+  },
+  {
+    "id": "R-1-097",
+    "audience": "FAMILY",
+    "text": "рисунок"
+  },
+  {
+    "id": "R-1-098",
+    "audience": "FAMILY",
+    "text": "закладка"
+  },
+  {
+    "id": "R-1-099",
+    "audience": "FAMILY",
+    "text": "альбом"
+  },
+  {
+    "id": "R-1-100",
+    "audience": "FAMILY",
+    "text": "мелок"
+  },
+  {
+    "id": "R-2-001",
+    "audience": "FRIENDS",
+    "text": "рюкзак"
+  },
+  {
+    "id": "R-2-002",
+    "audience": "FRIENDS",
+    "text": "термос"
+  },
+  {
+    "id": "R-2-003",
+    "audience": "FRIENDS",
+    "text": "палатка"
+  },
+  {
+    "id": "R-2-004",
+    "audience": "FRIENDS",
+    "text": "костёр"
+  },
+  {
+    "id": "R-2-005",
+    "audience": "FRIENDS",
+    "text": "привал"
+  },
+  {
+    "id": "R-2-006",
+    "audience": "FRIENDS",
+    "text": "поход"
+  },
+  {
+    "id": "R-2-007",
+    "audience": "FRIENDS",
+    "text": "тропа"
+  },
+  {
+    "id": "R-2-008",
+    "audience": "FRIENDS",
+    "text": "перевал"
+  },
+  {
+    "id": "R-2-009",
+    "audience": "FRIENDS",
+    "text": "вершина"
+  },
+  {
+    "id": "R-2-010",
+    "audience": "FRIENDS",
+    "text": "склон"
+  },
+  {
+    "id": "R-2-011",
+    "audience": "FRIENDS",
+    "text": "ущелье"
+  },
+  {
+    "id": "R-2-012",
+    "audience": "FRIENDS",
+    "text": "мостик"
+  },
+  {
+    "id": "R-2-013",
+    "audience": "FRIENDS",
+    "text": "брод"
+  },
+  {
+    "id": "R-2-014",
+    "audience": "FRIENDS",
+    "text": "компас"
+  },
+  {
+    "id": "R-2-015",
+    "audience": "FRIENDS",
+    "text": "карта"
+  },
+  {
+    "id": "R-2-016",
+    "audience": "FRIENDS",
+    "text": "верёвка"
+  },
+  {
+    "id": "R-2-017",
+    "audience": "FRIENDS",
+    "text": "карабин"
+  },
+  {
+    "id": "R-2-018",
+    "audience": "FRIENDS",
+    "text": "фонарь"
+  },
+  {
+    "id": "R-2-019",
+    "audience": "FRIENDS",
+    "text": "спичка"
+  },
+  {
+    "id": "R-2-020",
+    "audience": "FRIENDS",
+    "text": "котелок"
+  },
+  {
+    "id": "R-2-021",
+    "audience": "FRIENDS",
+    "text": "поезд"
+  },
+  {
+    "id": "R-2-022",
+    "audience": "FRIENDS",
+    "text": "вагон"
+  },
+  {
+    "id": "R-2-023",
+    "audience": "FRIENDS",
+    "text": "перрон"
+  },
+  {
+    "id": "R-2-024",
+    "audience": "FRIENDS",
+    "text": "вокзал"
+  },
+  {
+    "id": "R-2-025",
+    "audience": "FRIENDS",
+    "text": "билет"
+  },
+  {
+    "id": "R-2-026",
+    "audience": "FRIENDS",
+    "text": "купе"
+  },
+  {
+    "id": "R-2-027",
+    "audience": "FRIENDS",
+    "text": "полка"
+  },
+  {
+    "id": "R-2-028",
+    "audience": "FRIENDS",
+    "text": "багаж"
+  },
+  {
+    "id": "R-2-029",
+    "audience": "FRIENDS",
+    "text": "станция"
+  },
+  {
+    "id": "R-2-030",
+    "audience": "FRIENDS",
+    "text": "тамбур"
+  },
+  {
+    "id": "R-2-031",
+    "audience": "FRIENDS",
+    "text": "автобус"
+  },
+  {
+    "id": "R-2-032",
+    "audience": "FRIENDS",
+    "text": "маршрут"
+  },
+  {
+    "id": "R-2-033",
+    "audience": "FRIENDS",
+    "text": "остановка"
+  },
+  {
+    "id": "R-2-034",
+    "audience": "FRIENDS",
+    "text": "трамвай"
+  },
+  {
+    "id": "R-2-035",
+    "audience": "FRIENDS",
+    "text": "такси"
+  },
+  {
+    "id": "R-2-036",
+    "audience": "FRIENDS",
+    "text": "метро"
+  },
+  {
+    "id": "R-2-037",
+    "audience": "FRIENDS",
+    "text": "самокат"
+  },
+  {
+    "id": "R-2-038",
+    "audience": "FRIENDS",
+    "text": "велосипед"
+  },
+  {
+    "id": "R-2-039",
+    "audience": "FRIENDS",
+    "text": "ролики"
+  },
+  {
+    "id": "R-2-040",
+    "audience": "FRIENDS",
+    "text": "скейт"
+  },
+  {
+    "id": "R-2-041",
+    "audience": "FRIENDS",
+    "text": "мяч"
+  },
+  {
+    "id": "R-2-042",
+    "audience": "FRIENDS",
+    "text": "ворота"
+  },
+  {
+    "id": "R-2-043",
+    "audience": "FRIENDS",
+    "text": "сетка"
+  },
+  {
+    "id": "R-2-044",
+    "audience": "FRIENDS",
+    "text": "ракетка"
+  },
+  {
+    "id": "R-2-045",
+    "audience": "FRIENDS",
+    "text": "корт"
+  },
+  {
+    "id": "R-2-046",
+    "audience": "FRIENDS",
+    "text": "свисток"
+  },
+  {
+    "id": "R-2-047",
+    "audience": "FRIENDS",
+    "text": "болельщик"
+  },
+  {
+    "id": "R-2-048",
+    "audience": "FRIENDS",
+    "text": "команда"
+  },
+  {
+    "id": "R-2-049",
+    "audience": "FRIENDS",
+    "text": "тренер"
+  },
+  {
+    "id": "R-2-050",
+    "audience": "FRIENDS",
+    "text": "скамейка"
+  },
+  {
+    "id": "R-2-051",
+    "audience": "FRIENDS",
+    "text": "боулинг"
+  },
+  {
+    "id": "R-2-052",
+    "audience": "FRIENDS",
+    "text": "кегля"
+  },
+  {
+    "id": "R-2-053",
+    "audience": "FRIENDS",
+    "text": "страйк"
+  },
+  {
+    "id": "R-2-054",
+    "audience": "FRIENDS",
+    "text": "дартс"
+  },
+  {
+    "id": "R-2-055",
+    "audience": "FRIENDS",
+    "text": "мишень"
+  },
+  {
+    "id": "R-2-056",
+    "audience": "FRIENDS",
+    "text": "дротик"
+  },
+  {
+    "id": "R-2-057",
+    "audience": "FRIENDS",
+    "text": "шашка"
+  },
+  {
+    "id": "R-2-058",
+    "audience": "FRIENDS",
+    "text": "пешка"
+  },
+  {
+    "id": "R-2-059",
+    "audience": "FRIENDS",
+    "text": "ферзь"
+  },
+  {
+    "id": "R-2-060",
+    "audience": "FRIENDS",
+    "text": "ладья"
+  },
+  {
+    "id": "R-2-061",
+    "audience": "FRIENDS",
+    "text": "партия"
+  },
+  {
+    "id": "R-2-062",
+    "audience": "FRIENDS",
+    "text": "фишка"
+  },
+  {
+    "id": "R-2-063",
+    "audience": "FRIENDS",
+    "text": "кубик"
+  },
+  {
+    "id": "R-2-064",
+    "audience": "FRIENDS",
+    "text": "колода"
+  },
+  {
+    "id": "R-2-065",
+    "audience": "FRIENDS",
+    "text": "джокер"
+  },
+  {
+    "id": "R-2-066",
+    "audience": "FRIENDS",
+    "text": "масть"
+  },
+  {
+    "id": "R-2-067",
+    "audience": "FRIENDS",
+    "text": "пика"
+  },
+  {
+    "id": "R-2-068",
+    "audience": "FRIENDS",
+    "text": "туз"
+  },
+  {
+    "id": "R-2-069",
+    "audience": "FRIENDS",
+    "text": "валет"
+  },
+  {
+    "id": "R-2-070",
+    "audience": "FRIENDS",
+    "text": "король"
+  },
+  {
+    "id": "R-2-071",
+    "audience": "FRIENDS",
+    "text": "сосед"
+  },
+  {
+    "id": "R-2-072",
+    "audience": "FRIENDS",
+    "text": "приятель"
+  },
+  {
+    "id": "R-2-073",
+    "audience": "FRIENDS",
+    "text": "встреча"
+  },
+  {
+    "id": "R-2-074",
+    "audience": "FRIENDS",
+    "text": "беседа"
+  },
+  {
+    "id": "R-2-075",
+    "audience": "FRIENDS",
+    "text": "шутка"
+  },
+  {
+    "id": "R-2-076",
+    "audience": "FRIENDS",
+    "text": "прикол"
+  },
+  {
+    "id": "R-2-077",
+    "audience": "FRIENDS",
+    "text": "улыбка"
+  },
+  {
+    "id": "R-2-078",
+    "audience": "FRIENDS",
+    "text": "хохот"
+  },
+  {
+    "id": "R-2-079",
+    "audience": "FRIENDS",
+    "text": "дружба"
+  },
+  {
+    "id": "R-2-080",
+    "audience": "FRIENDS",
+    "text": "объятие"
+  },
+  {
+    "id": "R-2-081",
+    "audience": "FRIENDS",
+    "text": "завтрак"
+  },
+  {
+    "id": "R-2-082",
+    "audience": "FRIENDS",
+    "text": "пицца"
+  },
+  {
+    "id": "R-2-083",
+    "audience": "FRIENDS",
+    "text": "бургер"
+  },
+  {
+    "id": "R-2-084",
+    "audience": "FRIENDS",
+    "text": "соус"
+  },
+  {
+    "id": "R-2-085",
+    "audience": "FRIENDS",
+    "text": "паста"
+  },
+  {
+    "id": "R-2-086",
+    "audience": "FRIENDS",
+    "text": "суп"
+  },
+  {
+    "id": "R-2-087",
+    "audience": "FRIENDS",
+    "text": "омлет"
+  },
+  {
+    "id": "R-2-088",
+    "audience": "FRIENDS",
+    "text": "блин"
+  },
+  {
+    "id": "R-2-089",
+    "audience": "FRIENDS",
+    "text": "тост"
+  },
+  {
+    "id": "R-2-090",
+    "audience": "FRIENDS",
+    "text": "кекс"
+  },
+  {
+    "id": "R-2-091",
+    "audience": "FRIENDS",
+    "text": "снимок"
+  },
+  {
+    "id": "R-2-092",
+    "audience": "FRIENDS",
+    "text": "камера"
+  },
+  {
+    "id": "R-2-093",
+    "audience": "FRIENDS",
+    "text": "кадр"
+  },
+  {
+    "id": "R-2-094",
+    "audience": "FRIENDS",
+    "text": "плёнка"
+  },
+  {
+    "id": "R-2-095",
+    "audience": "FRIENDS",
+    "text": "вспышка"
+  },
+  {
+    "id": "R-2-096",
+    "audience": "FRIENDS",
+    "text": "штатив"
+  },
+  {
+    "id": "R-2-097",
+    "audience": "FRIENDS",
+    "text": "портрет"
+  },
+  {
+    "id": "R-2-098",
+    "audience": "FRIENDS",
+    "text": "фокус"
+  },
+  {
+    "id": "R-2-099",
+    "audience": "FRIENDS",
+    "text": "объектив"
+  },
+  {
+    "id": "R-2-100",
+    "audience": "FRIENDS",
+    "text": "пиксель"
+  },
+  {
+    "id": "R-3-001",
+    "audience": "PARTY",
+    "text": "сцена"
+  },
+  {
+    "id": "R-3-002",
+    "audience": "PARTY",
+    "text": "пульт"
+  },
+  {
+    "id": "R-3-003",
+    "audience": "PARTY",
+    "text": "микрофон"
+  },
+  {
+    "id": "R-3-004",
+    "audience": "PARTY",
+    "text": "кабель"
+  },
+  {
+    "id": "R-3-005",
+    "audience": "PARTY",
+    "text": "сабвуфер"
+  },
+  {
+    "id": "R-3-006",
+    "audience": "PARTY",
+    "text": "динамик"
+  },
+  {
+    "id": "R-3-007",
+    "audience": "PARTY",
+    "text": "эквалайзер"
+  },
+  {
+    "id": "R-3-008",
+    "audience": "PARTY",
+    "text": "усилитель"
+  },
+  {
+    "id": "R-3-009",
+    "audience": "PARTY",
+    "text": "монитор"
+  },
+  {
+    "id": "R-3-010",
+    "audience": "PARTY",
+    "text": "наушники"
+  },
+  {
+    "id": "R-3-011",
+    "audience": "PARTY",
+    "text": "ритм"
+  },
+  {
+    "id": "R-3-012",
+    "audience": "PARTY",
+    "text": "темп"
+  },
+  {
+    "id": "R-3-013",
+    "audience": "PARTY",
+    "text": "такт"
+  },
+  {
+    "id": "R-3-014",
+    "audience": "PARTY",
+    "text": "доля"
+  },
+  {
+    "id": "R-3-015",
+    "audience": "PARTY",
+    "text": "пауза"
+  },
+  {
+    "id": "R-3-016",
+    "audience": "PARTY",
+    "text": "нота"
+  },
+  {
+    "id": "R-3-017",
+    "audience": "PARTY",
+    "text": "гамма"
+  },
+  {
+    "id": "R-3-018",
+    "audience": "PARTY",
+    "text": "аккорд"
+  },
+  {
+    "id": "R-3-019",
+    "audience": "PARTY",
+    "text": "мотив"
+  },
+  {
+    "id": "R-3-020",
+    "audience": "PARTY",
+    "text": "припев"
+  },
+  {
+    "id": "R-3-021",
+    "audience": "PARTY",
+    "text": "куплет"
+  },
+  {
+    "id": "R-3-022",
+    "audience": "PARTY",
+    "text": "вступление"
+  },
+  {
+    "id": "R-3-023",
+    "audience": "PARTY",
+    "text": "финал"
+  },
+  {
+    "id": "R-3-024",
+    "audience": "PARTY",
+    "text": "бис"
+  },
+  {
+    "id": "R-3-025",
+    "audience": "PARTY",
+    "text": "антракт"
+  },
+  {
+    "id": "R-3-026",
+    "audience": "PARTY",
+    "text": "занавес"
+  },
+  {
+    "id": "R-3-027",
+    "audience": "PARTY",
+    "text": "афиша"
+  },
+  {
+    "id": "R-3-028",
+    "audience": "PARTY",
+    "text": "билетёр"
+  },
+  {
+    "id": "R-3-029",
+    "audience": "PARTY",
+    "text": "грим"
+  },
+  {
+    "id": "R-3-030",
+    "audience": "PARTY",
+    "text": "маска"
+  },
+  {
+    "id": "R-3-031",
+    "audience": "PARTY",
+    "text": "конфетти"
+  },
+  {
+    "id": "R-3-032",
+    "audience": "PARTY",
+    "text": "блёстки"
+  },
+  {
+    "id": "R-3-033",
+    "audience": "PARTY",
+    "text": "серпантин"
+  },
+  {
+    "id": "R-3-034",
+    "audience": "PARTY",
+    "text": "гирлянда"
+  },
+  {
+    "id": "R-3-035",
+    "audience": "PARTY",
+    "text": "неон"
+  },
+  {
+    "id": "R-3-036",
+    "audience": "PARTY",
+    "text": "прожектор"
+  },
+  {
+    "id": "R-3-037",
+    "audience": "PARTY",
+    "text": "лазер"
+  },
+  {
+    "id": "R-3-038",
+    "audience": "PARTY",
+    "text": "шар"
+  },
+  {
+    "id": "R-3-039",
+    "audience": "PARTY",
+    "text": "лента"
+  },
+  {
+    "id": "R-3-040",
+    "audience": "PARTY",
+    "text": "хлопушка"
+  },
+  {
+    "id": "R-3-041",
+    "audience": "PARTY",
+    "text": "танец"
+  },
+  {
+    "id": "R-3-042",
+    "audience": "PARTY",
+    "text": "шаг"
+  },
+  {
+    "id": "R-3-043",
+    "audience": "PARTY",
+    "text": "прыжок"
+  },
+  {
+    "id": "R-3-044",
+    "audience": "PARTY",
+    "text": "поворот"
+  },
+  {
+    "id": "R-3-045",
+    "audience": "PARTY",
+    "text": "поклон"
+  },
+  {
+    "id": "R-3-046",
+    "audience": "PARTY",
+    "text": "балет"
+  },
+  {
+    "id": "R-3-047",
+    "audience": "PARTY",
+    "text": "танго"
+  },
+  {
+    "id": "R-3-048",
+    "audience": "PARTY",
+    "text": "вальс"
+  },
+  {
+    "id": "R-3-049",
+    "audience": "PARTY",
+    "text": "сальса"
+  },
+  {
+    "id": "R-3-050",
+    "audience": "PARTY",
+    "text": "самба"
+  },
+  {
+    "id": "R-3-051",
+    "audience": "PARTY",
+    "text": "барабан"
+  },
+  {
+    "id": "R-3-052",
+    "audience": "PARTY",
+    "text": "тарелки"
+  },
+  {
+    "id": "R-3-053",
+    "audience": "PARTY",
+    "text": "бубен"
+  },
+  {
+    "id": "R-3-054",
+    "audience": "PARTY",
+    "text": "маракас"
+  },
+  {
+    "id": "R-3-055",
+    "audience": "PARTY",
+    "text": "ксилофон"
+  },
+  {
+    "id": "R-3-056",
+    "audience": "PARTY",
+    "text": "гитара"
+  },
+  {
+    "id": "R-3-057",
+    "audience": "PARTY",
+    "text": "банджо"
+  },
+  {
+    "id": "R-3-058",
+    "audience": "PARTY",
+    "text": "укулеле"
+  },
+  {
+    "id": "R-3-059",
+    "audience": "PARTY",
+    "text": "скрипка"
+  },
+  {
+    "id": "R-3-060",
+    "audience": "PARTY",
+    "text": "виолончель"
+  },
+  {
+    "id": "R-3-061",
+    "audience": "PARTY",
+    "text": "труба"
+  },
+  {
+    "id": "R-3-062",
+    "audience": "PARTY",
+    "text": "тромбон"
+  },
+  {
+    "id": "R-3-063",
+    "audience": "PARTY",
+    "text": "валторна"
+  },
+  {
+    "id": "R-3-064",
+    "audience": "PARTY",
+    "text": "кларнет"
+  },
+  {
+    "id": "R-3-065",
+    "audience": "PARTY",
+    "text": "флейта"
+  },
+  {
+    "id": "R-3-066",
+    "audience": "PARTY",
+    "text": "саксофон"
+  },
+  {
+    "id": "R-3-067",
+    "audience": "PARTY",
+    "text": "гобой"
+  },
+  {
+    "id": "R-3-068",
+    "audience": "PARTY",
+    "text": "фагот"
+  },
+  {
+    "id": "R-3-069",
+    "audience": "PARTY",
+    "text": "орган"
+  },
+  {
+    "id": "R-3-070",
+    "audience": "PARTY",
+    "text": "клавесин"
+  },
+  {
+    "id": "R-3-071",
+    "audience": "PARTY",
+    "text": "диджей"
+  },
+  {
+    "id": "R-3-072",
+    "audience": "PARTY",
+    "text": "певец"
+  },
+  {
+    "id": "R-3-073",
+    "audience": "PARTY",
+    "text": "актёр"
+  },
+  {
+    "id": "R-3-074",
+    "audience": "PARTY",
+    "text": "мим"
+  },
+  {
+    "id": "R-3-075",
+    "audience": "PARTY",
+    "text": "фокусник"
+  },
+  {
+    "id": "R-3-076",
+    "audience": "PARTY",
+    "text": "клоун"
+  },
+  {
+    "id": "R-3-077",
+    "audience": "PARTY",
+    "text": "жонглёр"
+  },
+  {
+    "id": "R-3-078",
+    "audience": "PARTY",
+    "text": "каскадёр"
+  },
+  {
+    "id": "R-3-079",
+    "audience": "PARTY",
+    "text": "акробат"
+  },
+  {
+    "id": "R-3-080",
+    "audience": "PARTY",
+    "text": "режиссёр"
+  },
+  {
+    "id": "R-3-081",
+    "audience": "PARTY",
+    "text": "кулисы"
+  },
+  {
+    "id": "R-3-082",
+    "audience": "PARTY",
+    "text": "костюм"
+  },
+  {
+    "id": "R-3-083",
+    "audience": "PARTY",
+    "text": "цилиндр"
+  },
+  {
+    "id": "R-3-084",
+    "audience": "PARTY",
+    "text": "воротник"
+  },
+  {
+    "id": "R-3-085",
+    "audience": "PARTY",
+    "text": "перчатка"
+  },
+  {
+    "id": "R-3-086",
+    "audience": "PARTY",
+    "text": "трость"
+  },
+  {
+    "id": "R-3-087",
+    "audience": "PARTY",
+    "text": "плащ"
+  },
+  {
+    "id": "R-3-088",
+    "audience": "PARTY",
+    "text": "корона"
+  },
+  {
+    "id": "R-3-089",
+    "audience": "PARTY",
+    "text": "веер"
+  },
+  {
+    "id": "R-3-090",
+    "audience": "PARTY",
+    "text": "парик"
+  },
+  {
+    "id": "R-3-091",
+    "audience": "PARTY",
+    "text": "овация"
+  },
+  {
+    "id": "R-3-092",
+    "audience": "PARTY",
+    "text": "восторг"
+  },
+  {
+    "id": "R-3-093",
+    "audience": "PARTY",
+    "text": "фурор"
+  },
+  {
+    "id": "R-3-094",
+    "audience": "PARTY",
+    "text": "шум"
+  },
+  {
+    "id": "R-3-095",
+    "audience": "PARTY",
+    "text": "топот"
+  },
+  {
+    "id": "R-3-096",
+    "audience": "PARTY",
+    "text": "свист"
+  },
+  {
+    "id": "R-3-097",
+    "audience": "PARTY",
+    "text": "эхо"
+  },
+  {
+    "id": "R-3-098",
+    "audience": "PARTY",
+    "text": "дискотека"
+  },
+  {
+    "id": "R-3-099",
+    "audience": "PARTY",
+    "text": "карнавал"
+  },
+  {
+    "id": "R-3-100",
+    "audience": "PARTY",
+    "text": "фестиваль"
+  },
+  {
+    "id": "R-4-001",
+    "audience": "18+",
+    "text": "свидание"
+  },
+  {
+    "id": "R-4-002",
+    "audience": "18+",
+    "text": "симпатия"
+  },
+  {
+    "id": "R-4-003",
+    "audience": "18+",
+    "text": "страсть"
+  },
+  {
+    "id": "R-4-004",
+    "audience": "18+",
+    "text": "роман"
+  },
+  {
+    "id": "R-4-005",
+    "audience": "18+",
+    "text": "флирт"
+  },
+  {
+    "id": "R-4-006",
+    "audience": "18+",
+    "text": "поцелуй"
+  },
+  {
+    "id": "R-4-007",
+    "audience": "18+",
+    "text": "нежность"
+  },
+  {
+    "id": "R-4-008",
+    "audience": "18+",
+    "text": "ревность"
+  },
+  {
+    "id": "R-4-009",
+    "audience": "18+",
+    "text": "разлука"
+  },
+  {
+    "id": "R-4-010",
+    "audience": "18+",
+    "text": "намёк"
+  },
+  {
+    "id": "R-4-011",
+    "audience": "18+",
+    "text": "кавалер"
+  },
+  {
+    "id": "R-4-012",
+    "audience": "18+",
+    "text": "спутница"
+  },
+  {
+    "id": "R-4-013",
+    "audience": "18+",
+    "text": "жених"
+  },
+  {
+    "id": "R-4-014",
+    "audience": "18+",
+    "text": "невеста"
+  },
+  {
+    "id": "R-4-015",
+    "audience": "18+",
+    "text": "сваха"
+  },
+  {
+    "id": "R-4-016",
+    "audience": "18+",
+    "text": "свидетель"
+  },
+  {
+    "id": "R-4-017",
+    "audience": "18+",
+    "text": "тамада"
+  },
+  {
+    "id": "R-4-018",
+    "audience": "18+",
+    "text": "холостяк"
+  },
+  {
+    "id": "R-4-019",
+    "audience": "18+",
+    "text": "поклонник"
+  },
+  {
+    "id": "R-4-020",
+    "audience": "18+",
+    "text": "пара"
+  },
+  {
+    "id": "R-4-021",
+    "audience": "18+",
+    "text": "букет"
+  },
+  {
+    "id": "R-4-022",
+    "audience": "18+",
+    "text": "роза"
+  },
+  {
+    "id": "R-4-023",
+    "audience": "18+",
+    "text": "лилия"
+  },
+  {
+    "id": "R-4-024",
+    "audience": "18+",
+    "text": "орхидея"
+  },
+  {
+    "id": "R-4-025",
+    "audience": "18+",
+    "text": "лаванда"
+  },
+  {
+    "id": "R-4-026",
+    "audience": "18+",
+    "text": "жасмин"
+  },
+  {
+    "id": "R-4-027",
+    "audience": "18+",
+    "text": "мята"
+  },
+  {
+    "id": "R-4-028",
+    "audience": "18+",
+    "text": "мускус"
+  },
+  {
+    "id": "R-4-029",
+    "audience": "18+",
+    "text": "аромат"
+  },
+  {
+    "id": "R-4-030",
+    "audience": "18+",
+    "text": "духи"
+  },
+  {
+    "id": "R-4-031",
+    "audience": "18+",
+    "text": "бар"
+  },
+  {
+    "id": "R-4-032",
+    "audience": "18+",
+    "text": "стойка"
+  },
+  {
+    "id": "R-4-033",
+    "audience": "18+",
+    "text": "бокал"
+  },
+  {
+    "id": "R-4-034",
+    "audience": "18+",
+    "text": "фужер"
+  },
+  {
+    "id": "R-4-035",
+    "audience": "18+",
+    "text": "рюмка"
+  },
+  {
+    "id": "R-4-036",
+    "audience": "18+",
+    "text": "штопор"
+  },
+  {
+    "id": "R-4-037",
+    "audience": "18+",
+    "text": "пробка"
+  },
+  {
+    "id": "R-4-038",
+    "audience": "18+",
+    "text": "этикетка"
+  },
+  {
+    "id": "R-4-039",
+    "audience": "18+",
+    "text": "лёд"
+  },
+  {
+    "id": "R-4-040",
+    "audience": "18+",
+    "text": "сироп"
+  },
+  {
+    "id": "R-4-041",
+    "audience": "18+",
+    "text": "лимонад"
+  },
+  {
+    "id": "R-4-042",
+    "audience": "18+",
+    "text": "коктейль"
+  },
+  {
+    "id": "R-4-043",
+    "audience": "18+",
+    "text": "аперитив"
+  },
+  {
+    "id": "R-4-044",
+    "audience": "18+",
+    "text": "дижестив"
+  },
+  {
+    "id": "R-4-045",
+    "audience": "18+",
+    "text": "сомелье"
+  },
+  {
+    "id": "R-4-046",
+    "audience": "18+",
+    "text": "графин"
+  },
+  {
+    "id": "R-4-047",
+    "audience": "18+",
+    "text": "поднос"
+  },
+  {
+    "id": "R-4-048",
+    "audience": "18+",
+    "text": "оливка"
+  },
+  {
+    "id": "R-4-049",
+    "audience": "18+",
+    "text": "лайм"
+  },
+  {
+    "id": "R-4-050",
+    "audience": "18+",
+    "text": "корица"
+  },
+  {
+    "id": "R-4-051",
+    "audience": "18+",
+    "text": "помада"
+  },
+  {
+    "id": "R-4-052",
+    "audience": "18+",
+    "text": "пудра"
+  },
+  {
+    "id": "R-4-053",
+    "audience": "18+",
+    "text": "румяна"
+  },
+  {
+    "id": "R-4-054",
+    "audience": "18+",
+    "text": "тушь"
+  },
+  {
+    "id": "R-4-055",
+    "audience": "18+",
+    "text": "лак"
+  },
+  {
+    "id": "R-4-056",
+    "audience": "18+",
+    "text": "маникюр"
+  },
+  {
+    "id": "R-4-057",
+    "audience": "18+",
+    "text": "причёска"
+  },
+  {
+    "id": "R-4-058",
+    "audience": "18+",
+    "text": "локон"
+  },
+  {
+    "id": "R-4-059",
+    "audience": "18+",
+    "text": "шпилька"
+  },
+  {
+    "id": "R-4-060",
+    "audience": "18+",
+    "text": "каблук"
+  },
+  {
+    "id": "R-4-061",
+    "audience": "18+",
+    "text": "платье"
+  },
+  {
+    "id": "R-4-062",
+    "audience": "18+",
+    "text": "смокинг"
+  },
+  {
+    "id": "R-4-063",
+    "audience": "18+",
+    "text": "бабочка"
+  },
+  {
+    "id": "R-4-064",
+    "audience": "18+",
+    "text": "галстук"
+  },
+  {
+    "id": "R-4-065",
+    "audience": "18+",
+    "text": "кольцо"
+  },
+  {
+    "id": "R-4-066",
+    "audience": "18+",
+    "text": "серьга"
+  },
+  {
+    "id": "R-4-067",
+    "audience": "18+",
+    "text": "кулон"
+  },
+  {
+    "id": "R-4-068",
+    "audience": "18+",
+    "text": "цепочка"
+  },
+  {
+    "id": "R-4-069",
+    "audience": "18+",
+    "text": "жемчуг"
+  },
+  {
+    "id": "R-4-070",
+    "audience": "18+",
+    "text": "бриллиант"
+  },
+  {
+    "id": "R-4-071",
+    "audience": "18+",
+    "text": "письмо"
+  },
+  {
+    "id": "R-4-072",
+    "audience": "18+",
+    "text": "конверт"
+  },
+  {
+    "id": "R-4-073",
+    "audience": "18+",
+    "text": "открытка"
+  },
+  {
+    "id": "R-4-074",
+    "audience": "18+",
+    "text": "валентинка"
+  },
+  {
+    "id": "R-4-075",
+    "audience": "18+",
+    "text": "подпись"
+  },
+  {
+    "id": "R-4-076",
+    "audience": "18+",
+    "text": "чернила"
+  },
+  {
+    "id": "R-4-077",
+    "audience": "18+",
+    "text": "печать"
+  },
+  {
+    "id": "R-4-078",
+    "audience": "18+",
+    "text": "марка"
+  },
+  {
+    "id": "R-4-079",
+    "audience": "18+",
+    "text": "адрес"
+  },
+  {
+    "id": "R-4-080",
+    "audience": "18+",
+    "text": "почтальон"
+  },
+  {
+    "id": "R-4-081",
+    "audience": "18+",
+    "text": "вечер"
+  },
+  {
+    "id": "R-4-082",
+    "audience": "18+",
+    "text": "рассвет"
+  },
+  {
+    "id": "R-4-083",
+    "audience": "18+",
+    "text": "полночь"
+  },
+  {
+    "id": "R-4-084",
+    "audience": "18+",
+    "text": "сумерки"
+  },
+  {
+    "id": "R-4-085",
+    "audience": "18+",
+    "text": "балкон"
+  },
+  {
+    "id": "R-4-086",
+    "audience": "18+",
+    "text": "терраса"
+  },
+  {
+    "id": "R-4-087",
+    "audience": "18+",
+    "text": "веранда"
+  },
+  {
+    "id": "R-4-088",
+    "audience": "18+",
+    "text": "набережная"
+  },
+  {
+    "id": "R-4-089",
+    "audience": "18+",
+    "text": "сквер"
+  },
+  {
+    "id": "R-4-090",
+    "audience": "18+",
+    "text": "бульвар"
+  },
+  {
+    "id": "R-4-091",
+    "audience": "18+",
+    "text": "тайна"
+  },
+  {
+    "id": "R-4-092",
+    "audience": "18+",
+    "text": "загадка"
+  },
+  {
+    "id": "R-4-093",
+    "audience": "18+",
+    "text": "секрет"
+  },
+  {
+    "id": "R-4-094",
+    "audience": "18+",
+    "text": "признание"
+  },
+  {
+    "id": "R-4-095",
+    "audience": "18+",
+    "text": "комплимент"
+  },
+  {
+    "id": "R-4-096",
+    "audience": "18+",
+    "text": "обещание"
+  },
+  {
+    "id": "R-4-097",
+    "audience": "18+",
+    "text": "интрига"
+  },
+  {
+    "id": "R-4-098",
+    "audience": "18+",
+    "text": "соблазн"
+  },
+  {
+    "id": "R-4-099",
+    "audience": "18+",
+    "text": "шарм"
+  },
+  {
+    "id": "R-4-100",
+    "audience": "18+",
+    "text": "харизма"
+  },
+  {
+    "id": "R-5-001",
+    "audience": "UNDERGROUND",
+    "text": "подвал"
+  },
+  {
+    "id": "R-5-002",
+    "audience": "UNDERGROUND",
+    "text": "тоннель"
+  },
+  {
+    "id": "R-5-003",
+    "audience": "UNDERGROUND",
+    "text": "люк"
+  },
+  {
+    "id": "R-5-004",
+    "audience": "UNDERGROUND",
+    "text": "решётка"
+  },
+  {
+    "id": "R-5-005",
+    "audience": "UNDERGROUND",
+    "text": "бетон"
+  },
+  {
+    "id": "R-5-006",
+    "audience": "UNDERGROUND",
+    "text": "кирпич"
+  },
+  {
+    "id": "R-5-007",
+    "audience": "UNDERGROUND",
+    "text": "асфальт"
+  },
+  {
+    "id": "R-5-008",
+    "audience": "UNDERGROUND",
+    "text": "гудрон"
+  },
+  {
+    "id": "R-5-009",
+    "audience": "UNDERGROUND",
+    "text": "гранит"
+  },
+  {
+    "id": "R-5-010",
+    "audience": "UNDERGROUND",
+    "text": "щебень"
+  },
+  {
+    "id": "R-5-011",
+    "audience": "UNDERGROUND",
+    "text": "граффити"
+  },
+  {
+    "id": "R-5-012",
+    "audience": "UNDERGROUND",
+    "text": "трафарет"
+  },
+  {
+    "id": "R-5-013",
+    "audience": "UNDERGROUND",
+    "text": "эскиз"
+  },
+  {
+    "id": "R-5-014",
+    "audience": "UNDERGROUND",
+    "text": "краска"
+  },
+  {
+    "id": "R-5-015",
+    "audience": "UNDERGROUND",
+    "text": "валик"
+  },
+  {
+    "id": "R-5-016",
+    "audience": "UNDERGROUND",
+    "text": "кисть"
+  },
+  {
+    "id": "R-5-017",
+    "audience": "UNDERGROUND",
+    "text": "баллон"
+  },
+  {
+    "id": "R-5-018",
+    "audience": "UNDERGROUND",
+    "text": "грунтовка"
+  },
+  {
+    "id": "R-5-019",
+    "audience": "UNDERGROUND",
+    "text": "штукатурка"
+  },
+  {
+    "id": "R-5-020",
+    "audience": "UNDERGROUND",
+    "text": "фасад"
+  },
+  {
+    "id": "R-5-021",
+    "audience": "UNDERGROUND",
+    "text": "подмостки"
+  },
+  {
+    "id": "R-5-022",
+    "audience": "UNDERGROUND",
+    "text": "андеграунд"
+  },
+  {
+    "id": "R-5-023",
+    "audience": "UNDERGROUND",
+    "text": "батл"
+  },
+  {
+    "id": "R-5-024",
+    "audience": "UNDERGROUND",
+    "text": "речитатив"
+  },
+  {
+    "id": "R-5-025",
+    "audience": "UNDERGROUND",
+    "text": "фристайл"
+  },
+  {
+    "id": "R-5-026",
+    "audience": "UNDERGROUND",
+    "text": "рифма"
+  },
+  {
+    "id": "R-5-027",
+    "audience": "UNDERGROUND",
+    "text": "панч"
+  },
+  {
+    "id": "R-5-028",
+    "audience": "UNDERGROUND",
+    "text": "семпл"
+  },
+  {
+    "id": "R-5-029",
+    "audience": "UNDERGROUND",
+    "text": "скретч"
+  },
+  {
+    "id": "R-5-030",
+    "audience": "UNDERGROUND",
+    "text": "винил"
+  },
+  {
+    "id": "R-5-031",
+    "audience": "UNDERGROUND",
+    "text": "кассета"
+  },
+  {
+    "id": "R-5-032",
+    "audience": "UNDERGROUND",
+    "text": "магнитофон"
+  },
+  {
+    "id": "R-5-033",
+    "audience": "UNDERGROUND",
+    "text": "катушка"
+  },
+  {
+    "id": "R-5-034",
+    "audience": "UNDERGROUND",
+    "text": "игла"
+  },
+  {
+    "id": "R-5-035",
+    "audience": "UNDERGROUND",
+    "text": "дорожка"
+  },
+  {
+    "id": "R-5-036",
+    "audience": "UNDERGROUND",
+    "text": "ремикс"
+  },
+  {
+    "id": "R-5-037",
+    "audience": "UNDERGROUND",
+    "text": "луп"
+  },
+  {
+    "id": "R-5-038",
+    "audience": "UNDERGROUND",
+    "text": "бас"
+  },
+  {
+    "id": "R-5-039",
+    "audience": "UNDERGROUND",
+    "text": "бочка"
+  },
+  {
+    "id": "R-5-040",
+    "audience": "UNDERGROUND",
+    "text": "малый"
+  },
+  {
+    "id": "R-5-041",
+    "audience": "UNDERGROUND",
+    "text": "трон"
+  },
+  {
+    "id": "R-5-042",
+    "audience": "UNDERGROUND",
+    "text": "скипетр"
+  },
+  {
+    "id": "R-5-043",
+    "audience": "UNDERGROUND",
+    "text": "мантия"
+  },
+  {
+    "id": "R-5-044",
+    "audience": "UNDERGROUND",
+    "text": "герб"
+  },
+  {
+    "id": "R-5-045",
+    "audience": "UNDERGROUND",
+    "text": "указ"
+  },
+  {
+    "id": "R-5-046",
+    "audience": "UNDERGROUND",
+    "text": "архив"
+  },
+  {
+    "id": "R-5-047",
+    "audience": "UNDERGROUND",
+    "text": "папка"
+  },
+  {
+    "id": "R-5-048",
+    "audience": "UNDERGROUND",
+    "text": "протокол"
+  },
+  {
+    "id": "R-5-049",
+    "audience": "UNDERGROUND",
+    "text": "штамп"
+  },
+  {
+    "id": "R-5-050",
+    "audience": "UNDERGROUND",
+    "text": "подполье"
+  },
+  {
+    "id": "R-5-051",
+    "audience": "UNDERGROUND",
+    "text": "сатира"
+  },
+  {
+    "id": "R-5-052",
+    "audience": "UNDERGROUND",
+    "text": "гротеск"
+  },
+  {
+    "id": "R-5-053",
+    "audience": "UNDERGROUND",
+    "text": "абсурд"
+  },
+  {
+    "id": "R-5-054",
+    "audience": "UNDERGROUND",
+    "text": "ирония"
+  },
+  {
+    "id": "R-5-055",
+    "audience": "UNDERGROUND",
+    "text": "сарказм"
+  },
+  {
+    "id": "R-5-056",
+    "audience": "UNDERGROUND",
+    "text": "фарс"
+  },
+  {
+    "id": "R-5-057",
+    "audience": "UNDERGROUND",
+    "text": "пародия"
+  },
+  {
+    "id": "R-5-058",
+    "audience": "UNDERGROUND",
+    "text": "шарж"
+  },
+  {
+    "id": "R-5-059",
+    "audience": "UNDERGROUND",
+    "text": "карикатура"
+  },
+  {
+    "id": "R-5-060",
+    "audience": "UNDERGROUND",
+    "text": "памфлет"
+  },
+  {
+    "id": "R-5-061",
+    "audience": "UNDERGROUND",
+    "text": "доклад"
+  },
+  {
+    "id": "R-5-062",
+    "audience": "UNDERGROUND",
+    "text": "рапорт"
+  },
+  {
+    "id": "R-5-063",
+    "audience": "UNDERGROUND",
+    "text": "казарма"
+  },
+  {
+    "id": "R-5-064",
+    "audience": "UNDERGROUND",
+    "text": "плац"
+  },
+  {
+    "id": "R-5-065",
+    "audience": "UNDERGROUND",
+    "text": "наряд"
+  },
+  {
+    "id": "R-5-066",
+    "audience": "UNDERGROUND",
+    "text": "сапог"
+  },
+  {
+    "id": "R-5-067",
+    "audience": "UNDERGROUND",
+    "text": "пилотка"
+  },
+  {
+    "id": "R-5-068",
+    "audience": "UNDERGROUND",
+    "text": "пряжка"
+  },
+  {
+    "id": "R-5-069",
+    "audience": "UNDERGROUND",
+    "text": "ремень"
+  },
+  {
+    "id": "R-5-070",
+    "audience": "UNDERGROUND",
+    "text": "устав"
+  },
+  {
+    "id": "R-5-071",
+    "audience": "UNDERGROUND",
+    "text": "караул"
+  },
+  {
+    "id": "R-5-072",
+    "audience": "UNDERGROUND",
+    "text": "сейф"
+  },
+  {
+    "id": "R-5-073",
+    "audience": "UNDERGROUND",
+    "text": "ключ"
+  },
+  {
+    "id": "R-5-074",
+    "audience": "UNDERGROUND",
+    "text": "замок"
+  },
+  {
+    "id": "R-5-075",
+    "audience": "UNDERGROUND",
+    "text": "засов"
+  },
+  {
+    "id": "R-5-076",
+    "audience": "UNDERGROUND",
+    "text": "щеколда"
+  },
+  {
+    "id": "R-5-077",
+    "audience": "UNDERGROUND",
+    "text": "задвижка"
+  },
+  {
+    "id": "R-5-078",
+    "audience": "UNDERGROUND",
+    "text": "тайник"
+  },
+  {
+    "id": "R-5-079",
+    "audience": "UNDERGROUND",
+    "text": "чердак"
+  },
+  {
+    "id": "R-5-080",
+    "audience": "UNDERGROUND",
+    "text": "лестница"
+  },
+  {
+    "id": "R-5-081",
+    "audience": "UNDERGROUND",
+    "text": "ночь"
+  },
+  {
+    "id": "R-5-082",
+    "audience": "UNDERGROUND",
+    "text": "тень"
+  },
+  {
+    "id": "R-5-083",
+    "audience": "UNDERGROUND",
+    "text": "контур"
+  },
+  {
+    "id": "R-5-084",
+    "audience": "UNDERGROUND",
+    "text": "силуэт"
+  },
+  {
+    "id": "R-5-085",
+    "audience": "UNDERGROUND",
+    "text": "отблеск"
+  },
+  {
+    "id": "R-5-086",
+    "audience": "UNDERGROUND",
+    "text": "гарь"
+  },
+  {
+    "id": "R-5-087",
+    "audience": "UNDERGROUND",
+    "text": "копоть"
+  },
+  {
+    "id": "R-5-088",
+    "audience": "UNDERGROUND",
+    "text": "дым"
+  },
+  {
+    "id": "R-5-089",
+    "audience": "UNDERGROUND",
+    "text": "туман"
+  },
+  {
+    "id": "R-5-090",
+    "audience": "UNDERGROUND",
+    "text": "смог"
+  },
+  {
+    "id": "R-5-091",
+    "audience": "UNDERGROUND",
+    "text": "грохот"
+  },
+  {
+    "id": "R-5-092",
+    "audience": "UNDERGROUND",
+    "text": "лязг"
+  },
+  {
+    "id": "R-5-093",
+    "audience": "UNDERGROUND",
+    "text": "скрип"
+  },
+  {
+    "id": "R-5-094",
+    "audience": "UNDERGROUND",
+    "text": "гул"
+  },
+  {
+    "id": "R-5-095",
+    "audience": "UNDERGROUND",
+    "text": "шорох"
+  },
+  {
+    "id": "R-5-096",
+    "audience": "UNDERGROUND",
+    "text": "шёпот"
+  },
+  {
+    "id": "R-5-097",
+    "audience": "UNDERGROUND",
+    "text": "стук"
+  },
+  {
+    "id": "R-5-098",
+    "audience": "UNDERGROUND",
+    "text": "щелчок"
+  },
+  {
+    "id": "R-5-099",
+    "audience": "UNDERGROUND",
+    "text": "скрежет"
+  },
+  {
+    "id": "R-5-100",
+    "audience": "UNDERGROUND",
+    "text": "раскат"
+  }
+]
