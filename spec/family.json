@@ -1,0 +1,722 @@
+[
+  {
+    "id": "F-E-001",
+    "text": "Кошка",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-002",
+    "text": "Собака",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-003",
+    "text": "Слон",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-004",
+    "text": "Обезьяна",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-005",
+    "text": "Заяц",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-006",
+    "text": "Медведь",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-007",
+    "text": "Пингвин",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-008",
+    "text": "Лягушка",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-009",
+    "text": "Курица",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-010",
+    "text": "Лошадь",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-011",
+    "text": "Самолёт",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-012",
+    "text": "Поезд",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-013",
+    "text": "Велосипед",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-014",
+    "text": "Автобус",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-015",
+    "text": "Корабль",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-016",
+    "text": "Зонтик",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-017",
+    "text": "Телефон",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-018",
+    "text": "Зубная щётка",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-019",
+    "text": "Ножницы",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-020",
+    "text": "Чайник",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-021",
+    "text": "Футболист",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-022",
+    "text": "Повар",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-023",
+    "text": "Врач",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-024",
+    "text": "Учитель",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-025",
+    "text": "Пожарный",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-026",
+    "text": "Рыбак",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-027",
+    "text": "Балерина",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-028",
+    "text": "Художник",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-029",
+    "text": "Снеговик",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-030",
+    "text": "Дед Мороз",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-031",
+    "text": "Буратино",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-032",
+    "text": "Колобок",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-033",
+    "text": "Гриб",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-034",
+    "text": "Арбуз",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-035",
+    "text": "Мороженое",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-036",
+    "text": "Гитара",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-037",
+    "text": "Барабан",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-038",
+    "text": "Пылесос",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-039",
+    "text": "Часы",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-E-040",
+    "text": "Бинокль",
+    "audience": "FAMILY",
+    "difficulty": "EASY"
+  },
+  {
+    "id": "F-M-001",
+    "text": "Сонный медведь",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-002",
+    "text": "Танцующий пингвин",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-003",
+    "text": "Кот в сапогах",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-004",
+    "text": "Голодный волк",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-005",
+    "text": "Говорящий попугай",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-006",
+    "text": "Черепаха на прогулке",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-007",
+    "text": "Пчелиный улей",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-008",
+    "text": "Паук плетёт паутину",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-009",
+    "text": "Запуск воздушного змея",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-010",
+    "text": "Лепка снеговика",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-011",
+    "text": "Катание на коньках",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-012",
+    "text": "Прыжок с парашютом",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-013",
+    "text": "Полёт на воздушном шаре",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-014",
+    "text": "Поездка на американских горках",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-015",
+    "text": "Переход через реку",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-016",
+    "text": "Поиск сокровищ",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-017",
+    "text": "Сбор грибов",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-018",
+    "text": "Приготовление блинов",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-019",
+    "text": "Украшение ёлки",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-020",
+    "text": "Распаковка подарка",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-021",
+    "text": "Уборка комнаты",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-022",
+    "text": "Опоздание в школу",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-023",
+    "text": "Потерянный ключ",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-024",
+    "text": "Разбитая чашка",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-025",
+    "text": "Сломанный велосипед",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-026",
+    "text": "Лопнувший воздушный шар",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-027",
+    "text": "Солнечный ожог",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-028",
+    "text": "Укус комара",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-029",
+    "text": "Зубная боль",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-030",
+    "text": "Космонавт в невесомости",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-031",
+    "text": "Дирижёр оркестра",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-032",
+    "text": "Фокусник с кроликом",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-033",
+    "text": "Археолог на раскопках",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-034",
+    "text": "Садовник поливает цветы",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-035",
+    "text": "Робот на зарядке",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-036",
+    "text": "Золушка на балу",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-037",
+    "text": "Русалка на берегу",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-038",
+    "text": "Рыцарь в доспехах",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-039",
+    "text": "Пиратский корабль",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-M-040",
+    "text": "Волшебная палочка",
+    "audience": "FAMILY",
+    "difficulty": "MEDIUM"
+  },
+  {
+    "id": "F-H-001",
+    "text": "Машина времени",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-002",
+    "text": "Солнечное затмение",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-003",
+    "text": "Северное сияние",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-004",
+    "text": "Извержение вулкана",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-005",
+    "text": "Мираж в пустыне",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-006",
+    "text": "Подводное царство",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-007",
+    "text": "Падающая звезда",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-008",
+    "text": "Круговорот воды в природе",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-009",
+    "text": "Магнитное притяжение",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-010",
+    "text": "Оптическая иллюзия",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-011",
+    "text": "Эхо в горах",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-012",
+    "text": "Невидимая стена",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-013",
+    "text": "Зеркальное отражение",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-014",
+    "text": "Замедленная съёмка",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-015",
+    "text": "Обратный отсчёт",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-016",
+    "text": "Замкнутый круг",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-017",
+    "text": "Цепная реакция",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-018",
+    "text": "Эффект домино",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-019",
+    "text": "Сила привычки",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-020",
+    "text": "Богатое воображение",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-021",
+    "text": "Взаимопомощь",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-022",
+    "text": "Сила воли",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-023",
+    "text": "Любопытство",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-024",
+    "text": "Нетерпение",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-025",
+    "text": "Вдохновение",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-026",
+    "text": "Воспоминание",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-027",
+    "text": "Чувство юмора",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-028",
+    "text": "Хорошие манеры",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-029",
+    "text": "Неожиданное совпадение",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-030",
+    "text": "Приятный сюрприз",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-031",
+    "text": "Делать из мухи слона",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-032",
+    "text": "Витать в облаках",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-033",
+    "text": "Искать иголку в стоге сена",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-034",
+    "text": "Водить за нос",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-035",
+    "text": "Держать язык за зубами",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-036",
+    "text": "Считать ворон",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-037",
+    "text": "Ломать голову",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-038",
+    "text": "Как снег на голову",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-039",
+    "text": "Семь раз отмерь, один раз отрежь",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  },
+  {
+    "id": "F-H-040",
+    "text": "Тише едешь — дальше будешь",
+    "audience": "FAMILY",
+    "difficulty": "HARD"
+  }
+]
