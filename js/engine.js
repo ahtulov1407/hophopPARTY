@@ -48,6 +48,26 @@ export function create(cfg,db){
   nextStage(s,db);return s
 }
 const baseGames=s=>s.cfg.team&&s.sides.every(m=>m.length>=2)?[1,2,3,4,7]:[1,2,3,4]
+export const teamWords=s=>s.cfg.team&&(s.game===1||s.game===3)
+function scheduleWordTurns(s){
+  // A short tiebreak gives both teams one more turn.
+  const cycles=s.tiebreak?1:Math.max(...s.order.map(side=>s.sides[side].length))
+  s.order=Array.from({length:cycles},()=>s.order).flat()
+  s.wordSchedule=true
+}
+export function restoreWordTurn(s){
+  if(!teamWords(s)||s.wordSchedule||!['play','handoff'].includes(s.phase))return
+  scheduleWordTurns(s)
+  s.lastWordSide=s.side
+  s.wordLeaders??={}
+  s.wordLeaders[s.side]=s.actor
+  if(s.turn===1){
+    const first=s.order[0],remaining=s.rot[s.game+'-'+first]||[]
+    const used=s.sides[first].filter(id=>!remaining.includes(id))
+    if(used.length===1)s.wordLeaders[first]=used[0]
+  }
+  s.pending=null
+}
 function nextStage(s,db){
   const game=s.cfg.game;s.round++
   if(game===5||game===6){
@@ -56,6 +76,10 @@ function nextStage(s,db){
   }else s.game=game
   s.turn=0;s.phase='handoff';s.remaining=0;s.pending=null
   s.order=shuffle(s.contenders)
+  if(teamWords(s)){
+    if(s.order[0]===s.lastWordSide)s.order.reverse()
+    scheduleWordTurns(s)
+  }
   if(s.game===4){
     s.qtype=(game===5||s.tiebreak)?shuffle(['exact','estimation'])[0]:'exact'
     s.qIndex=0;s.qSide=0;s.answers={};prepareQuiz(s,db)
@@ -74,7 +98,13 @@ function rotate(s,key,ids){
 }
 function prepareTurn(s){
   s.side=s.order[s.turn];const team=s.sides[s.side]
-  s.actor=rotate(s,s.game+'-'+s.side,team)
+  if(teamWords(s)){
+    s.wordLeaders??={}
+    const previous=team.indexOf(s.wordLeaders[s.side])
+    s.actor=team[(previous+1)%team.length]
+    s.wordLeaders[s.side]=s.actor
+    s.lastWordSide=s.side
+  }else s.actor=rotate(s,s.game+'-'+s.side,team)
   s.skips=0;s.draft='';s.card=null;s.phase='handoff'
   s.remaining=1000*(s.game===7?300:s.cfg.time[s.game]);s.pending=null
 }

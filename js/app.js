@@ -1,4 +1,4 @@
-import * as E from './engine.js?v=2.1'
+import * as E from './engine.js?v=2.2'
 import {read,write,prefs,setPrefs} from './storage.js'
 import {beats,unlock,cue,startBeat,stopBeat} from './audio.js'
 import {files,loadContent} from './content.js'
@@ -26,7 +26,7 @@ function tile(n){return btn('g'+n,(n===5?'<span class="dice-art" aria-hidden="tr
 function roster(){return s.cfg.team?'<details><summary>Состав команд</summary>'+s.sides.map((ids,i)=>'<p><b>'+esc(side(i))+'</b><br>'+ids.map(id=>esc(name(id))).join(' · ')+'</p>').join('')+'</details>':''}
 function board(){return [...s.scores.keys()].sort((a,b)=>s.scores[b]-s.scores[a]).map(i=>'<div class="score"><span>'+esc(side(i))+'</span><b>'+s.scores[i]+' PP</b></div>').join('')}
 function page(html,nav=false){
-  root.innerHTML='<header><b>hop<i>hop</i>PARTY</b><small>R02.1 · PINK UNDERGROUND</small></header>'+(nav?'<nav>'+['games','history','settings'].map((v,i)=>btn(v,['Игры','История','Настройки'][i],v===view?'current':'')).join('')+'</nav>':'')+'<section>'+html+'</section>'
+  root.innerHTML='<header><b>hop<i>hop</i>PARTY</b><small>R02.2 · PINK UNDERGROUND</small></header>'+(nav?'<nav>'+['games','history','settings'].map((v,i)=>btn(v,['Игры','История','Настройки'][i],v===view?'current':'')).join('')+'</nav>':'')+'<section>'+html+'</section>'
 }
 function home(){
   page((s?'<div class="panel"><h2>Партия сохранена</h2><p>'+esc(E.titles[s.cfg.game])+'</p>'+btn('resume','Продолжить','prime')+' '+btn('abandon','Удалить партию')+'</div>':'')+'<h1>Игры</h1><div class="hero">'+tile(5)+tile(6)+'</div>'+[1,2,3,4,7].map(tile).join(''),true)
@@ -114,6 +114,7 @@ function gameScreen(){
    '<fieldset><legend>Оценка выступления</legend>'+numberField('lines','Исполнено строк')+numberField('rhymes','Из них зарифмовано')+s.sides[1-s.side].map(i=>numberField('vote'+i,'Артистизм · '+name(i))).join('')+'</fieldset>'+btn('rapdone','Зафиксировать PP','prime')
  }else if(phase==='play'){
    body=liveClock()+'<p>'+esc(s.game===4?side(s.side):name(s.actor))+'</p>'
+   if(E.teamWords(s))body=liveClock()+'<p>'+esc(side(s.side))+' · Ведущий: '+esc(name(s.actor))+'</p>'
    if(s.game===7){body+='<div class="secret">'+s.block.map(esc).join(' · ')+'</div>'+btn('block','Другие пять слов')+'<label>Текст для MC<textarea id="draft">'+esc(s.draft)+'</textarea></label>'}
    else if(s.game===4){body+='<small>Раунд '+(s.qtype==='exact'?'I · Точный ответ':'II · Оценка числа')+' · вопрос '+(s.qIndex+1)+'</small><div class="secret">'+esc(s.card.question)+'</div><label>'+esc(s.card.unit||'Ваш ответ')+'<input autocomplete="off" id="draft" '+(s.qtype==='estimation'?'inputmode="decimal"':'')+' value="'+esc(s.draft)+'"></label>'+btn('submit','Зафиксировать ответ','prime')+' '+btn('blank','Без ответа')}
    else{
@@ -181,7 +182,9 @@ async function handle(a){
  }
  if(a==='music'){if(playing){stopBeat();playing=false}else if(settings.sound){startBeat(s.activeBeat);playing=true}render();return}
  if(deadline&&Date.now()>=deadline){deadline=0;s.remaining=0;E.timeout(s,db);save();render();return}
- capture()
+ const wordAction=E.teamWords(s)&&['ok','skip','fault'].includes(a)
+ if(wordAction&&deadline)s.remaining=Math.max(0,deadline-Date.now())
+ else capture()
  if(a==='early'){if(confirm('Завершить партию сейчас?')){stopBeat();playing=false;s.phase='end'}}
  if(a==='reveal'){E.reveal(s,db);signal('draw')}
  if(a==='block')E.block(s,db)
@@ -194,7 +197,7 @@ async function handle(a){
  if(a==='advance'){E.advance(s,db);if(s.phase==='end')signal('win')}
  if(a==='endturn')E.endTurn(s)
  if(a==='ok'||a==='skip'||a==='fault'){
-  if(a==='ok'&&!s.cfg.team&&s.game!==2||a==='skip'&&s.game===2&&s.cast.length>1)s.pending=a
+  if((a==='ok'&&!s.cfg.team&&s.game!==2)||(a==='skip'&&s.game===2&&s.cast.length>1))s.pending=a
   else {E.actionCard(s,db,a);signal(a==='ok'?'ok':a==='fault'||s.game===2?'fault':'draw')}
  }
  if(a==='backcard')s.pending=null
@@ -232,6 +235,7 @@ document.addEventListener('visibilitychange',()=>{if(document.hidden)pause()})
 window.addEventListener('pagehide',()=>{if(s){capture();save()}stopBeat()})
 async function init(){
  ;[s,history,custom,current]=await Promise.all([read('active'),read('history'),read('custom'),loadContent(2)])
+ if(s)E.restoreWordTurn(s)
  history??=[];custom??={};original=s&&!s.contentRevision?await loadContent(1):current;applyCustom()
  window.Telegram?.WebApp?.ready();window.Telegram?.WebApp?.expand();render()
 }

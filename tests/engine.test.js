@@ -92,3 +92,42 @@ test('Старые сохранения со строковыми настрой
   assert.deepEqual(new Set(E.quizPool(c,db,'exact').map(x=>x.difficulty)),new Set(expected))
  }
 })
+test('REM-005: порядок ведущих повторяется циклически и после равного счёта',()=>{
+ for(const game of [1,3]){
+  const s=E.create(cfg(game,6),db),hosts=[[],[]]
+  let previous=null
+  while(hosts[0].length<6||hosts[1].length<6){
+   if(s.phase==='table')E.advance(s,db)
+   assert.notEqual(s.side,previous)
+   previous=s.side;hosts[s.side].push(s.actor)
+   E.reveal(s,db);E.timeout(s,db)
+  }
+  for(const list of hosts){
+   assert.equal(new Set(list.slice(0,3)).size,3)
+   assert.deepEqual(list.slice(0,3),list.slice(3))
+  }
+ }
+})
+test('REM-005: восстановление второго хода из R02.1',()=>{
+ const s=E.create(cfg(3,6),db)
+ s.order=s.order.slice(0,2);delete s.wordSchedule;delete s.wordLeaders
+ const first=s.order[0],firstHost=s.actor
+ s.rot['3-'+first]=s.sides[first].filter(id=>id!==firstHost)
+ E.reveal(s,db);E.endTurn(s);E.reveal(s,db);s.remaining=17500
+ const snapshot=[s.side,s.actor,s.card.id,s.remaining]
+ E.restoreWordTurn(s);E.restoreWordTurn(s)
+ assert.equal(s.order.length,6)
+ assert.deepEqual([s.side,s.actor,s.card.id,s.remaining],snapshot)
+ E.timeout(s,db)
+ assert.equal(s.side,first);assert.notEqual(s.actor,firstHost)
+})
+test('REM-005: индивидуальный режим требует угадавшего',()=>{
+ for(const game of [1,3]){
+  const s=E.create(cfg(game,6,false),db);E.reveal(s,db)
+  const id=s.card.id,actor=s.actor,guesser=s.people.find(p=>p.id!==actor).id
+  E.actionCard(s,db,'ok');assert.equal(s.card.id,id);assert.ok(s.scores.every(n=>n===0))
+  E.actionCard(s,db,'ok',guesser)
+  assert.equal(s.scores[s.side],10)
+  assert.equal(s.scores[s.sides.findIndex(side=>side.includes(guesser))],10)
+ }
+})
