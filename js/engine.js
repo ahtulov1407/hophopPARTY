@@ -1,5 +1,9 @@
 export const titles={1:'Крокодил',2:'Фанты',3:'Ассоциации',4:'HopHopQuiz',5:'PARTY MIX',6:'BigHopParty',7:'HopHopRapBattle'}
 export const levels=['EASY','MEDIUM','HARD']
+export function selectedLevels(value){
+  if(value==='MIXED'||value==null)return [...levels]
+  return levels.filter(level=>Array.isArray(value)?value.includes(level):value===level)
+}
 export const cats=['FAMILY','FRIENDS','PARTY','18+','UNDERGROUND']
 export const shuffle=items=>{
   const result=[...items]
@@ -74,13 +78,14 @@ function prepareTurn(s){
   s.skips=0;s.draft='';s.card=null;s.phase='handoff'
   s.remaining=1000*(s.game===7?300:s.cfg.time[s.game]);s.pending=null
 }
-function eligible(s,db,key,diff){
-  return db[key].filter(x=>s.cfg.cats.includes(x.audience)&&(!diff||diff==='MIXED'||x.difficulty===diff))
+function eligible(cfg,db,key,diff){
+  const allowed=selectedLevels(diff)
+  return db[key].filter(x=>cfg.cats.includes(x.audience)&&(key==='rap_words'||allowed.includes(x.difficulty)))
 }
 export function newCard(s,db){
   const key=s.game===2?'forfeits':'words'
   const members=s.cfg.team?s.sides[s.side]:s.people.map(p=>p.id)
-  const pool=eligible(s,db,key,s.cfg.difficulty).filter(x=>!x.minParticipants||x.minParticipants<=members.length)
+  const pool=eligible(s.cfg,db,key,s.cfg.difficulty).filter(x=>!x.minParticipants||x.minParticipants<=members.length)
   s.card=draw(s,key,pool);s.pending=null
   if(s.game===2){
     let rest=shuffle(members.filter(i=>i!==s.actor))
@@ -88,7 +93,7 @@ export function newCard(s,db){
   }
 }
 export function block(s,db){
-  const pool=eligible(s,db,'rap_words'),ids=new Set(pool.map(x=>x.id))
+  const pool=eligible(s.cfg,db,'rap_words'),ids=new Set(pool.map(x=>x.id))
   const labels=new Set()
   s.block=[]
   for(let i=0;i<5;i++){
@@ -127,12 +132,19 @@ export function actionCard(s,db,action,id){
   newCard(s,db)
 }
 function quizCount(s){return s.cfg.game===5||s.tiebreak?1:s.cfg.quiz[s.qtype].count}
+export function quizPool(cfg,db,type){
+  const roundLevels=selectedLevels(cfg.quiz[type].diff)
+  // Older saves used independent quiz settings, including an already drawn plan.
+  const allowed=Array.isArray(cfg.difficulty)?roundLevels.filter(l=>cfg.difficulty.includes(l)):roundLevels
+  const topic=cfg.topics?.[type]
+  return eligible(cfg,db,'quiz_'+type,allowed).filter(x=>!topic||topic==='Все темы'||x.topic===topic)
+}
 function prepareQuiz(s,db){
   const exact=s.qtype==='exact',opts=s.cfg.quiz[s.qtype],key=exact?'quiz_exact':'quiz_estimation'
-  const topic=s.cfg.topics?.[s.qtype]
-  const pool=eligible(s,db,key,opts.diff).filter(x=>!topic||topic==='Все темы'||x.topic===topic)
+  const pool=quizPool(s.cfg,db,s.qtype)
   if(s.qSide===0&&s.qIndex===0){
-    s.plan=Array.from({length:quizCount(s)},()=>opts.diff==='MIXED'?shuffle([...new Set(pool.map(x=>x.difficulty))])[0]:opts.diff)
+    const available=[...new Set(pool.map(x=>x.difficulty))]
+    s.plan=Array.from({length:quizCount(s)},()=>shuffle(available)[0])
     s.quizFirst=s.cfg.team?[...s.order].sort((a,b)=>a-b):[...s.order]
   }
   s.side=(exact||s.qIndex%2===0?s.quizFirst:[...s.quizFirst].reverse())[s.qSide]

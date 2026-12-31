@@ -63,3 +63,32 @@ test('Рэп: ровно пять разных слов на границе пу
  assert.deepEqual(new Set(s.block.slice(0,2)),new Set(set.slice(98).map(x=>x.text)))
  E.block(s,db);assert.equal(s.remaining,300000);E.timeout(s,db);assert.equal(s.phase,'mcHandoff')
 })
+for(let mask=1;mask<8;mask++){
+ const selected=E.levels.filter((_,bit)=>mask&(1<<bit))
+ test('Колода '+selected.join('+'),()=>{
+  for(const game of [1,2,3,4]){
+   const c=cfg(game);c.difficulty=selected;c.cats=['FAMILY','PARTY']
+   const s=E.create(c,db)
+   if(game===4){
+    for(const type of ['exact','estimation']){
+     const expected=db['quiz_'+type].filter(x=>c.cats.includes(x.audience)&&selected.includes(x.difficulty))
+     assert.deepEqual(E.quizPool(c,db,type),expected)
+    }
+    assert.ok(s.plan.every(l=>selected.includes(l)))
+   }else{
+    const expected=db[game===2?'forfeits':'words'].filter(x=>c.cats.includes(x.audience)&&selected.includes(x.difficulty)&&(!x.minParticipants||x.minParticipants<=2))
+    const seen=new Set()
+    for(const _ of expected){E.newCard(s,db);seen.add(s.card.id)}
+    assert.deepEqual(seen,new Set(expected.map(x=>x.id)))
+   }
+  }
+ })
+}
+test('Старые сохранения со строковыми настройками сложности',()=>{
+ for(const old of ['MIXED',...E.levels]){
+  const expected=old==='MIXED'?E.levels:[old]
+  assert.deepEqual(E.selectedLevels(old),expected)
+  const c=cfg(4);c.difficulty='HARD';c.quiz.exact.diff=old
+  assert.deepEqual(new Set(E.quizPool(c,db,'exact').map(x=>x.difficulty)),new Set(expected))
+ }
+})

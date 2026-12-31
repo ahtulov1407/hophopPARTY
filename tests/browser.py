@@ -18,12 +18,33 @@ def run(browser,game):
         assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
     click(f'g{game}')
     assert not page.locator('#cat3').is_checked() and not page.locator('#cat4').is_checked()
+    levels=['EASY','MEDIUM','HARD']
+    start=page.locator('[data-a="start"]')
+    if game!=7:
+        for mask in range(8):
+            for bit,level in enumerate(levels):
+                page.locator('#diff'+level).set_checked(bool(mask & (1<<bit)))
+            assert start.is_enabled()==bool(mask)
+            width()
+        selected=[levels[(game-1)%3]]
+        for level in levels:
+            page.locator('#diff'+level).set_checked(level in selected)
+        if game in [4,5,6]:
+            page.locator('details').filter(has=page.locator('#exactdiffEASY')).locator('summary').click()
+            page.locator('#exactdiff'+selected[0]).uncheck()
+            assert start.is_disabled()
+            page.locator('#exactdiff'+selected[0]).check()
+            assert start.is_enabled()
     if not page.locator('#team').count()==0:page.locator('#team').check()
     if game==5:page.locator('#goal').fill('1')
     click('start')
     for _ in range(500):
         s=snap()
         width()
+        if game!=7:
+            assert s['cfg']['difficulty']==selected
+            if s.get('card'):
+                assert s['card']['difficulty'] in selected
         phase=s['phase']
         if phase=='end':
             click('finish')

@@ -1,4 +1,4 @@
-import * as E from './engine.js?v=2'
+import * as E from './engine.js?v=2.1'
 import {read,write,prefs,setPrefs} from './storage.js'
 import {beats,unlock,cue,startBeat,stopBeat} from './audio.js'
 import {files,loadContent} from './content.js'
@@ -26,36 +26,59 @@ function tile(n){return btn('g'+n,(n===5?'<span class="dice-art" aria-hidden="tr
 function roster(){return s.cfg.team?'<details><summary>Состав команд</summary>'+s.sides.map((ids,i)=>'<p><b>'+esc(side(i))+'</b><br>'+ids.map(id=>esc(name(id))).join(' · ')+'</p>').join('')+'</details>':''}
 function board(){return [...s.scores.keys()].sort((a,b)=>s.scores[b]-s.scores[a]).map(i=>'<div class="score"><span>'+esc(side(i))+'</span><b>'+s.scores[i]+' PP</b></div>').join('')}
 function page(html,nav=false){
-  root.innerHTML='<header><b>hop<i>hop</i>PARTY</b><small>R02 · PINK UNDERGROUND</small></header>'+(nav?'<nav>'+['games','history','settings'].map((v,i)=>btn(v,['Игры','История','Настройки'][i],v===view?'current':'')).join('')+'</nav>':'')+'<section>'+html+'</section>'
+  root.innerHTML='<header><b>hop<i>hop</i>PARTY</b><small>R02.1 · PINK UNDERGROUND</small></header>'+(nav?'<nav>'+['games','history','settings'].map((v,i)=>btn(v,['Игры','История','Настройки'][i],v===view?'current':'')).join('')+'</nav>':'')+'<section>'+html+'</section>'
 }
 function home(){
   page((s?'<div class="panel"><h2>Партия сохранена</h2><p>'+esc(E.titles[s.cfg.game])+'</p>'+btn('resume','Продолжить','prime')+' '+btn('abandon','Удалить партию')+'</div>':'')+'<h1>Игры</h1><div class="hero">'+tile(5)+tile(6)+'</div>'+[1,2,3,4,7].map(tile).join(''),true)
 }
 function defaultSetup(){
   let players=(settings.players||avatars.slice(0,4).map((avatar,i)=>({avatar,name:'Игрок '+(i+1),team:i%2}))).map(p=>({...p}))
-  return {game,players,team:[6,7].includes(game),random:true,cats:[...settings.cats||E.cats.slice(0,3)],difficulty:'MIXED',time:{1:60,2:60,3:60},goal:200,ranked:true,quiz:{exact:{count:5,seconds:30,diff:'MIXED'},estimation:{count:5,seconds:30,diff:'MIXED'}},topics:{exact:'Все темы',estimation:'Все темы'},beat:'Случайный',rapRounds:1}
+  return {game,players,team:[6,7].includes(game),random:true,cats:[...settings.cats||E.cats.slice(0,3)],difficulty:[...E.levels],time:{1:60,2:60,3:60},goal:200,ranked:true,quiz:{exact:{count:5,seconds:30,diff:[...E.levels]},estimation:{count:5,seconds:30,diff:[...E.levels]}},topics:{exact:'Все темы',estimation:'Все темы'},beat:'Случайный',rapRounds:1}
 }
 const scopes=()=>E.cats.map((c,i)=>check('cat'+i,c,setup.cats.includes(c))).join('')
+function difficultyChecks(prefix,values){
+ return '<fieldset class="difficulty"><legend>Сложность</legend>'+E.levels.map(l=>check(prefix+l,l,values.includes(l))).join('')+'</fieldset>'
+}
+const readLevels=prefix=>E.levels.filter(l=>$(prefix+l).checked)
+function difficultyMessage(){
+ if(!$('diffEASY'))return ''
+ const levels=readLevels('diff')
+ if(!levels.length)return 'Выберите хотя бы один уровень сложности.'
+ for(const [type,round] of [['exact','I'],['estimation','II']]){
+  if($(type+'diffEASY')&&!readLevels(type+'diff').some(l=>levels.includes(l)))
+   return 'Выберите в раунде '+round+' хотя бы один уровень из сложности колоды.'
+ }
+ return ''
+}
+function updateStart(){
+ const message=difficultyMessage()
+ root.querySelector('[data-a="start"]').disabled=Boolean(message)
+ $('difficultyNotice').textContent=message
+}
 function configure(){
  const comp=[5,6].includes(game),quiz=comp||game===4
- page(btn('games','‹ Игры')+'<h1>'+E.titles[game]+'</h1><p>'+rules[game]+'</p><fieldset><legend>Компания</legend>'+setup.players.map((p,i)=>'<div class="players"><select aria-label="Аватар '+(i+1)+'" id="av'+i+'">'+opt(avatars,p.avatar)+'</select><input id="p'+i+'" aria-label="Имя '+(i+1)+'" maxlength="28" value="'+esc(p.name)+'"><select aria-label="Команда '+(i+1)+'" id="t'+i+'" '+(!setup.team||setup.random?'disabled':'')+'>'+opt(['А','Б'],['А','Б'][p.team])+'</select></div>').join('')+btn('add','+ Игрок','',' '+(setup.players.length===8?'disabled':''))+' '+btn('remove','− Игрок','',setup.players.length===2?'disabled':'')+([6,7].includes(game)?'<p>Командная игра · минимум 2 × 2</p>':check('team','Две команды',setup.team))+(setup.team?check('random','Случайный состав команд',setup.random):'')+'</fieldset><fieldset><legend>Колода</legend>'+scopes()+'<small>FRIENDS и PARTY содержат утверждённые карточки с ненормативной лексикой. 18+ и UNDERGROUND включайте после устного согласия всех совершеннолетних участников.</small>'+select('diff','Сложность', [...E.levels,'MIXED'],setup.difficulty)+'</fieldset>'+check('ranked','Вести счёт PP',setup.ranked)+(game===5?'<label>Цель PP<input id="goal" type="number" min="1" list="goals" value="'+setup.goal+'"><datalist id="goals">'+opt([100,200,300,500,1000],0)+'</datalist></label>':'')+
+ page(btn('games','‹ Игры')+'<h1>'+E.titles[game]+'</h1><p>'+rules[game]+'</p><fieldset><legend>Компания</legend>'+setup.players.map((p,i)=>'<div class="players"><select aria-label="Аватар '+(i+1)+'" id="av'+i+'">'+opt(avatars,p.avatar)+'</select><input id="p'+i+'" aria-label="Имя '+(i+1)+'" maxlength="28" value="'+esc(p.name)+'"><select aria-label="Команда '+(i+1)+'" id="t'+i+'" '+(!setup.team||setup.random?'disabled':'')+'>'+opt(['А','Б'],['А','Б'][p.team])+'</select></div>').join('')+btn('add','+ Игрок','',' '+(setup.players.length===8?'disabled':''))+' '+btn('remove','− Игрок','',setup.players.length===2?'disabled':'')+([6,7].includes(game)?'<p>Командная игра · минимум 2 × 2</p>':check('team','Две команды',setup.team))+(setup.team?check('random','Случайный состав команд',setup.random):'')+'</fieldset><fieldset><legend>Колода</legend>'+scopes()+'<small>FRIENDS и PARTY содержат утверждённые карточки с ненормативной лексикой. 18+ и UNDERGROUND включайте после устного согласия всех совершеннолетних участников.</small>'+(game===7?'':difficultyChecks('diff',setup.difficulty))+'</fieldset>'+check('ranked','Вести счёт PP',setup.ranked)+(game===5?'<label>Цель PP<input id="goal" type="number" min="1" list="goals" value="'+setup.goal+'"><datalist id="goals">'+opt([100,200,300,500,1000],0)+'</datalist></label>':'')+
  [1,2,3].filter(n=>comp||n===game).map(n=>select('time'+n,E.titles[n]+' · секунды',[30,60,90,120],setup.time[n])).join('')+
- (quiz?['exact','estimation'].map((k,i)=>'<details><summary>Квиз · '+['Точный ответ','Оценка числа'][i]+'</summary>'+(game!==5?select(k+'count','Вопросов',[5,10,15,20],setup.quiz[k].count):'')+select(k+'sec','Секунд на ответ',[15,30,60],setup.quiz[k].seconds)+select(k+'diff','Сложность',[...E.levels,'MIXED'],setup.quiz[k].diff)+select(k+'topic','Тематика',['Все темы',...new Set(db['quiz_'+k].map(x=>x.topic).filter(Boolean))],setup.topics[k])+'</details>').join(''):'')+([5,6,7].includes(game)?select('beat','Инструментальный бит',['Случайный',...Object.keys(beats)],setup.beat):'')+([6,7].includes(game)?select('rapRounds','Рэп · выступлений каждой команды',[1,2,3,4],setup.rapRounds):'')+'<div class="actions">'+btn('start','Начать партию','prime')+'</div>')
+ (quiz?['exact','estimation'].map((k,i)=>'<details><summary>Квиз · '+['Точный ответ','Оценка числа'][i]+'</summary>'+(game!==5?select(k+'count','Вопросов',[5,10,15,20],setup.quiz[k].count):'')+select(k+'sec','Секунд на ответ',[15,30,60],setup.quiz[k].seconds)+difficultyChecks(k+'diff',setup.quiz[k].diff)+select(k+'topic','Тематика',['Все темы',...new Set(db['quiz_'+k].map(x=>x.topic).filter(Boolean))],setup.topics[k])+'</details>').join(''):'')+([5,6,7].includes(game)?select('beat','Инструментальный бит',['Случайный',...Object.keys(beats)],setup.beat):'')+([6,7].includes(game)?select('rapRounds','Рэп · выступлений каждой команды',[1,2,3,4],setup.rapRounds):'')+'<div id="difficultyNotice" role="status"></div><div class="actions">'+btn('start','Начать партию','prime')+'</div>')
+ updateStart()
 }
 function collect(){
  setup.players.forEach((p,i)=>Object.assign(p,{name:val('p'+i).trim(),avatar:val('av'+i),team:val('t'+i)==='А'?0:1}))
  if($('team'))setup.team=$('team').checked
  if($('random'))setup.random=$('random').checked
- setup.cats=E.cats.filter((_,i)=>$('cat'+i).checked);setup.difficulty=val('diff');setup.ranked=$('ranked').checked
+ setup.cats=E.cats.filter((_,i)=>$('cat'+i).checked)
+ if($('diffEASY'))setup.difficulty=readLevels('diff')
+ setup.ranked=$('ranked').checked
  if($('goal'))setup.goal=num('goal')
  for(let n of [1,2,3])if($('time'+n))setup.time[n]=num('time'+n)
- for(const k of ['exact','estimation'])if($(k+'sec'))setup.quiz[k]={count:$(k+'count')?num(k+'count'):1,seconds:num(k+'sec'),diff:val(k+'diff')}
+ for(const k of ['exact','estimation'])if($(k+'sec'))setup.quiz[k]={count:$(k+'count')?num(k+'count'):1,seconds:num(k+'sec'),diff:readLevels(k+'diff')}
  for(const k of ['exact','estimation'])if($(k+'topic'))setup.topics[k]=val(k+'topic')
  if($('rapRounds'))setup.rapRounds=num('rapRounds')
  if($('beat'))setup.beat=val('beat')
 }
 function start(){
  collect()
+ const issue=difficultyMessage();if(issue)throw Error(issue)
  if(setup.players.some(p=>!p.name)||!setup.cats.length)throw Error('Введите имена всех игроков и включите хотя бы одну категорию.')
  if([6,7].includes(game)&&setup.players.length<4)throw Error('Нужно минимум четыре игрока.')
  if(game===5&&(!Number.isSafeInteger(setup.goal)||setup.goal<1))throw Error('Введите положительную целую цель PP.')
@@ -65,7 +88,7 @@ function start(){
   if(Math.abs(setup.players.length-2*a)>1)throw Error('Составы команд могут отличаться максимум на одного игрока.')
  }
  if([4,5,6].includes(game))for(const k of ['exact','estimation']){
-   const pool=db['quiz_'+k].filter(x=>setup.cats.includes(x.audience)&&(setup.topics[k]==='Все темы'||x.topic===setup.topics[k])&&(setup.quiz[k].diff==='MIXED'||setup.quiz[k].diff===x.difficulty))
+   const pool=E.quizPool(setup,db,k)
    if(!pool.length)throw Error('Для раунда '+(k==='exact'?'I':'II')+' нет вопросов. Измените тематику, категорию или сложность.')
  }
  settings.players=structuredClone(setup.players);setPrefs(settings)
@@ -191,6 +214,7 @@ root.addEventListener('click',async e=>{const b=e.target.closest('button[data-a]
  try{await handle(a)}catch(err){error(err)}finally{busy=false}})
 root.addEventListener('change',e=>{
  const id=e.target.id
+ if(view==='setup'&&e.target.closest('.difficulty'))updateStart()
  if(id==='team'||id==='random'){collect();configure()}
  if(id==='sound'||id==='vib'){settings[id]=e.target.checked;setPrefs(settings);if(settings[id])signal('ok')}
  if(id==='collection'){editKey=val(id);editId='';editSearch='';render()}
