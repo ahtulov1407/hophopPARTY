@@ -41,13 +41,14 @@ export function draw(s,key,items){
   const picked=pool[Math.floor(Math.random()*pool.length)];used.push(picked.id);return picked
 }
 export function create(cfg,db){
+  if(cfg.players.length===2)cfg={...cfg,duel:true,team:false,ranked:true}
   const people=cfg.players.map((p,i)=>({...p,id:i}))
   const ids=shuffle(people.map(p=>p.id))
   const sides=cfg.team?[0,1].map(t=>ids.filter(i=>people[i].team===t)):ids.map(i=>[i])
   const s={id:crypto.randomUUID(),contentRevision:2,cfg,people,sides,scores:sides.map(()=>0),contenders:sides.map((_,i)=>i),stageBag:[],used:{},rot:{},cursor:0,round:0,log:[],review:[],mc:{},beat:cfg.beat}
   nextStage(s,db);return s
 }
-const baseGames=s=>s.cfg.team&&s.sides.every(m=>m.length>=2)?[1,2,3,4,7]:[1,2,3,4]
+const baseGames=s=>s.cfg.duel||s.cfg.team&&s.sides.every(m=>m.length>=2)?[1,2,3,4,7]:[1,2,3,4]
 export const teamWords=s=>s.cfg.team&&(s.game===1||s.game===3)
 function scheduleWordTurns(s){
   // A short tiebreak gives both teams one more turn.
@@ -71,11 +72,12 @@ export function restoreWordTurn(s){
 function nextStage(s,db){
   const game=s.cfg.game;s.round++
   if(game===5||game===6){
-    if(!s.stageBag.length)s.stageBag=shuffle(baseGames(s))
+    if(!s.stageBag.length)s.stageBag=shuffle(s.cfg.duel&&s.tiebreak?[4,7]:baseGames(s))
     s.game=s.stageBag.pop()
   }else s.game=game
   s.turn=0;s.phase='handoff';s.remaining=0;s.pending=null
   s.order=shuffle(s.contenders)
+  if(s.cfg.duel&&[1,2,3].includes(s.game)&&s.order[0]===s.lastDuelSide)s.order.reverse()
   if(teamWords(s)){
     if(s.order[0]===s.lastWordSide)s.order.reverse()
     scheduleWordTurns(s)
@@ -105,6 +107,7 @@ function prepareTurn(s){
     s.wordLeaders[s.side]=s.actor
     s.lastWordSide=s.side
   }else s.actor=rotate(s,s.game+'-'+s.side,team)
+  if(s.cfg.duel){s.lastDuelSide=s.side;s.soloBeat=s.cfg.beat||'Случайный'}
   s.skips=0;s.draft='';s.card=null;s.phase='handoff'
   s.remaining=1000*(s.game===7?300:s.cfg.time[s.game]);s.pending=null
 }
@@ -149,11 +152,13 @@ function playerSide(s,id){return s.sides.findIndex(t=>t.includes(id))}
 export function actionCard(s,db,action,id){
   if(s.phase!=='play'||![1,2,3].includes(s.game))return
   if(action==='skip'&&s.game!==2){if(s.skips===3)return;s.skips++}
-  else if(action==='fault'||action==='skip')award(s,s.game===2&&id!=null?playerSide(s,id):s.side,-10)
+  else if(action==='fault'||action==='skip')award(s,(s.game===2||s.cfg.duel)&&id!=null?playerSide(s,id):s.side,-10)
   else if(action==='ok'){
     if(s.game===2&&!s.cfg.team){
       const [shares,next]=splitPoints(10,s.cast.length,s.cursor);s.cursor=next
       ;[...s.cast].sort((a,b)=>a-b).forEach((v,i)=>award(s,playerSide(s,v),shares[i]))
+    }else if(s.cfg.duel){
+      award(s,s.side,10);award(s,1-s.side,10)
     }else{
       if(!s.cfg.team&&(id==null||id===s.actor))return
       award(s,s.side,10);if(!s.cfg.team)award(s,playerSide(s,id),10)
@@ -167,7 +172,12 @@ export function quizPool(cfg,db,type){
   // Older saves used independent quiz settings, including an already drawn plan.
   const allowed=Array.isArray(cfg.difficulty)?roundLevels.filter(l=>cfg.difficulty.includes(l)):roundLevels
   const topic=cfg.topics?.[type]
-  return eligible(cfg,db,'quiz_'+type,allowed).filter(x=>!topic||topic==='Все темы'||x.topic===topic)
+  const pool=eligible(cfg,db,'quiz_'+type,allowed).filter(x=>!topic||topic==='Все темы'||x.topic===topic)
+  if(cfg.duel&&type==='exact'){
+    const pairs=allowed.filter(level=>pool.filter(x=>x.difficulty===level).length>=2)
+    return pool.filter(x=>pairs.includes(x.difficulty))
+  }
+  return pool
 }
 function prepareQuiz(s,db){
   const exact=s.qtype==='exact',opts=s.cfg.quiz[s.qtype],key=exact?'quiz_exact':'quiz_estimation'
@@ -175,11 +185,16 @@ function prepareQuiz(s,db){
   if(s.qSide===0&&s.qIndex===0){
     const available=[...new Set(pool.map(x=>x.difficulty))]
     s.plan=Array.from({length:quizCount(s)},()=>shuffle(available)[0])
+    if(s.cfg.duel&&exact)s.firstQuestions=[]
     s.quizFirst=s.cfg.team?[...s.order].sort((a,b)=>a-b):[...s.order]
   }
   s.side=(exact||s.qIndex%2===0?s.quizFirst:[...s.quizFirst].reverse())[s.qSide]
   s.actor=null;s.phase='handoff';s.remaining=opts.seconds*1000;s.draft=''
-  if(exact||s.qSide===0)s.card=draw(s,key,pool.filter(x=>x.difficulty===s.plan[s.qIndex]))
+  if(exact||s.qSide===0){
+    const pairedId=s.cfg.duel&&exact&&s.qSide===1?s.firstQuestions[s.qIndex]:null
+    s.card=draw(s,key,pool.filter(x=>x.difficulty===s.plan[s.qIndex]&&x.id!==pairedId))
+    if(s.cfg.duel&&exact&&s.qSide===0)s.firstQuestions.push(s.card.id)
+  }
 }
 export function quizAnswer(s,db,value,manual=false){
   if(s.game!==4||!['play','judge'].includes(s.phase))return
@@ -227,7 +242,7 @@ export function advance(s,db){
   const done=s.tiebreak|| (s.cfg.game===5?max>=s.cfg.goal:s.cfg.game===6?!s.stageBag.length:true)
   if(done&&s.cfg.ranked){
     const top=s.contenders.filter(i=>s.scores[i]===max)
-    if(top.length===1){s.phase='end';return}
+    if(top.length===1||(s.cfg.duel&&[1,3].includes(s.cfg.game))){s.phase='end';return}
     s.contenders=top;s.tiebreak=true
     if([5,6].includes(s.cfg.game))s.stageBag=[]
   }else if(!s.cfg.ranked&&s.cfg.game!==5&&done){s.phase='end';return}
