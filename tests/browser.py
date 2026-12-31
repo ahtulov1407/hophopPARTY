@@ -53,7 +53,7 @@ def run(browser,game):
         elif s['game']==7:
             page.locator('#draft').fill('контрольная строка');before=snap()['block'];click('block')
             assert snap()['block']!=before
-            page.clock.fast_forward(121000);page.wait_for_selector('[data-a="perform"]')
+            page.clock.fast_forward(301000);page.wait_for_selector('[data-a="perform"]')
         else:
             if game==1 and not getattr(run,'restored',False):
                 for i in range(3):click('skip')

@@ -1,0 +1,2522 @@
+[
+  {
+    "id": "W-FAM-E-001",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "text": "Кошка",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-E-002",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "text": "Собака",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-E-003",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "text": "Слон",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-E-004",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "text": "Обезьяна",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-E-005",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "text": "Заяц",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-E-006",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "text": "Медведь",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-E-007",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "text": "Пингвин",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-E-008",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "text": "Лягушка",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-E-009",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "text": "Курица",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-E-010",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "text": "Лошадь",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-E-011",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "text": "Самолёт",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-E-012",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "text": "Поезд",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-E-013",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "text": "Велосипед",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-E-014",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "text": "Автобус",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-E-015",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "text": "Корабль",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-E-016",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "text": "Зонтик",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-E-017",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "text": "Телефон",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-E-018",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "text": "Зубная щётка",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-E-019",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "text": "Ножницы",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-E-020",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "text": "Чайник",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-E-021",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "text": "Футболист",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-E-022",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "text": "Повар",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-E-023",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "text": "Врач",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-E-024",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "text": "Учитель",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-E-025",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "text": "Пожарный",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-E-026",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "text": "Рыбак",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-E-027",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "text": "Балерина",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-E-028",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "text": "Художник",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-E-029",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "text": "Снеговик",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-E-030",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "text": "Дед Мороз",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-E-031",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "text": "Буратино",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-E-032",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "text": "Колобок",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-E-033",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "text": "Гриб",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-E-034",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "text": "Арбуз",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-E-035",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "text": "Мороженое",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-E-036",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "text": "Гитара",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-E-037",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "text": "Барабан",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-E-038",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "text": "Пылесос",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-E-039",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "text": "Часы",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-E-040",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "text": "Бинокль",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-M-001",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "text": "Сонный медведь",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-M-002",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "text": "Танцующий пингвин",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-M-003",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "text": "Кот в сапогах",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-M-004",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "text": "Голодный волк",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-M-005",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "text": "Говорящий попугай",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-M-006",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "text": "Черепаха на прогулке",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-M-007",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "text": "Пчелиный улей",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-M-008",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "text": "Паук плетёт паутину",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-M-009",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "text": "Запуск воздушного змея",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-M-010",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "text": "Лепка снеговика",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-M-011",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "text": "Катание на коньках",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-M-012",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "text": "Прыжок с парашютом",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-M-013",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "text": "Полёт на воздушном шаре",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-M-014",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "text": "Поездка на американских горках",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-M-015",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "text": "Переход через реку",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-M-016",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "text": "Поиск сокровищ",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-M-017",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "text": "Сбор грибов",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-M-018",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "text": "Приготовление блинов",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-M-019",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "text": "Украшение ёлки",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-M-020",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "text": "Распаковка подарка",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-M-021",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "text": "Уборка комнаты",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-M-022",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "text": "Опоздание в школу",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-M-023",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "text": "Потерянный ключ",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-M-024",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "text": "Разбитая чашка",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-M-025",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "text": "Сломанный велосипед",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-M-026",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "text": "Лопнувший воздушный шар",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-M-027",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "text": "Солнечный ожог",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-M-028",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "text": "Укус комара",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-M-029",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "text": "Зубная боль",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-M-030",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "text": "Космонавт в невесомости",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-M-031",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "text": "Дирижёр оркестра",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-M-032",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "text": "Фокусник с кроликом",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-M-033",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "text": "Археолог на раскопках",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-M-034",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "text": "Садовник поливает цветы",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-M-035",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "text": "Робот на зарядке",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-M-036",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "text": "Золушка на балу",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-M-037",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "text": "Русалка на берегу",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-M-038",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "text": "Рыцарь в доспехах",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-M-039",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "text": "Пиратский корабль",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-M-040",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "text": "Волшебная палочка",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-H-001",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "text": "Машина времени",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-H-002",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "text": "Солнечное затмение",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-H-003",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "text": "Северное сияние",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-H-004",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "text": "Извержение вулкана",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-H-005",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "text": "Мираж в пустыне",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-H-006",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "text": "Подводное царство",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-H-007",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "text": "Падающая звезда",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-H-008",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "text": "Круговорот воды в природе",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-H-009",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "text": "Магнитное притяжение",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-H-010",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "text": "Оптическая иллюзия",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-H-011",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "text": "Эхо в горах",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-H-012",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "text": "Невидимая стена",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-H-013",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "text": "Зеркальное отражение",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-H-014",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "text": "Замедленная съёмка",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-H-015",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "text": "Обратный отсчёт",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-H-016",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "text": "Замкнутый круг",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-H-017",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "text": "Цепная реакция",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-H-018",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "text": "Эффект домино",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-H-019",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "text": "Сила привычки",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-H-020",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "text": "Богатое воображение",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-H-021",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "text": "Взаимопомощь",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-H-022",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "text": "Сила воли",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-H-023",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "text": "Любопытство",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-H-024",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "text": "Нетерпение",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-H-025",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "text": "Вдохновение",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-H-026",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "text": "Воспоминание",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-H-027",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "text": "Чувство юмора",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-H-028",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "text": "Хорошие манеры",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-H-029",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "text": "Неожиданное совпадение",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-H-030",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "text": "Приятный сюрприз",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-H-031",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "text": "Делать из мухи слона",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-H-032",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "text": "Витать в облаках",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-H-033",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "text": "Искать иголку в стоге сена",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-H-034",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "text": "Водить за нос",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-H-035",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "text": "Держать язык за зубами",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-H-036",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "text": "Считать ворон",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-H-037",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "text": "Ломать голову",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-H-038",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "text": "Как снег на голову",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-H-039",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "text": "Семь раз отмерь, один раз отрежь",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FAM-H-040",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "text": "Тише едешь — дальше будешь",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-E-001",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "text": "Шашлычник",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-E-002",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "text": "Таксист",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-E-003",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "text": "Гопник",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-E-004",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "text": "Ботаник",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-E-005",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "text": "Тамада",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-E-006",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "text": "Халявщик",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-E-007",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "text": "Тормоз",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-E-008",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "text": "Задрот",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-E-009",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "text": "Качок",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-E-010",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "text": "Селфи",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-E-011",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "text": "Шаурма",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-E-012",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "text": "Похмелье",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-E-013",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "text": "Пивной живот",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-E-014",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "text": "Будильник",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-E-015",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "text": "Пробка на дороге",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-E-016",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "text": "Гаишник",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-E-017",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "text": "Диванный эксперт",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-E-018",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "text": "Рыбацкая байка",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-E-019",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "text": "Караоке",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-E-020",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "text": "Кальян",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-E-021",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "text": "Понты",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-E-022",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "text": "Храп",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-E-023",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "text": "Доширак",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-E-024",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "text": "Банщик",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-E-025",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "text": "Тусовщик",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-E-026",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "text": "Подзатыльник",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-E-027",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "text": "Пранк",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-E-028",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "text": "Болтун",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-E-029",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "text": "Сосед с перфоратором",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-E-030",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "text": "Тёща",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-E-031",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "text": "Обжора",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-E-032",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "text": "Пофигист",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-E-033",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "text": "Барахолка",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-E-034",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "text": "Лысина",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-E-035",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "text": "Пузырь из жвачки",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-E-036",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "text": "Пьяная походка",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-E-037",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "text": "Хитрец",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-E-038",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "text": "Нытик",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-E-039",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "text": "Хреновина",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-E-040",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "text": "Распиздяй",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-M-001",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "text": "Уснуть на собственной вечеринке",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-M-002",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "text": "Поймать такси под дождём",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-M-003",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "text": "Наступить на грабли",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-M-004",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "text": "Уронить телефон в унитаз",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-M-005",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "text": "Танцевать без чувства ритма",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-M-006",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "text": "Собирать мебель без инструкции",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-M-007",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "text": "Убегать от гуся",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-M-008",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "text": "Открывать бутылку ключами",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-M-009",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "text": "Застрять в лифте",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-M-010",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "text": "Объяснять бабушке интернет",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-M-011",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "text": "Делить последний кусок пиццы",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-M-012",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "text": "Перепутать чужую машину со своей",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-M-013",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "text": "Пытаться надеть тесные джинсы",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-M-014",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "text": "Петь в душе",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-M-015",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "text": "Прятаться от начальника",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-M-016",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "text": "Уговаривать друга пойти в спортзал",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-M-017",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "text": "Проиграть спор на желание",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-M-018",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "text": "Забыть имя собеседника",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-M-019",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "text": "Чихнуть с полным ртом",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-M-020",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "text": "Перепутать соль с сахаром",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-M-021",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "text": "Пытаться поймать комара ночью",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-M-022",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "text": "Изображать трезвого",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-M-023",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "text": "Заснуть в парикмахерской",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-M-024",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "text": "Потерять тапок на пляже",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-M-025",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "text": "Выбивать ковёр",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-M-026",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "text": "Делать ремонт после просмотра одного ролика",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-M-027",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "text": "Разбудить храпящего друга",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-M-028",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "text": "Спорить с навигатором",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-M-029",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "text": "Драться с пододеяльником",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-M-030",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "text": "Покупать ненужную хрень на распродаже",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-M-031",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "text": "Убегать от ос",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-M-032",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "text": "Готовить шашлык под ливнем",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-M-033",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "text": "Разговаривать с котом",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-M-034",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "text": "Пытаться незаметно уйти с работы",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-M-035",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "text": "Застрять в детских качелях",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-M-036",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "text": "Искать очки на собственной голове",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-M-037",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "text": "Торговаться на рынке",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-M-038",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "text": "Отмывать пригоревшую кастрюлю",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-M-039",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "text": "Вытаскивать машину из сугроба",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-M-040",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "text": "Снимать носки без помощи рук",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-H-001",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "text": "Дружеский подкол",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-H-002",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "text": "Кризис среднего возраста",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-H-003",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "text": "Синдром самозванца",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-H-004",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "text": "Понедельник после отпуска",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-H-005",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "text": "Жаба душит",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-H-006",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "text": "Медвежья услуга",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-H-007",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "text": "Двойной подбородок",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-H-008",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "text": "Эффект толпы",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-H-009",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "text": "Прокрастинация",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-H-010",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "text": "Неловкое молчание",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-H-011",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "text": "Диванная аналитика",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-H-012",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "text": "Потеря авторитета",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-H-013",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "text": "Сарказм",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-H-014",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "text": "Показная уверенность",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-H-015",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "text": "Плохая примета",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-H-016",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "text": "Коллективная безответственность",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-H-017",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "text": "Незваный гость",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-H-018",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "text": "Спор ради спора",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-H-019",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "text": "Ложная тревога",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-H-020",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "text": "Самоирония",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-H-021",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "text": "Стадное чувство",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-H-022",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "text": "Непрошеный совет",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-H-023",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "text": "Пассивная агрессия",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-H-024",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "text": "Чёрная полоса",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-H-025",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "text": "Кот наплакал",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-H-026",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "text": "Сесть в лужу",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-H-027",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "text": "Остаться у разбитого корыта",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-H-028",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "text": "Наступить на горло собственной песне",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-H-029",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "text": "Пускать пыль в глаза",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-H-030",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "text": "Сесть на шею",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-H-031",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "text": "Делить шкуру неубитого медведя",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-H-032",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "text": "Обвести вокруг пальца",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-H-033",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "text": "Лезть из кожи вон",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-H-034",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "text": "Прыгать выше головы",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-H-035",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "text": "Кормить завтраками",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-H-036",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "text": "Вешать лапшу на уши",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-H-037",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "text": "Зарыть талант в землю",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-H-038",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "text": "Ехать на чужом горбу",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-H-039",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "text": "Держать камень за пазухой",
+    "adultOnly": false
+  },
+  {
+    "id": "W-FRI-H-040",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "text": "Ни хрена не понимать",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-E-001",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "text": "Долбоёб",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-E-002",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "text": "Клоун",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-E-003",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "text": "Мумия",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-E-004",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "text": "Зомби",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-E-005",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "text": "Психопат",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-E-006",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "text": "Динозавр",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-E-007",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "text": "Инопланетянин",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-E-008",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "text": "Бомж",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-E-009",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "text": "Рок-звезда",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-E-010",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "text": "Папарацци",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-E-011",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "text": "Драгун",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-E-012",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "text": "Диджей",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-E-013",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "text": "Клоунский нос",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-E-014",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "text": "Смирительная рубашка",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-E-015",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "text": "Чёрт",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-E-016",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "text": "Бензопила",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-E-017",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "text": "Кувалда",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-E-018",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "text": "Барабашка",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-E-019",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "text": "Дискобол",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-E-020",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "text": "Маракас",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-E-021",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "text": "Бухло",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-E-022",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "text": "Рассол",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-E-023",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "text": "Конфетти",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-E-024",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "text": "Петарда",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-E-025",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "text": "Самогонщик",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-E-026",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "text": "Гадалка",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-E-027",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "text": "Шаман",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-E-028",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "text": "Дрессировщик",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-E-029",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "text": "Каскадёр",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-E-030",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "text": "Клофелинщик",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-E-031",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "text": "Каратист",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-E-032",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "text": "Фанатик",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-E-033",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "text": "Паникёр",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-E-034",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "text": "Еблан",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-E-035",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "text": "Чебупель",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-E-036",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "text": "Пиздабол",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-E-037",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "text": "Жополиз",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-E-038",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "text": "Пиздец",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-E-039",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "text": "Дебошир",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-E-040",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "text": "Оборотень",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-M-001",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "text": "Зомби на собеседовании",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-M-002",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "text": "Динозавр пытается завязать шнурки",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-M-003",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "text": "Бомж выиграл миллион",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-M-004",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "text": "Гадалка не угадала",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-M-005",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "text": "Диджей уснул за пультом",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-M-006",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "text": "Пьяный робот",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-M-007",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "text": "Клоун на серьёзном совещании",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-M-008",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "text": "Ограбление холодильника",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-M-009",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "text": "Каратист против дверной ручки",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-M-010",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "text": "Танец победившего таракана",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-M-011",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "text": "Свадьба двух пингвинов",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-M-012",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "text": "Допрос подозрительного голубя",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-M-013",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "text": "Побег из дурдома",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-M-014",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "text": "Курица с манией величия",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-M-015",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "text": "Похищение садового гнома",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-M-016",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "text": "Драка за пульт от телевизора",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-M-017",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "text": "Попытка оседлать страуса",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-M-018",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "text": "Операция по спасению пельменя",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-M-019",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "text": "Пьяный дирижёр",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-M-020",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "text": "Горилла на уроке балета",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-M-021",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "text": "Собеседование на должность Бога",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-M-022",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "text": "Сумасшедший профессор",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-M-023",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "text": "Бокс с собственной тенью",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-M-024",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "text": "Гопник в музее современного искусства",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-M-025",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "text": "Кот требует повышения зарплаты",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-M-026",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "text": "Инопланетянин изучает человеческий туалет",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-M-027",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "text": "Похмелье после корпоратива",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-M-028",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "text": "Суд над украденной сосиской",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-M-029",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "text": "Танцующий холодильник",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-M-030",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "text": "Паника при виде таракана",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-M-031",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "text": "Побег от разъярённой тёщи",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-M-032",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "text": "Охота на невидимого слона",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-M-033",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "text": "Рэп-баттл двух бабушек",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-M-034",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "text": "Человек застрял в костюме банана",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-M-035",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "text": "Собака изображает хозяина",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-M-036",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "text": "Пьяный фокусник потерял кролика",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-M-037",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "text": "Торжественное открытие мусорного бака",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-M-038",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "text": "Пингвин впервые увидел снеговика",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-M-039",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "text": "Супергерой боится высоты",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-M-040",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "text": "Попугай ругается матом",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-H-001",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "text": "Коллективное помешательство",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-H-002",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "text": "Теория заговора",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-H-003",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "text": "Абсолютный похуизм",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-H-004",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "text": "Эффект неожиданности",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-H-005",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "text": "Парадокс времени",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-H-006",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "text": "Массовая истерия",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-H-007",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "text": "Показательный идиотизм",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-H-008",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "text": "Потеря связи с реальностью",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-H-009",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "text": "Когнитивный диссонанс",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-H-010",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "text": "Апокалипсис",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-H-011",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "text": "Восстание машин",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-H-012",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "text": "Вторжение инопланетян",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-H-013",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "text": "Бунт против здравого смысла",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-H-014",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "text": "Бюрократический абсурд",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-H-015",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "text": "Искусственный интеллект",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-H-016",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "text": "Культ собственной личности",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-H-017",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "text": "Необъяснимое везение",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-H-018",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "text": "Гениальная тупость",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-H-019",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "text": "Бесконечный понедельник",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-H-020",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "text": "Синдром главного героя",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-H-021",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "text": "Профессиональное выгорание",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-H-022",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "text": "Принцип домино",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-H-023",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "text": "Эффект бабочки",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-H-024",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "text": "Параллельная вселенная",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-H-025",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "text": "Петля времени",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-H-026",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "text": "Телепортация",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-H-027",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "text": "Гравитационная аномалия",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-H-028",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "text": "Квантовый скачок",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-H-029",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "text": "Иллюзия контроля",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-H-030",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "text": "Внутренний демон",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-H-031",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "text": "Разговор с совестью",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-H-032",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "text": "Победа над здравым смыслом",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-H-033",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "text": "Триумф идиотизма",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-H-034",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "text": "Проклятие фараона",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-H-035",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "text": "Пир во время чумы",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-H-036",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "text": "Цирк уехал, клоуны остались",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-H-037",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "text": "Дурная голова ногам покоя не даёт",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-H-038",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "text": "Биться головой об стену",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-H-039",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "text": "Изобретать велосипед",
+    "adultOnly": false
+  },
+  {
+    "id": "W-PAR-H-040",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "text": "Выйти сухим из воды",
+    "adultOnly": false
+  }
+]

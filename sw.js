@@ -1,5 +1,5 @@
-const CACHE='hophopPARTY-R01-1'
-const PATHS=['./','./index.html','./style.css','./js/app.js','./js/audio.js','./js/storage.js','./js/engine.js',...['words','forfeits','quiz_exact','quiz_estimation','rap_words'].map(k=>'./data/'+k+'.json')]
+const CACHE='hophopPARTY-R02-1'
+const PATHS=['./','./index.html','./style.css','./js/app.js?v=2','./js/content.js','./js/audio.js','./js/storage.js','./js/engine.js?v=2',...['words','forfeits','quiz_exact','quiz_estimation','rap_words'].flatMap(k=>['./data/'+k+'.json','./data/r02/'+k+'.json'])]
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(PATHS))))
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('hophopPARTY-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())))
 self.addEventListener('fetch',e=>{

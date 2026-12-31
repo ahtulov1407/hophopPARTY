@@ -36,6 +36,6 @@ with sync_playwright() as pw:
     print('Five beat generators produced audio samples; vibration API invoked',flush=True)
     for i in range(21):
         click('games');click('g1');p.locator('#ranked').uncheck();click('start');click('early');click('finish')
-    assert p.locator('.panel').count()==20
+    p.wait_for_function("()=>document.querySelectorAll('.panel').length===20")
     print('History capped at 20 completed sessions',flush=True)
     browser.close()

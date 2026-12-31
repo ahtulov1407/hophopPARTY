@@ -6,12 +6,22 @@ export const shuffle=items=>{
   for(let i=result.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[result[i],result[j]]=[result[j],result[i]]}
   return result
 }
-export const norm=s=>String(s??'').trim().toLowerCase().replaceAll('ё','е').replace(/\s+/g,' ')
+export const norm=s=>String(s??'').normalize('NFKC').trim().toLowerCase().replaceAll('ё','е').replace(/\s+/g,' ')
 export const reward=d=>(levels.indexOf(d)+1)*10
 export function estimates(values,answer,max){
-  const distances=values.map(x=>x===null?Infinity:Math.abs(x-answer))
-  const best=Math.min(...distances)
-  return distances.map(x=>Number.isFinite(x)&&x===best?max:0)
+  // Compare exact base-ten integers at a shared scale, including decimal user input.
+  function decimal(value){
+    const [mantissa,exp='0']=String(value).toLowerCase().split('e')
+    const [whole,fraction='']=mantissa.split('.')
+    return {digits:BigInt((whole+fraction)||'0'),scale:fraction.length-Number(exp)}
+  }
+  const target=decimal(answer), entries=values.map(v=>v==null?null:decimal(v))
+  const scale=Math.max(target.scale,...entries.filter(Boolean).map(v=>v.scale))
+  const scaled=v=>v.digits*10n**BigInt(scale-v.scale)
+  const expected=scaled(target)
+  const distances=entries.map(v=>{if(!v)return null;const d=scaled(v)-expected;return d<0n?-d:d})
+  const best=distances.reduce((m,d)=>d!==null&&(m===null||d<m)?d:m,null)
+  return distances.map(d=>d!==null&&d===best?max:0)
 }
 export function splitPoints(total,count,cursor){
   const shares=Array(count).fill(Math.floor(total/count))
@@ -30,7 +40,7 @@ export function create(cfg,db){
   const people=cfg.players.map((p,i)=>({...p,id:i}))
   const ids=shuffle(people.map(p=>p.id))
   const sides=cfg.team?[0,1].map(t=>ids.filter(i=>people[i].team===t)):ids.map(i=>[i])
-  const s={id:crypto.randomUUID(),cfg,people,sides,scores:sides.map(()=>0),contenders:sides.map((_,i)=>i),stageBag:[],used:{},rot:{},cursor:0,round:0,log:[],review:[],mc:{},beat:cfg.beat}
+  const s={id:crypto.randomUUID(),contentRevision:2,cfg,people,sides,scores:sides.map(()=>0),contenders:sides.map((_,i)=>i),stageBag:[],used:{},rot:{},cursor:0,round:0,log:[],review:[],mc:{},beat:cfg.beat}
   nextStage(s,db);return s
 }
 const baseGames=s=>s.cfg.team&&s.sides.every(m=>m.length>=2)?[1,2,3,4,7]:[1,2,3,4]
@@ -62,7 +72,7 @@ function prepareTurn(s){
   s.side=s.order[s.turn];const team=s.sides[s.side]
   s.actor=rotate(s,s.game+'-'+s.side,team)
   s.skips=0;s.draft='';s.card=null;s.phase='handoff'
-  s.remaining=1000*(s.game===7?120:s.cfg.time[s.game]);s.pending=null
+  s.remaining=1000*(s.game===7?300:s.cfg.time[s.game]);s.pending=null
 }
 function eligible(s,db,key,diff){
   return db[key].filter(x=>s.cfg.cats.includes(x.audience)&&(!diff||diff==='MIXED'||x.difficulty===diff))
@@ -77,7 +87,22 @@ export function newCard(s,db){
     s.cast=[s.actor,...rest.slice(0,s.card.type==='group'?Math.max(2,Math.floor(Math.random()*rest.length)+1):s.card.type==='duo'?1:0)]
   }
 }
-export function block(s,db){s.block=Array.from({length:5},()=>draw(s,'rap_words',eligible(s,db,'rap_words')).text)}
+export function block(s,db){
+  const pool=eligible(s,db,'rap_words'),ids=new Set(pool.map(x=>x.id))
+  const labels=new Set()
+  s.block=[]
+  for(let i=0;i<5;i++){
+    const allowed=pool.filter(x=>!labels.has(norm(x.text)))
+    let used=s.used.rap_words??=[]
+    let choices=allowed.filter(x=>!used.includes(x.id))
+    if(!choices.length){
+      s.used.rap_words=used=used.filter(id=>!ids.has(id))
+      choices=allowed
+    }
+    const card=choices[Math.floor(Math.random()*choices.length)]
+    used.push(card.id);labels.add(norm(card.text));s.block.push(card.text)
+  }
+}
 export function reveal(s,db){
   if(s.phase!=='handoff')return
   s.phase='play'
@@ -120,7 +145,7 @@ export function quizAnswer(s,db,value,manual=false){
   if(exact){
     const correct=norm(value)!==''&&c.acceptedAnswers.some(x=>norm(x)===norm(value))
     if(!correct&&!manual&&norm(value)&&s.phase==='play'){s.phase='judge';s.draft=value;return}
-    const points=manual||correct?max:0
+    const points=norm(value)&&(manual||correct)?max:0
     award(s,s.side,points);s.review.push({q:c.question,a:c.acceptedAnswers[0],unit:'',entries:[[s.side,value,points]],why:c.explanation})
     if(++s.qIndex===quizCount(s)){s.qIndex=0;s.qSide++}
     if(s.qSide===s.order.length){

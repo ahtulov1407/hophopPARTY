@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "F-FAM-E-001",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "text": "Изобрази три эмоции подряд; остальные называют их.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FAM-E-002",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "text": "Придумай новое имя для игрушечного дракона.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FAM-E-003",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "text": "Расскажи смешную историю из трёх предложений.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FAM-E-004",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "text": "Покажи походку пингвина, не сходя далеко с места.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FAM-E-005",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "text": "Назови пять вещей, которые бывают круглыми.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FAM-E-006",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "text": "Изобрази оркестр: сыграй на трёх воображаемых инструментах.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FAM-E-007",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "text": "Скажи «доброе утро» голосами трёх сказочных персонажей.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FAM-E-008",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "text": "Придумай и покажи необычное приветствие без прикосновений.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FAM-E-009",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "text": "Назови три блюда, которые мог бы приготовить волшебник.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FAM-E-010",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "text": "Покажи, как засыпает огромный добрый великан.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FAM-E-011",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "text": "Объясни, почему коту нужна шляпа.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FAM-E-012",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "text": "Изобрази, как робот учится смеяться.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FAM-E-013",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "text": "Нарисуй пальцем в воздухе животное; пусть остальные угадают.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FAM-E-014",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "text": "Назови четыре предмета на одну выбранную организатором букву.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FAM-M-001",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "text": "Устрой прогноз погоды для сказочного острова.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FAM-M-002",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "text": "Придумай рекламу волшебной зубной щётки.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FAM-M-003",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "text": "Расскажи знакомую сказку тремя фразами, изменив концовку.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FAM-M-004",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "text": "Объясни инопланетянину, зачем люди пользуются зонтом.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FAM-M-005",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "text": "Составь короткий рассказ, используя слова «ключ», «снег», «дракон».",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FAM-M-006",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "text": "Вместе с добровольцем покажи немую сценку встречи двух роботов.",
+    "playersRequired": 2,
+    "group": true,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FAM-M-007",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "text": "Назови пять животных и придумай каждому профессию.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FAM-M-008",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "text": "Представь себя экскурсоводом по комнате; опиши три предмета как экспонаты.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FAM-M-009",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "text": "Изобрази спортивного комментатора, описывающего полёт мыльного пузыря.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FAM-M-010",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "text": "Придумай три новых применения пустой коробки.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FAM-M-011",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "text": "Сочини две рифмованные строки про любимый праздник.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FAM-M-012",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "text": "Вместе с добровольцем придумай смешной диалог двух чайников.",
+    "playersRequired": 2,
+    "group": true,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FAM-M-013",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "text": "Придумай загадку про предмет в комнате, не называя его.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FAM-H-001",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "text": "Расскажи историю от лица последнего снежного комочка весной.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FAM-H-002",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "text": "Объясни три простых правила игры, которую только что придумал.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FAM-H-003",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "text": "Сочини сказку с неожиданной доброй развязкой за пять предложений.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FAM-H-004",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "text": "Перечисли семь профессий и назови по одному инструменту каждой.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FAM-H-005",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "text": "Вместе с добровольцем устрой диалог между Солнцем и Луной.",
+    "playersRequired": 2,
+    "group": true,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FAM-H-006",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "text": "Расскажи о воображаемом путешествии, употребив пять названий цветов.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FAM-H-007",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "text": "Придумай три необычных способности героя и одну смешную слабость.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FAM-H-008",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "text": "Сыграй ведущего новостей в стране, где все предметы умеют говорить.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FAM-H-009",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "text": "Составь историю, в которой каждое следующее предложение длиннее предыдущего.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FAM-H-010",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "text": "Объясни слово «дружба» тремя примерами без употребления самого слова.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FAM-H-011",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "text": "Придумай семейный девиз и расшифруй его смысл.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FAM-H-012",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "text": "Вместе с добровольцем изобрази немую сцену спасения воображаемого воздушного змея.",
+    "playersRequired": 2,
+    "group": true,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FAM-H-013",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "text": "Расскажи одну историю сначала как страшилку, потом как комедию.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FRI-E-001",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "text": "Похвали каждого участника одним добрым необычным комплиментом.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FRI-E-002",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "text": "Изобрази человека, который впервые услышал свой голос на записи.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FRI-E-003",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "text": "Придумай название общего чата этой компании.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FRI-E-004",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "text": "Продай воображаемый будильник, который постоянно опаздывает.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FRI-E-005",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "text": "Покажи самую смешную походку офисного начальника.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FRI-E-006",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "text": "Назови три вещи, которые вечно теряются дома.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FRI-E-007",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "text": "Скажи тост за дружбу, не упоминая напитки.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FRI-E-008",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "text": "Изобрази удивление от счёта в кафе.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FRI-E-009",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "text": "Назови вымышленную причину опоздания на встречу.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FRI-E-010",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "text": "Придумай смешной пароль к холодильнику.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FRI-E-011",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "text": "Покажи жестами свой идеальный выходной.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FRI-E-012",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "text": "Изобрази кота, которому не платят за работу.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FRI-E-013",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "text": "Придумай название фильма про сегодняшний вечер.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FRI-E-014",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "text": "Расскажи без имён о смешной бытовой неудаче или придумай её.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FRI-M-001",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "text": "Проведи рекламу услуги «друг, который помнит все пароли».",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FRI-M-002",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "text": "Вместе с добровольцем сыграй спор навигатора и водителя.",
+    "playersRequired": 2,
+    "group": true,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FRI-M-003",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "text": "Изобрази продавца, который пытается продать пустой пакет как роскошь.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FRI-M-004",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "text": "Придумай три нелепых оправдания для забытого дня рождения.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FRI-M-005",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "text": "Выступи как тренер команды по лежанию на диване.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FRI-M-006",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "text": "Объясни бабушке, что такое мем, не употребляя английских слов.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FRI-M-007",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "text": "Устрой пресс-конференцию холодильника после ночного перекуса.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FRI-M-008",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "text": "Озвучь воображаемый ролик про сборку мебели без инструкции.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FRI-M-009",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "text": "Придумай три названия заведений с очень странным меню.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FRI-M-010",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "text": "Вместе с добровольцем разыграй звонок в службу спасения потерянного носка.",
+    "playersRequired": 2,
+    "group": true,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FRI-M-011",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "text": "Сочини рекламный слоган для старого тапка.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FRI-M-012",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "text": "Представь, что получил премию за прокрастинацию; произнеси благодарственную речь.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FRI-M-013",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "text": "Убедительно опровергни вымышленный слух, что ты тайно работаешь котом.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FRI-H-001",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "text": "Защити в воображаемом суде человека, съевшего последнюю пиццу.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FRI-H-002",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "text": "Придумай пять лайфхаков наоборот — бесполезных, но смешных.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FRI-H-003",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "text": "Расскажи одну вымышленную историю как блогер, диктор и соседка.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FRI-H-004",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "text": "Вместе с добровольцем проведи интервью для вакансии профессионального отдыхающего.",
+    "playersRequired": 2,
+    "group": true,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FRI-H-005",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "text": "Сделай тридцатисекундную лекцию о природе диванных экспертов.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FRI-H-006",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "text": "Придумай три новых праздника и объясни их традиции.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FRI-H-007",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "text": "Сочини четыре строки о ремонте, который длится вечность.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FRI-H-008",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "text": "Построй абсурдную, но связную теорию исчезновения зарядок.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FRI-H-009",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "text": "Убеди компанию, что понедельник заслуживает собственного выходного.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FRI-H-010",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "text": "Вместе с добровольцем сыграй переговоры двух соседей из-за шума воображаемого перфоратора.",
+    "playersRequired": 2,
+    "group": true,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FRI-H-011",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "text": "Опиши обычный поход в магазин как эпическое приключение.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FRI-H-012",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "text": "Придумай шуточный гороскоп для четырёх бытовых предметов.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-FRI-H-013",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "text": "Проведи короткий мастер-класс по идеальному опозданию, подчеркнув, что это пародия.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-PAR-E-001",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "text": "Станцуй верхней частью тела под воображаемый диско-бит.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-PAR-E-002",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "text": "Объяви всем, что начинается чемпионат по поеданию воображаемых чебупелей.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-PAR-E-003",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "text": "Придумай клубный псевдоним для себя.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-PAR-E-004",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "text": "Покажи реакцию человека, выигравшего мешок конфетти.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-PAR-E-005",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "text": "Изобрази без звука самый неудачный выход рок-звезды.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-PAR-E-006",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "text": "Придумай тост за бытовую технику.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-PAR-E-007",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "text": "Покажи эмоции диджея, у которого закончилась музыка.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-PAR-E-008",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "text": "Назови три максимально нелепых названия коктейлей без их приготовления.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-PAR-E-009",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "text": "Изобрази пришельца, который не понимает правила вечеринки.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-PAR-E-010",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "text": "Сделай воображаемое фото для обложки альбома.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-PAR-E-011",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "text": "Покажи три танцевальных движения сидя.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-PAR-E-012",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "text": "Придумай слоган вечеринки на другой планете.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-PAR-E-013",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "text": "Изобрази светскую хронику с вымышленными знаменитостями.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-PAR-E-014",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "text": "Объяви торжественное открытие пустой коробки.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-PAR-M-001",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "text": "Проведи аукцион воображаемой короны победителя караоке.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-PAR-M-002",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "text": "Вместе с добровольцем покажи переговоры двух диджеев за последний трек.",
+    "playersRequired": 2,
+    "group": true,
+    "adultOnly": false
+  },
+  {
+    "id": "F-PAR-M-003",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "text": "Изобрази свадебного ведущего на свадьбе двух холодильников.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-PAR-M-004",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "text": "Придумай и продемонстрируй три движения собственного танца.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-PAR-M-005",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "text": "Расскажи новость о том, что дискотека случайно переехала на Луну.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-PAR-M-006",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "text": "Прочитай вымышленный прогноз вечеринки голосом спортивного комментатора.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-PAR-M-007",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "text": "Проведи церемонию награждения невидимого танцора.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-PAR-M-008",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "text": "Вместе с добровольцем изобрази парный танец на расстоянии, без касания.",
+    "playersRequired": 2,
+    "group": true,
+    "adultOnly": false
+  },
+  {
+    "id": "F-PAR-M-009",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "text": "Придумай три правила этикета для зомби на корпоративе.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-PAR-M-010",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "text": "Сыграй фокусника, который потерял все свои фокусы.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-PAR-M-011",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "text": "Сочини куплет о празднике, где никто не знает повод.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-PAR-M-012",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "text": "Проведи короткую экскурсию по воображаемому VIP-залу для тараканов.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-PAR-M-013",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "text": "Покажи, как робот, динозавр и привидение танцуют один танец.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-PAR-H-001",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "text": "Веди импровизированный выпуск новостей во время нашествия танцующих холодильников.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-PAR-H-002",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "text": "Вместе с добровольцем разыграй суд над вымышленным организатором слишком громкой вечеринки.",
+    "playersRequired": 2,
+    "group": true,
+    "adultOnly": false
+  },
+  {
+    "id": "F-PAR-H-003",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "text": "Защити проект нового государственного праздника «День пульта».",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-PAR-H-004",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "text": "Расскажи легенду о происхождении конфетти в стиле документального кино.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-PAR-H-005",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "text": "Сочини четыре рифмованные строки про воображаемую катастрофу на дискотеке.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-PAR-H-006",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "text": "Придумай новый музыкальный жанр, объясни его правила и покажи характерный жест.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-PAR-H-007",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "text": "Вместе с добровольцем проведи интервью с танцующим призраком.",
+    "playersRequired": 2,
+    "group": true,
+    "adultOnly": false
+  },
+  {
+    "id": "F-PAR-H-008",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "text": "Сыграй три роли в одной сцене: охранник, рок-звезда и потерянный билет.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-PAR-H-009",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "text": "Продай компании идею вечеринки на необитаемом острове без электричества.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-PAR-H-010",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "text": "Объяви результаты чемпионата мира по неуклюжим танцам, придумав три вымышленных результата.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-PAR-H-011",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "text": "Объясни от лица пришельца, почему ритм музыки оказался загадкой Вселенной.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-PAR-H-012",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "text": "Составь манифест общества защиты одиноких носков на корпоративах.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-PAR-H-013",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "text": "Придумай правила театральной церемонии вручения приза самому абсурдному вымышленному персонажу.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": false
+  },
+  {
+    "id": "F-ADU-E-001",
+    "category": "18+",
+    "difficulty": "EASY",
+    "text": "Придумай псевдоним вымышленного ловеласа.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-ADU-E-002",
+    "category": "18+",
+    "difficulty": "EASY",
+    "text": "Скажи самый двусмысленный, но приличный комплимент воображаемому зеркалу.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-ADU-E-003",
+    "category": "18+",
+    "difficulty": "EASY",
+    "text": "Придумай название магазина белья для космонавтов.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-ADU-E-004",
+    "category": "18+",
+    "difficulty": "EASY",
+    "text": "Назови три самых нелепых места для первого свидания.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-ADU-E-005",
+    "category": "18+",
+    "difficulty": "EASY",
+    "text": "Изобрази реакцию героя комедии на неожиданный любовный намёк.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-ADU-E-006",
+    "category": "18+",
+    "difficulty": "EASY",
+    "text": "Придумай смешной заголовок газеты про ревнивого персонажа.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-ADU-E-007",
+    "category": "18+",
+    "difficulty": "EASY",
+    "text": "Назови три вещи, способные испортить романтический ужин.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-ADU-E-008",
+    "category": "18+",
+    "difficulty": "EASY",
+    "text": "Произнеси тост за холостяков — без обязательного употребления напитков.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-ADU-E-009",
+    "category": "18+",
+    "difficulty": "EASY",
+    "text": "Изобрази хвастливого персонажа, который боится сходить на свидание.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-ADU-E-010",
+    "category": "18+",
+    "difficulty": "EASY",
+    "text": "Придумай рекламу нарядного белья для манекена.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-ADU-E-011",
+    "category": "18+",
+    "difficulty": "EASY",
+    "text": "Назови вымышленный аромат духов с провокационным названием.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-ADU-E-012",
+    "category": "18+",
+    "difficulty": "EASY",
+    "text": "Придумай название романтической комедии о бывших.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-ADU-E-013",
+    "category": "18+",
+    "difficulty": "EASY",
+    "text": "Скажи фразу «у нас всё серьёзно» тремя разными интонациями.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-ADU-E-014",
+    "category": "18+",
+    "difficulty": "EASY",
+    "text": "Назови три безобидных признака того, что свидание пошло не по плану.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-ADU-M-001",
+    "category": "18+",
+    "difficulty": "MEDIUM",
+    "text": "Проведи пресс-конференцию вымышленного ловеласа, перепутавшего имена персонажей.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-ADU-M-002",
+    "category": "18+",
+    "difficulty": "MEDIUM",
+    "text": "Придумай три абсурдных пункта брачного договора двух миллионеров.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-ADU-M-003",
+    "category": "18+",
+    "difficulty": "MEDIUM",
+    "text": "Вместе с добровольцем сыграй разговор двух ведущих вымышленного шоу знакомств без личных признаний.",
+    "playersRequired": 2,
+    "group": true,
+    "adultOnly": true
+  },
+  {
+    "id": "F-ADU-M-004",
+    "category": "18+",
+    "difficulty": "MEDIUM",
+    "text": "Расскажи историю случайного свидания, где главным препятствием оказался будильник.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-ADU-M-005",
+    "category": "18+",
+    "difficulty": "MEDIUM",
+    "text": "Продай воображаемый пояс верности как музейный экспонат, не демонстрируя его применение.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-ADU-M-006",
+    "category": "18+",
+    "difficulty": "MEDIUM",
+    "text": "Сочини три неловких, но не оскорбительных фразы для вымышленного свидания.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-ADU-M-007",
+    "category": "18+",
+    "difficulty": "MEDIUM",
+    "text": "Сыграй сотрудника магазина для взрослых, рекламирующего подарочную упаковку.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-ADU-M-008",
+    "category": "18+",
+    "difficulty": "MEDIUM",
+    "text": "Придумай два названия курсов для вымышленных профессиональных ревнивцев.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-ADU-M-009",
+    "category": "18+",
+    "difficulty": "MEDIUM",
+    "text": "Сделай пародию на ведущего передачи о светских романах.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-ADU-M-010",
+    "category": "18+",
+    "difficulty": "MEDIUM",
+    "text": "Изобрази переговоры бывших супругов из-за вымышленного кота, сыграв обе роли.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-ADU-M-011",
+    "category": "18+",
+    "difficulty": "MEDIUM",
+    "text": "Придумай рекламную кампанию для отеля, где свидания всегда опаздывают.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-ADU-M-012",
+    "category": "18+",
+    "difficulty": "MEDIUM",
+    "text": "Разыграй монолог героя, обнаружившего любовное письмо в счёте за коммуналку.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-ADU-M-013",
+    "category": "18+",
+    "difficulty": "MEDIUM",
+    "text": "Сочини короткий диалог двух вымышленных персонажей, которые оба решили солгать о своей профессии.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-ADU-H-001",
+    "category": "18+",
+    "difficulty": "HARD",
+    "text": "Проведи суд над вымышленным персонажем, который обещал вечную любовь трём разным людям.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-ADU-H-002",
+    "category": "18+",
+    "difficulty": "HARD",
+    "text": "Вместе с добровольцем сыграй передачу о романтических провалах вымышленных знаменитостей.",
+    "playersRequired": 2,
+    "group": true,
+    "adultOnly": true
+  },
+  {
+    "id": "F-ADU-H-003",
+    "category": "18+",
+    "difficulty": "HARD",
+    "text": "Придумай четыре статьи конституции вымышленной Республики холостяков.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-ADU-H-004",
+    "category": "18+",
+    "difficulty": "HARD",
+    "text": "Выступи как научный эксперт по вымышленной болезни «хроническая френдзона».",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-ADU-H-005",
+    "category": "18+",
+    "difficulty": "HARD",
+    "text": "Составь три версии одного любовного письма: бюрократическую, поэтическую и абсурдную.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-ADU-H-006",
+    "category": "18+",
+    "difficulty": "HARD",
+    "text": "Придумай хитроумную, но явно вымышленную систему рейтинга неудачных свиданий.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-ADU-H-007",
+    "category": "18+",
+    "difficulty": "HARD",
+    "text": "Устрой презентацию приложения, которое переводит неловкое молчание в комплименты.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-ADU-H-008",
+    "category": "18+",
+    "difficulty": "HARD",
+    "text": "Сыграй три персонажа романтической комедии, встретившихся в одной очереди.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-ADU-H-009",
+    "category": "18+",
+    "difficulty": "HARD",
+    "text": "Сочини четыре рифмованные строки про провальный курортный роман вымышленного героя.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-ADU-H-010",
+    "category": "18+",
+    "difficulty": "HARD",
+    "text": "Придумай пять заголовков для сатирического журнала о любви и браке.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-ADU-H-011",
+    "category": "18+",
+    "difficulty": "HARD",
+    "text": "Вместе с добровольцем разыграй переговоры двух вымышленных сватов о невозможном брачном контракте.",
+    "playersRequired": 2,
+    "group": true,
+    "adultOnly": true
+  },
+  {
+    "id": "F-ADU-H-012",
+    "category": "18+",
+    "difficulty": "HARD",
+    "text": "Произнеси философскую речь о ревности от лица зеркала в спальне — без личных подробностей.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-ADU-H-013",
+    "category": "18+",
+    "difficulty": "HARD",
+    "text": "Придумай сюжет комедии о любовном треугольнике, в котором никто никому не изменял.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-UND-E-001",
+    "category": "UNDERGROUND",
+    "difficulty": "EASY",
+    "text": "Объяви торжественное открытие Министерства бесполезных дел.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-UND-E-002",
+    "category": "UNDERGROUND",
+    "difficulty": "EASY",
+    "text": "Придумай лозунг вымышленного общества профессиональных бездельников.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-UND-E-003",
+    "category": "UNDERGROUND",
+    "difficulty": "EASY",
+    "text": "Покажи жестами чиновника, делающего вид, что работает.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-UND-E-004",
+    "category": "UNDERGROUND",
+    "difficulty": "EASY",
+    "text": "Объясни, почему вымышленному дембелю нужна медаль за ожидание.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-UND-E-005",
+    "category": "UNDERGROUND",
+    "difficulty": "EASY",
+    "text": "Придумай название панк-группы из трёх слов.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-UND-E-006",
+    "category": "UNDERGROUND",
+    "difficulty": "EASY",
+    "text": "Произнеси надгробную речь по умершей батарейке пульта.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-UND-E-007",
+    "category": "UNDERGROUND",
+    "difficulty": "EASY",
+    "text": "Изобрази диктатора воображаемого муравейника.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-UND-E-008",
+    "category": "UNDERGROUND",
+    "difficulty": "EASY",
+    "text": "Придумай абсурдный налог на собственное эхо.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-UND-E-009",
+    "category": "UNDERGROUND",
+    "difficulty": "EASY",
+    "text": "Покажи реакцию коллектора, которому вместо денег принесли стихи.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-UND-E-010",
+    "category": "UNDERGROUND",
+    "difficulty": "EASY",
+    "text": "Назови три вымышленных должности в министерстве мракобесия.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-UND-E-011",
+    "category": "UNDERGROUND",
+    "difficulty": "EASY",
+    "text": "Изобрази демона, которому отказали в отпуске.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-UND-E-012",
+    "category": "UNDERGROUND",
+    "difficulty": "EASY",
+    "text": "Придумай рекламный слоган для пустого ломбарда.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-UND-E-013",
+    "category": "UNDERGROUND",
+    "difficulty": "EASY",
+    "text": "Произнеси пламенную речь против бессмысленной очереди.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-UND-E-014",
+    "category": "UNDERGROUND",
+    "difficulty": "EASY",
+    "text": "Придумай название подпольной газеты о бытовых катастрофах.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-UND-M-001",
+    "category": "UNDERGROUND",
+    "difficulty": "MEDIUM",
+    "text": "Проведи пресс-конференцию чиновника, потерявшего отчёт о потерянных отчётах.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-UND-M-002",
+    "category": "UNDERGROUND",
+    "difficulty": "MEDIUM",
+    "text": "Вместе с добровольцем сыграй собеседование на должность дежурного по пиздецу.",
+    "playersRequired": 2,
+    "group": true,
+    "adultOnly": true
+  },
+  {
+    "id": "F-UND-M-003",
+    "category": "UNDERGROUND",
+    "difficulty": "MEDIUM",
+    "text": "Произнеси речь патологоанатома на похоронах сломанного принтера.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-UND-M-004",
+    "category": "UNDERGROUND",
+    "difficulty": "MEDIUM",
+    "text": "Придумай три услуги вымышленной секты, торгующей хорошим настроением.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-UND-M-005",
+    "category": "UNDERGROUND",
+    "difficulty": "MEDIUM",
+    "text": "Сыграй прокурора в процессе против украденной котлеты.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-UND-M-006",
+    "category": "UNDERGROUND",
+    "difficulty": "MEDIUM",
+    "text": "Придумай лозунги для митинга против бесконечных совещаний.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-UND-M-007",
+    "category": "UNDERGROUND",
+    "difficulty": "MEDIUM",
+    "text": "Изобрази начальника, который требует сделать абсолютно круглым воображаемый квадратный сугроб.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-UND-M-008",
+    "category": "UNDERGROUND",
+    "difficulty": "MEDIUM",
+    "text": "Проведи аукцион невыполнимых предвыборных обещаний вымышленных кандидатов.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-UND-M-009",
+    "category": "UNDERGROUND",
+    "difficulty": "MEDIUM",
+    "text": "Придумай объяснение для демона, опоздавшего на экзорцизм.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-UND-M-010",
+    "category": "UNDERGROUND",
+    "difficulty": "MEDIUM",
+    "text": "Вместе с добровольцем сыграй собеседование в фирму, которая продаёт воздух — явно сатирическую.",
+    "playersRequired": 2,
+    "group": true,
+    "adultOnly": true
+  },
+  {
+    "id": "F-UND-M-011",
+    "category": "UNDERGROUND",
+    "difficulty": "MEDIUM",
+    "text": "Сочини инструкцию из трёх абсурдных пунктов по борьбе с принудительным энтузиазмом.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-UND-M-012",
+    "category": "UNDERGROUND",
+    "difficulty": "MEDIUM",
+    "text": "Расскажи историю банкротства вымышленного ларька по продаже бессмертия.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-UND-M-013",
+    "category": "UNDERGROUND",
+    "difficulty": "MEDIUM",
+    "text": "Придумай речь панк-музыканта, которого назначили заведующим библиотекой.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-UND-H-001",
+    "category": "UNDERGROUND",
+    "difficulty": "HARD",
+    "text": "Составь сатирический закон из пяти статей о государственном контроле над храпом.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-UND-H-002",
+    "category": "UNDERGROUND",
+    "difficulty": "HARD",
+    "text": "Вместе с добровольцем проведи дебаты двух вымышленных кандидатов на пост управдома аду.",
+    "playersRequired": 2,
+    "group": true,
+    "adultOnly": true
+  },
+  {
+    "id": "F-UND-H-003",
+    "category": "UNDERGROUND",
+    "difficulty": "HARD",
+    "text": "Сыграй следователя, подозреваемого и адвоката в деле о пропавшем степлере.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-UND-H-004",
+    "category": "UNDERGROUND",
+    "difficulty": "HARD",
+    "text": "Сочини похоронный марш словами для окончательно севшего аккумулятора — без заимствованной музыки.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-UND-H-005",
+    "category": "UNDERGROUND",
+    "difficulty": "HARD",
+    "text": "Придумай три реформы бюрократии, которые только увеличат бюрократию.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-UND-H-006",
+    "category": "UNDERGROUND",
+    "difficulty": "HARD",
+    "text": "Выступи от лица воображаемого крематория на выставке абсурдных услуг.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-UND-H-007",
+    "category": "UNDERGROUND",
+    "difficulty": "HARD",
+    "text": "Объясни философию вымышленного культа квадратного сугроба, высмеивая сам культ.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-UND-H-008",
+    "category": "UNDERGROUND",
+    "difficulty": "HARD",
+    "text": "Вместе с добровольцем разыграй заседание комитета по борьбе с бессмысленными комитетами.",
+    "playersRequired": 2,
+    "group": true,
+    "adultOnly": true
+  },
+  {
+    "id": "F-UND-H-009",
+    "category": "UNDERGROUND",
+    "difficulty": "HARD",
+    "text": "Сочини четыре рифмованные строки про казённую показуху.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-UND-H-010",
+    "category": "UNDERGROUND",
+    "difficulty": "HARD",
+    "text": "Проведи сатирическую лекцию о вымышленной экономике, в которой время оплачивается бумажными справками.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-UND-H-011",
+    "category": "UNDERGROUND",
+    "difficulty": "HARD",
+    "text": "Придумай сюжет чёрной комедии о покойнике, которого неожиданно повысили после смерти.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-UND-H-012",
+    "category": "UNDERGROUND",
+    "difficulty": "HARD",
+    "text": "Выступи как адвокат совести вымышленного продажного чиновника, не оправдывая коррупцию.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  },
+  {
+    "id": "F-UND-H-013",
+    "category": "UNDERGROUND",
+    "difficulty": "HARD",
+    "text": "Придумай музейную экскурсию о человеческих пороках, используя только вымышленные экспонаты.",
+    "playersRequired": 1,
+    "group": false,
+    "adultOnly": true
+  }
+]

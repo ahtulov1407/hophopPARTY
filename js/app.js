@@ -1,16 +1,17 @@
-import * as E from './engine.js'
+import * as E from './engine.js?v=2'
 import {read,write,prefs,setPrefs} from './storage.js'
 import {beats,unlock,cue,startBeat,stopBeat} from './audio.js'
-const root=document.querySelector('#app'),files=['words','forfeits','quiz_exact','quiz_estimation','rap_words']
+import {files,loadContent} from './content.js'
+const root=document.querySelector('#app')
 const icons=['','🐊','🎭','💬','🧠','🎲','🏆','🎤'],avatars=['🦊','🐼','🦁','🐸','🦉','🐙','🐯','🐧']
-const rules={1:'Показывай жестами и мимикой, без слов и звуков. За ход можно пропустить три карточки. Угадано — 10 PP, нарушение — минус 10.',2:'Выполняйте задания указанным составом. Организатор подтверждает выполнение. За задание 10 PP, за пропуск или отказ −10 PP. Время истекло — 0.',3:'Объясняй словами или жестами. Само слово, однокоренные слова и прямой перевод запрещены. Три пропуска, за нарушение −10 PP.',4:'Сначала ответьте текстом, затем оцените число. Вторая половина проходит с закрытыми ответами. Ближайший ответ получает всю награду, при равенстве — каждый лидер.',5:'Одна случайная дисциплина на круг. Играйте до цели PP и завершите круг для всех соперников.',6:'Пять дисциплин в случайном порядке. Суммируйте PP после каждого этапа.',7:'MC отворачивается. Команда пишет текст за 120 секунд. Затем MC читает его без ограничения времени. Рифмы считает организатор, артистизм оценивают соперники.'}
+const rules={1:'Показывай жестами и мимикой, без слов и звуков. За ход можно пропустить три карточки. Угадано — 10 PP, нарушение — минус 10.',2:'Выполняйте задания указанным составом. Организатор подтверждает выполнение. За задание 10 PP, за пропуск или отказ −10 PP. Время истекло — 0.',3:'Объясняй словами или жестами. Само слово, однокоренные слова и прямой перевод запрещены. Три пропуска, за нарушение −10 PP.',4:'Сначала ответьте текстом, затем оцените число. Вторая половина проходит с закрытыми ответами. Ближайший ответ получает всю награду, при равенстве — каждый лидер.',5:'Одна случайная дисциплина на круг. Играйте до цели PP и завершите круг для всех соперников.',6:'Пять дисциплин в случайном порядке. Суммируйте PP после каждого этапа.',7:'MC отворачивается. Команда пишет текст за 300 секунд. Затем MC читает его без ограничения времени. Рифмы считает организатор, артистизм оценивают соперники.'}
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c])
 const opt=(values,v)=>values.map(x=>'<option '+(String(x)===String(v)?'selected':'')+'>'+esc(x)+'</option>').join('')
 const btn=(a,t,cl='',attrs='')=>'<button data-a="'+a+'" class="'+cl+'" '+attrs+'>'+t+'</button>'
 const select=(id,label,values,v)=>'<label>'+label+'<select id="'+id+'">'+opt(values,v)+'</select></label>'
 const check=(id,t,on)=>'<label class="check"><input type="checkbox" id="'+id+'" '+(on?'checked':'')+'> '+esc(t)+'</label>'
 const $=id=>document.getElementById(id),val=id=>$(id).value,num=id=>Number(val(id))
-let settings={sound:true,vib:true,...prefs()},s,history,db,original,custom,view='games',game=5,setup,deadline=0,held=false,playing=false,editKey='words',editId='',editSearch=''
+let settings={sound:true,vib:true,...prefs()},s,history,db,original,current,custom,view='games',game=5,setup,deadline=0,held=false,playing=false,editKey='words',editId='',editSearch=''
 function historyRow(){return {id:s.id,game:s.cfg.game,date:Date.now(),rows:s.scores.map((points,i)=>({name:side(i),points}))}}
 const save=()=>{
   const values={active:s?structuredClone(s):null}
@@ -25,7 +26,7 @@ function tile(n){return btn('g'+n,(n===5?'<span class="dice-art" aria-hidden="tr
 function roster(){return s.cfg.team?'<details><summary>Состав команд</summary>'+s.sides.map((ids,i)=>'<p><b>'+esc(side(i))+'</b><br>'+ids.map(id=>esc(name(id))).join(' · ')+'</p>').join('')+'</details>':''}
 function board(){return [...s.scores.keys()].sort((a,b)=>s.scores[b]-s.scores[a]).map(i=>'<div class="score"><span>'+esc(side(i))+'</span><b>'+s.scores[i]+' PP</b></div>').join('')}
 function page(html,nav=false){
-  root.innerHTML='<header><b>hop<i>hop</i>PARTY</b><small>R01 · PINK UNDERGROUND</small></header>'+(nav?'<nav>'+['games','history','settings'].map((v,i)=>btn(v,['Игры','История','Настройки'][i],v===view?'current':'')).join('')+'</nav>':'')+'<section>'+html+'</section>'
+  root.innerHTML='<header><b>hop<i>hop</i>PARTY</b><small>R02 · PINK UNDERGROUND</small></header>'+(nav?'<nav>'+['games','history','settings'].map((v,i)=>btn(v,['Игры','История','Настройки'][i],v===view?'current':'')).join('')+'</nav>':'')+'<section>'+html+'</section>'
 }
 function home(){
   page((s?'<div class="panel"><h2>Партия сохранена</h2><p>'+esc(E.titles[s.cfg.game])+'</p>'+btn('resume','Продолжить','prime')+' '+btn('abandon','Удалить партию')+'</div>':'')+'<h1>Игры</h1><div class="hero">'+tile(5)+tile(6)+'</div>'+[1,2,3,4,7].map(tile).join(''),true)
@@ -37,7 +38,7 @@ function defaultSetup(){
 const scopes=()=>E.cats.map((c,i)=>check('cat'+i,c,setup.cats.includes(c))).join('')
 function configure(){
  const comp=[5,6].includes(game),quiz=comp||game===4
- page(btn('games','‹ Игры')+'<h1>'+E.titles[game]+'</h1><p>'+rules[game]+'</p><fieldset><legend>Компания</legend>'+setup.players.map((p,i)=>'<div class="players"><select aria-label="Аватар '+(i+1)+'" id="av'+i+'">'+opt(avatars,p.avatar)+'</select><input id="p'+i+'" aria-label="Имя '+(i+1)+'" maxlength="28" value="'+esc(p.name)+'"><select aria-label="Команда '+(i+1)+'" id="t'+i+'" '+(!setup.team||setup.random?'disabled':'')+'>'+opt(['А','Б'],['А','Б'][p.team])+'</select></div>').join('')+btn('add','+ Игрок','',' '+(setup.players.length===8?'disabled':''))+' '+btn('remove','− Игрок','',setup.players.length===2?'disabled':'')+([6,7].includes(game)?'<p>Командная игра · минимум 2 × 2</p>':check('team','Две команды',setup.team))+(setup.team?check('random','Случайный состав команд',setup.random):'')+'</fieldset><fieldset><legend>Колода</legend>'+scopes()+'<small>18+ и UNDERGROUND включайте после устного согласия всех совершеннолетних участников.</small>'+select('diff','Сложность', [...E.levels,'MIXED'],setup.difficulty)+'</fieldset>'+check('ranked','Вести счёт PP',setup.ranked)+(game===5?'<label>Цель PP<input id="goal" type="number" min="1" list="goals" value="'+setup.goal+'"><datalist id="goals">'+opt([100,200,300,500,1000],0)+'</datalist></label>':'')+
+ page(btn('games','‹ Игры')+'<h1>'+E.titles[game]+'</h1><p>'+rules[game]+'</p><fieldset><legend>Компания</legend>'+setup.players.map((p,i)=>'<div class="players"><select aria-label="Аватар '+(i+1)+'" id="av'+i+'">'+opt(avatars,p.avatar)+'</select><input id="p'+i+'" aria-label="Имя '+(i+1)+'" maxlength="28" value="'+esc(p.name)+'"><select aria-label="Команда '+(i+1)+'" id="t'+i+'" '+(!setup.team||setup.random?'disabled':'')+'>'+opt(['А','Б'],['А','Б'][p.team])+'</select></div>').join('')+btn('add','+ Игрок','',' '+(setup.players.length===8?'disabled':''))+' '+btn('remove','− Игрок','',setup.players.length===2?'disabled':'')+([6,7].includes(game)?'<p>Командная игра · минимум 2 × 2</p>':check('team','Две команды',setup.team))+(setup.team?check('random','Случайный состав команд',setup.random):'')+'</fieldset><fieldset><legend>Колода</legend>'+scopes()+'<small>FRIENDS и PARTY содержат утверждённые карточки с ненормативной лексикой. 18+ и UNDERGROUND включайте после устного согласия всех совершеннолетних участников.</small>'+select('diff','Сложность', [...E.levels,'MIXED'],setup.difficulty)+'</fieldset>'+check('ranked','Вести счёт PP',setup.ranked)+(game===5?'<label>Цель PP<input id="goal" type="number" min="1" list="goals" value="'+setup.goal+'"><datalist id="goals">'+opt([100,200,300,500,1000],0)+'</datalist></label>':'')+
  [1,2,3].filter(n=>comp||n===game).map(n=>select('time'+n,E.titles[n]+' · секунды',[30,60,90,120],setup.time[n])).join('')+
  (quiz?['exact','estimation'].map((k,i)=>'<details><summary>Квиз · '+['Точный ответ','Оценка числа'][i]+'</summary>'+(game!==5?select(k+'count','Вопросов',[5,10,15,20],setup.quiz[k].count):'')+select(k+'sec','Секунд на ответ',[15,30,60],setup.quiz[k].seconds)+select(k+'diff','Сложность',[...E.levels,'MIXED'],setup.quiz[k].diff)+select(k+'topic','Тематика',['Все темы',...new Set(db['quiz_'+k].map(x=>x.topic).filter(Boolean))],setup.topics[k])+'</details>').join(''):'')+([5,6,7].includes(game)?select('beat','Инструментальный бит',['Случайный',...Object.keys(beats)],setup.beat):'')+([6,7].includes(game)?select('rapRounds','Рэп · выступлений каждой команды',[1,2,3,4],setup.rapRounds):'')+'<div class="actions">'+btn('start','Начать партию','prime')+'</div>')
 }
@@ -141,7 +142,7 @@ async function handle(a){
    if(s)throw Error('Продолжите сохранённую партию или удалите её перед новой игрой.')
    game=Number(a.slice(1));setup=defaultSetup();view='setup';render();return
  }
- if(a==='abandon'){if(confirm('Удалить сохранённую партию?')){s=null;await save();render()}return}
+ if(a==='abandon'){if(confirm('Удалить сохранённую партию?')){s=null;original=current;applyCustom();await save();render()}return}
  if(a==='resume'){view='play';held=true;render();return}
  if(a==='add'||a==='remove'){collect();let n=setup.players.length;if(a==='add'&&n<8)setup.players.push({name:'Игрок '+(n+1),avatar:avatars[n],team:n%2});if(a==='remove'&&n>2)setup.players.pop();configure();return}
  if(a==='start'){start();return}
@@ -153,7 +154,7 @@ async function handle(a){
  if(a==='unpause'){held=false;render();return}
  if(a==='finish'){
   let item=history.find(x=>x.id===s.id)||historyRow()
-  let next=[item,...history.filter(x=>x.id!==item.id)].slice(0,20);await write({history:next,active:null});history=next;s=null;view='history';render();return
+  let next=[item,...history.filter(x=>x.id!==item.id)].slice(0,20);await write({history:next,active:null});history=next;s=null;original=current;applyCustom();view='history';render();return
  }
  if(a==='music'){if(playing){stopBeat();playing=false}else if(settings.sound){startBeat(s.activeBeat);playing=true}render();return}
  if(deadline&&Date.now()>=deadline){deadline=0;s.remaining=0;E.timeout(s,db);save();render();return}
@@ -177,7 +178,7 @@ async function handle(a){
  if(a.startsWith('person')){let k=s.pending;E.actionCard(s,db,k,Number(a.slice(6)));signal(k==='ok'?'ok':'fault')}
  if(a==='submit'||a==='blank'){
    let value=a==='blank'?'':s.draft.trim()
-   if(s.qtype==='estimation'){if(value&&!/^[+-]?(?:\d+(?:[.,]\d*)?|[.,]\d+)$/.test(value)){render();throw Error('Введите число или нажмите «Без ответа».')}value=value===''?null:Number(value.replace(',','.'));if(value!==null&&!Number.isFinite(value)){render();throw Error('Число слишком велико.')}}
+   if(s.qtype==='estimation'){if(value&&!/^[+-]?(?:\d+(?:[.,]\d*)?|[.,]\d+)$/.test(value)){render();throw Error('Введите число или нажмите «Без ответа».')}value=value===''?null:value.replace(',','.');if(value!==null&&!Number.isFinite(Number(value))){render();throw Error('Число слишком велико.')}}
    E.quizAnswer(s,db,value)
  }
  if(a==='manual'||a==='wrong')E.quizAnswer(s,db,s.draft,a==='manual')
@@ -206,8 +207,8 @@ root.addEventListener('input',e=>{
 document.addEventListener('visibilitychange',()=>{if(document.hidden)pause()})
 window.addEventListener('pagehide',()=>{if(s){capture();save()}stopBeat()})
 async function init(){
- const loaded=await Promise.all(files.map(async k=>{const r=await fetch('./data/'+k+'.json');if(!r.ok)throw Error('Ошибка загрузки базы '+k);return [k,await r.json()]}))
- original=Object.fromEntries(loaded);[s,history,custom]=await Promise.all(['active','history','custom'].map(read));history??=[];custom??={};applyCustom()
+ ;[s,history,custom,current]=await Promise.all([read('active'),read('history'),read('custom'),loadContent(2)])
+ history??=[];custom??={};original=s&&!s.contentRevision?await loadContent(1):current;applyCustom()
  window.Telegram?.WebApp?.ready();window.Telegram?.WebApp?.expand();render()
 }
 init().catch(error)

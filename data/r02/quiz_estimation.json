@@ -1,0 +1,2403 @@
+[
+  {
+    "id": "QN-FAM-E-001",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "question": "Сколько минут в одном часе?",
+    "answer": 60,
+    "unit": "мин",
+    "explanation": "60 минут составляют час.",
+    "points": 10,
+    "source": {
+      "title": "Introduction to Time and Frequency Metrology concepts",
+      "url": "https://tf.nist.gov/sim/2017_Seminar/TyFintroduction.pdf#page=14",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-FAM-E-002",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "question": "Сколько дней в високосном году?",
+    "answer": 366,
+    "unit": "дней",
+    "explanation": "В феврале високосного года 29 дней.",
+    "points": 10,
+    "source": {
+      "title": "Григорианский календарь",
+      "url": null,
+      "verification": "standard_reference"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-FAM-E-003",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "question": "Сколько лап у восьми кошек?",
+    "answer": 32,
+    "unit": "лап",
+    "explanation": "8 × 4 = 32.",
+    "points": 10,
+    "source": {
+      "title": "Самодостаточное вычисление",
+      "url": null,
+      "verification": "deduced"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-FAM-E-004",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "question": "Сколько сантиметров в метре?",
+    "answer": 100,
+    "unit": "см",
+    "explanation": "Метр содержит сто сантиметров.",
+    "points": 10,
+    "source": {
+      "title": "SP 330 - Section 3 | NIST",
+      "url": "https://www.nist.gov/pml/special-publication-330/sp-330-section-3",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-FAM-E-005",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "question": "Сколько месяцев составляют два года?",
+    "answer": 24,
+    "unit": "месяцев",
+    "explanation": "2 × 12 = 24.",
+    "points": 10,
+    "source": {
+      "title": "Григорианский календарь",
+      "url": null,
+      "verification": "standard_reference"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-FAM-E-006",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "question": "Сколько углов у шести отдельных треугольников?",
+    "answer": 18,
+    "unit": "углов",
+    "explanation": "6 × 3 = 18.",
+    "points": 10,
+    "source": {
+      "title": "Самодостаточное вычисление",
+      "url": null,
+      "verification": "deduced"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-FAM-E-007",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "question": "Сколько секунд в пяти минутах?",
+    "answer": 300,
+    "unit": "с",
+    "explanation": "5 × 60 = 300.",
+    "points": 10,
+    "source": {
+      "title": "Introduction to Time and Frequency Metrology concepts",
+      "url": "https://tf.nist.gov/sim/2017_Seminar/TyFintroduction.pdf#page=14",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-FAM-E-008",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "question": "Сколько планет в Солнечной системе?",
+    "answer": 8,
+    "unit": "планет",
+    "explanation": "По принятой классификации МАС планет восемь.",
+    "points": 10,
+    "source": {
+      "title": "Планеты Солнечной системы | Карликовые планеты | Все о планетах | Спутники планет Солнечной системы",
+      "url": "https://starwalk.space/ru/topics/planets",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-FAM-E-009",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "question": "Сколько клеток имеет обычная шахматная доска?",
+    "answer": 64,
+    "unit": "клеток",
+    "explanation": "8 × 8 = 64.",
+    "points": 10,
+    "source": {
+      "title": "1.5 Если позиция такова, что ни один из игроков не может поставить мат королю соперника, партия заканчивается вничью (см. статью 5.2.2).",
+      "url": "https://rcc.fide.com/wp-content/uploads/2023/04/Pravila-FIDE-_s-01.01.2023_.pdf#page=4",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-FAM-E-010",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "question": "Сколько букв в русском алфавите?",
+    "answer": 33,
+    "unit": "букв",
+    "explanation": "Ё и Й считаются отдельными буквами.",
+    "points": 10,
+    "source": {
+      "title": "Русский алфавит и орфография",
+      "url": null,
+      "verification": "standard_reference"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-FAM-M-001",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "question": "Сколько костей обычно насчитывают в скелете взрослого человека?",
+    "answer": 206,
+    "unit": "костей",
+    "explanation": "Стандартный учебный подсчёт даёт 206; бывают анатомические вариации.",
+    "points": 20,
+    "source": {
+      "title": "OpenStax Anatomy and Physiology 2e",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-1-divisions-of-the-skeletal-system",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-FAM-M-002",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "question": "На какой высоте над уровнем моря находится вершина Эвереста по совместному объявлению Непала и Китая 2020 года, округлённо до метра?",
+    "answer": 8849,
+    "unit": "м",
+    "explanation": "Объявленная высота 8848,86 м.",
+    "points": 20,
+    "source": {
+      "title": "Background: Topping Off Everest",
+      "url": "https://www.earthdate.org/files/000/002/343/EarthDate_210_BW.pdf#page=2",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-FAM-M-003",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "question": "Сколько зубов в полном постоянном зубном ряду взрослого человека, включая зубы мудрости?",
+    "answer": 32,
+    "unit": "зубов",
+    "explanation": "4 квадранта по 8 зубов.",
+    "points": 20,
+    "source": {
+      "title": "Image:Идентификация постоянных (взрослых) зубов-Справочник MSD Версия для потребителей",
+      "url": "https://www.msdmanuals.com/ru/home/multimedia/image/%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F-%D0%BF%D0%BE%D1%81%D1%82%D0%BE%D1%8F%D0%BD%D0%BD%D1%8B%D1%85-%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D1%85-%D0%B7%D1%83%D0%B1%D0%BE%D0%B2",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-FAM-M-004",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "question": "Сколько километров составляет среднее расстояние от Земли до Луны?",
+    "answer": 384400,
+    "unit": "км",
+    "explanation": "Среднее орбитальное расстояние около 384 400 км.",
+    "points": 20,
+    "source": {
+      "title": "NASA: Earth, Moon, day lengths",
+      "url": "https://solarsystem.nasa.gov/moons/earths-moon/by-the-numbers/",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-FAM-M-005",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "question": "Сколько полных часов в одной неделе?",
+    "answer": 168,
+    "unit": "ч",
+    "explanation": "7 × 24 = 168.",
+    "points": 20,
+    "source": {
+      "title": "Самодостаточное вычисление",
+      "url": null,
+      "verification": "deduced"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-FAM-M-006",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "question": "Сколько ног у двадцати муравьёв?",
+    "answer": 120,
+    "unit": "ног",
+    "explanation": "У насекомого шесть ног: 20 × 6.",
+    "points": 20,
+    "source": {
+      "title": "Самодостаточное вычисление",
+      "url": null,
+      "verification": "deduced"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-FAM-M-007",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "question": "Сколько градусов в сумме углов плоского треугольника?",
+    "answer": 180,
+    "unit": "градусов",
+    "explanation": "В евклидовой геометрии сумма равна 180°.",
+    "points": 20,
+    "source": {
+      "title": "Самодостатимое математическое правило",
+      "url": null,
+      "verification": "deduced"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-FAM-M-008",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "question": "Сколько миллилитров в трёх литрах?",
+    "answer": 3000,
+    "unit": "мл",
+    "explanation": "3 × 1000 = 3000.",
+    "points": 20,
+    "source": {
+      "title": "Definition of milliliter - NCI Dictionary of Cancer Terms - NCI",
+      "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/milliliter",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-FAM-M-009",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "question": "Сколько минут в сутках?",
+    "answer": 1440,
+    "unit": "мин",
+    "explanation": "24 × 60 = 1440.",
+    "points": 20,
+    "source": {
+      "title": "Самодостаточное вычисление",
+      "url": null,
+      "verification": "deduced"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-FAM-M-010",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "question": "Сколько чёрных клеток на обычной шахматной доске?",
+    "answer": 32,
+    "unit": "клеток",
+    "explanation": "Половина от 64.",
+    "points": 20,
+    "source": {
+      "title": "1.5 Если позиция такова, что ни один из игроков не может поставить мат королю соперника, партия заканчивается вничью (см. статью 5.2.2).",
+      "url": "https://rcc.fide.com/wp-content/uploads/2023/04/Pravila-FIDE-_s-01.01.2023_.pdf#page=4",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-FAM-H-001",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "question": "Какова экваториальная длина окружности Земли, округлённая до сотен километров?",
+    "answer": 40100,
+    "unit": "км",
+    "explanation": "Около 40 075 км, округление до сотен — 40 100.",
+    "points": 30,
+    "source": {
+      "title": "Equator",
+      "url": "https://education.nationalgeographic.org/resource/equator/?pubDate=20250808",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-FAM-H-002",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "question": "Сколько километров составляет среднее расстояние от Земли до Солнца, округлённо до миллиона?",
+    "answer": 150000000,
+    "unit": "км",
+    "explanation": "Астрономическая единица равна 149 597 870,7 км.",
+    "points": 30,
+    "source": {
+      "title": "Astronomical unit",
+      "url": "https://en.wikipedia.org/wiki/Astronomical_unit",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-FAM-H-003",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "question": "Сколько секунд в невисокосном году?",
+    "answer": 31536000,
+    "unit": "с",
+    "explanation": "365 × 24 × 60 × 60.",
+    "points": 30,
+    "source": {
+      "title": "Самодостаточное вычисление",
+      "url": null,
+      "verification": "deduced"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-FAM-H-004",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "question": "За сколько микросекунд свет проходит один километр в вакууме?",
+    "answer": 3.33564,
+    "unit": "мкс",
+    "explanation": "1000 м / 299 792 458 м/с × 10⁶.",
+    "points": 30,
+    "source": {
+      "title": "BIPM, единицы и константы SI",
+      "url": "https://www.bipm.org/en/si-base-units/metre",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-FAM-H-005",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "question": "Какова длина бассейна для олимпийских соревнований по плаванию?",
+    "answer": 50,
+    "unit": "м",
+    "explanation": "Стандарт длинной дорожки — 50 м.",
+    "points": 30,
+    "source": {
+      "title": "Правила вида спорта \"Плавание\" (утв. приказом Министерства спорта Российской Федерации от 23 января 2026 г. N 25) | Документы ленты ПРАЙМ: ГАРАНТ.РУ",
+      "url": "https://www.garant.ru/products/ipo/prime/doc/413421410/",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-FAM-H-006",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "question": "Сколько градусов имеет сумма внутренних углов плоского правильного шестиугольника?",
+    "answer": 720,
+    "unit": "градусов",
+    "explanation": "(6 − 2) × 180.",
+    "points": 30,
+    "source": {
+      "title": "Самодостатимое математическое правило",
+      "url": null,
+      "verification": "deduced"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-FAM-H-007",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "question": "Сколько граммов в четверти тонны?",
+    "answer": 250000,
+    "unit": "г",
+    "explanation": "0,25 × 1 000 000.",
+    "points": 30,
+    "source": {
+      "title": "Тонна",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%BE%D0%BD%D0%BD%D0%B0",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-FAM-H-008",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "question": "Сколько минут в тридцати сутках?",
+    "answer": 43200,
+    "unit": "мин",
+    "explanation": "30 × 24 × 60.",
+    "points": 30,
+    "source": {
+      "title": "Самодостаточное вычисление",
+      "url": null,
+      "verification": "deduced"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-FAM-H-009",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "question": "В каком году Юрий Гагарин совершил первый полёт человека в космос?",
+    "answer": 1961,
+    "unit": "год",
+    "explanation": "12 апреля 1961 года состоялся полёт «Востока-1».",
+    "points": 30,
+    "source": {
+      "title": "Центр подготовки космонавтов им. Ю.А.Гагарина. Официальный Web-сайт",
+      "url": "https://www.gctc.ru/main.php?id=926",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-FAM-H-010",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "question": "Сколько минут длится один оборот Земли относительно далёких звёзд, округлённо до минуты?",
+    "answer": 1436,
+    "unit": "мин",
+    "explanation": "Звёздные сутки около 23 ч 56 мин.",
+    "points": 30,
+    "source": {
+      "title": "NASA: Earth, Moon, day lengths",
+      "url": "https://spaceplace.nasa.gov/days/en/",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-FRI-E-001",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "question": "Сколько карт в стандартной колоде без джокеров?",
+    "answer": 52,
+    "unit": "карт",
+    "explanation": "Четыре масти по 13 карт.",
+    "points": 10,
+    "source": {
+      "title": "Стандартная французская колода из 52 карт",
+      "url": null,
+      "verification": "standard_reference"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-FRI-E-002",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "question": "Сколько игроков одной футбольной команды максимум на поле в начале матча?",
+    "answer": 11,
+    "unit": "игроков",
+    "explanation": "Включая вратаря.",
+    "points": 10,
+    "source": {
+      "title": "IFAB Laws of the Game",
+      "url": "https://www.theifab.com/laws/latest/the-players/",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-FRI-E-003",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "question": "Сколько суток в двух неделях?",
+    "answer": 14,
+    "unit": "суток",
+    "explanation": "2 × 7 = 14.",
+    "points": 10,
+    "source": {
+      "title": "Самодостаточное вычисление",
+      "url": null,
+      "verification": "deduced"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-FRI-E-004",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "question": "Сколько рублей составляет десять купюр по 500 ₽?",
+    "answer": 5000,
+    "unit": "₽",
+    "explanation": "10 × 500 = 5000.",
+    "points": 10,
+    "source": {
+      "title": "Самодостаточное вычисление",
+      "url": null,
+      "verification": "deduced"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-FRI-E-005",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "question": "Сколько минут занимает футбольный матч без добавленного времени и перерыва?",
+    "answer": 90,
+    "unit": "мин",
+    "explanation": "Два тайма по 45 минут.",
+    "points": 10,
+    "source": {
+      "title": "Сколько длится футбольный матч: таймы, перерывы, дополнительное время — Спортмастер Медиа",
+      "url": "https://www.sportmaster.ru/media/articles/25358545/",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-FRI-E-006",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "question": "Сколько игроков на площадке у одной команды в классическом баскетболе?",
+    "answer": 5,
+    "unit": "игроков",
+    "explanation": "На площадке одновременно пять игроков одной команды.",
+    "points": 10,
+    "source": {
+      "title": "FIBA Basketball rules overview",
+      "url": "https://about.fiba.basketball/en/our-sport/basketball",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-FRI-E-007",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "question": "Сколько очков даёт штрафной бросок в баскетболе?",
+    "answer": 1,
+    "unit": "очко",
+    "explanation": "Успешный штрафной бросок приносит 1 очко.",
+    "points": 10,
+    "source": {
+      "title": "FIBA Basketball rules overview",
+      "url": "https://about.fiba.basketball/en/our-sport/basketball",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-FRI-E-008",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "question": "Сколько часов между 9 утра и 18 вечера одного дня?",
+    "answer": 9,
+    "unit": "ч",
+    "explanation": "18 − 9 = 9.",
+    "points": 10,
+    "source": {
+      "title": "Самодостаточное вычисление",
+      "url": null,
+      "verification": "deduced"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-FRI-E-009",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "question": "Сколько клавиш у стандартного современного полноразмерного фортепиано?",
+    "answer": 88,
+    "unit": "клавиш",
+    "explanation": "52 белых и 36 чёрных.",
+    "points": 10,
+    "source": {
+      "title": "Элементарная теория музыки / музыкальная терминология",
+      "url": null,
+      "verification": "standard_reference"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-FRI-E-010",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "question": "Сколько карт каждой масти в стандартной 52-карточной колоде?",
+    "answer": 13,
+    "unit": "карт",
+    "explanation": "52 / 4 = 13.",
+    "points": 10,
+    "source": {
+      "title": "Стандартная французская колода из 52 карт",
+      "url": null,
+      "verification": "standard_reference"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-FRI-M-001",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "question": "Какова длина официальной марафонской дистанции в километрах?",
+    "answer": 42.195,
+    "unit": "км",
+    "explanation": "42 195 метров.",
+    "points": 20,
+    "source": {
+      "title": "Марафон – Легкоатлетический центр \"Ольга Рыпакова\"",
+      "url": "https://vkoathletics.kz/marafon/",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-FRI-M-002",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "question": "Какое количество фигур стоит на шахматной доске в начале партии, включая пешки?",
+    "answer": 32,
+    "unit": "фигур",
+    "explanation": "У каждой стороны 16.",
+    "points": 20,
+    "source": {
+      "title": "Шахматный учебник для начинающих. Шахматная доска. Шахматные фигуры. : Страница 3",
+      "url": "https://megachess.net/School_textbook_lesson2?page=3",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-FRI-M-003",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "question": "Сколько секунд длится один период в хоккее с шайбой без остановок по игровому времени?",
+    "answer": 1200,
+    "unit": "с",
+    "explanation": "20 × 60 = 1200.",
+    "points": 20,
+    "source": {
+      "title": "Правило 44. Стандартная продолжительность матча Правила вида спорта хоккей (утв. приказом Минспорта России от 20.08.2020 N 627)",
+      "url": "https://sudact.ru/law/pravila-vida-sporta-khokkei-utv-prikazom-minsporta_3/pravila/razdel-n-5/pravilo-44/",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-FRI-M-004",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "question": "Сколько минут составляют четыре периода матча ФИБА без овертайма?",
+    "answer": 40,
+    "unit": "мин",
+    "explanation": "4 × 10 = 40.",
+    "points": 20,
+    "source": {
+      "title": "FIBA Basketball rules overview",
+      "url": "https://about.fiba.basketball/en/our-sport/basketball",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-FRI-M-005",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "question": "Сколько рублей сдачи с 5000 ₽ после покупки за 1875 ₽?",
+    "answer": 3125,
+    "unit": "₽",
+    "explanation": "5000 − 1875 = 3125.",
+    "points": 20,
+    "source": {
+      "title": "Самодостаточное вычисление",
+      "url": null,
+      "verification": "deduced"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-FRI-M-006",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "question": "Сколько миллиметров в восьми с половиной сантиметрах?",
+    "answer": 85,
+    "unit": "мм",
+    "explanation": "8,5 × 10 = 85.",
+    "points": 20,
+    "source": {
+      "title": "SP 330 - Section 3 | NIST",
+      "url": "https://www.nist.gov/pml/special-publication-330/sp-330-section-3",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-FRI-M-007",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "question": "Сколько километров проедет машина за 2,5 часа при постоянной скорости 80 км/ч?",
+    "answer": 200,
+    "unit": "км",
+    "explanation": "2,5 × 80 = 200.",
+    "points": 20,
+    "source": {
+      "title": "Самодостаточное вычисление",
+      "url": null,
+      "verification": "deduced"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-FRI-M-008",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "question": "Сколько минут составляет 0,75 часа?",
+    "answer": 45,
+    "unit": "мин",
+    "explanation": "0,75 × 60.",
+    "points": 20,
+    "source": {
+      "title": "Самодостаточное вычисление",
+      "url": null,
+      "verification": "deduced"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-FRI-M-009",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "question": "Сколько команд приняли участие в первом мужском чемпионате мира по футболу в 1930 году?",
+    "answer": 13,
+    "unit": "команд",
+    "explanation": "На первом турнире было 13 сборных.",
+    "points": 20,
+    "source": {
+      "title": "IOC: First FIFA World Cup",
+      "url": "https://www.olympics.com/ioc/news/first-fifa-world-cup-football-1930-uruguay-champion-records",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-FRI-M-010",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "question": "Сколько очков необходимо для обычного сета классического волейбола, если соперник набрал не более 23?",
+    "answer": 25,
+    "unit": "очков",
+    "explanation": "Обычный сет до 25 с преимуществом хотя бы два очка.",
+    "points": 20,
+    "source": {
+      "title": "FIVB — The Game",
+      "url": "https://www.fivb.com/volleyball/the-game/",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-FRI-H-001",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "question": "В каком году впервые прошли современные Олимпийские игры в Афинах?",
+    "answer": 1896,
+    "unit": "год",
+    "explanation": "I современные Олимпийские игры состоялись в 1896.",
+    "points": 30,
+    "source": {
+      "title": "IOC: The Games of the Olympiad",
+      "url": "https://stillmed.olympics.com/media/Documents/Olympic-Games/Factsheets/The-Games-of-the-Olympiad.pdf",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-FRI-H-002",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "question": "В каком году прошёл первый чемпионат мира по футболу среди мужских сборных?",
+    "answer": 1930,
+    "unit": "год",
+    "explanation": "Турнир состоялся в Уругвае в 1930 году.",
+    "points": 30,
+    "source": {
+      "title": "IOC: First FIFA World Cup",
+      "url": "https://www.olympics.com/ioc/news/first-fifa-world-cup-football-1930-uruguay-champion-records",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-FRI-H-003",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "question": "Каков размер поля для классического волейбола по длинной стороне?",
+    "answer": 18,
+    "unit": "м",
+    "explanation": "Размер 18 × 9 м.",
+    "points": 30,
+    "source": {
+      "title": "FIVB Official Volleyball Rules",
+      "url": "https://www.fivb.com/volleyball/the-game/official-volleyball-rules/",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-FRI-H-004",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "question": "Сколько километров за 7 часов проедет поезд со средней скоростью 95 км/ч?",
+    "answer": 665,
+    "unit": "км",
+    "explanation": "7 × 95.",
+    "points": 30,
+    "source": {
+      "title": "Самодостаточное вычисление",
+      "url": null,
+      "verification": "deduced"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-FRI-H-005",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "question": "Сколько возможных результатов у пары различимых шестигранных кубиков?",
+    "answer": 36,
+    "unit": "исходов",
+    "explanation": "6 × 6.",
+    "points": 30,
+    "source": {
+      "title": "Самодостатимое математическое правило",
+      "url": null,
+      "verification": "deduced"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-FRI-H-006",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "question": "Сколько рублей стоит вещь за 6400 ₽ после скидки 35%?",
+    "answer": 4160,
+    "unit": "₽",
+    "explanation": "6400 × 0,65.",
+    "points": 30,
+    "source": {
+      "title": "Самодостаточное вычисление",
+      "url": null,
+      "verification": "deduced"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-FRI-H-007",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "question": "Сколько комбинаций из двух карт можно взять из колоды 52 карты, без учёта порядка?",
+    "answer": 1326,
+    "unit": "комбинаций",
+    "explanation": "52 × 51 / 2.",
+    "points": 30,
+    "source": {
+      "title": "Самодостатимое математическое правило",
+      "url": null,
+      "verification": "deduced"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-FRI-H-008",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "question": "Сколько минут составляют 8 матчей по 90 минут?",
+    "answer": 720,
+    "unit": "мин",
+    "explanation": "8 × 90.",
+    "points": 30,
+    "source": {
+      "title": "Самодостаточное вычисление",
+      "url": null,
+      "verification": "deduced"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-FRI-H-009",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "question": "Каково расстояние от одиннадцатиметровой отметки до линии ворот в футболе?",
+    "answer": 11,
+    "unit": "м",
+    "explanation": "Отметка находится в 11 м от середины линии ворот.",
+    "points": 30,
+    "source": {
+      "title": "IFAB Laws of the Game",
+      "url": "https://www.theifab.com/laws/latest/the-field-of-play/",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-FRI-H-010",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "question": "Сколько рублей в итоге у трёх друзей, если каждый отложил 2750 ₽, а один потратил 600 ₽ из общей суммы?",
+    "answer": 7650,
+    "unit": "₽",
+    "explanation": "3 × 2750 − 600.",
+    "points": 30,
+    "source": {
+      "title": "Самодостаточное вычисление",
+      "url": null,
+      "verification": "deduced"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-PAR-E-001",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "question": "Сколько бокалов получится из 2 литров безалкогольного напитка, если в каждый налить 200 мл?",
+    "answer": 10,
+    "unit": "бокалов",
+    "explanation": "2000 / 200.",
+    "points": 10,
+    "source": {
+      "title": "Самодостаточное вычисление",
+      "url": null,
+      "verification": "deduced"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-PAR-E-002",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "question": "Сколько участников должно быть в дуэте?",
+    "answer": 2,
+    "unit": "человека",
+    "explanation": "Дуэт состоит из двух исполнителей.",
+    "points": 10,
+    "source": {
+      "title": "Элементарная теория музыки / музыкальная терминология",
+      "url": null,
+      "verification": "standard_reference"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-PAR-E-003",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "question": "Сколько свечей в наборе, если в нём четыре упаковки по 12?",
+    "answer": 48,
+    "unit": "свечей",
+    "explanation": "4 × 12.",
+    "points": 10,
+    "source": {
+      "title": "Самодостаточное вычисление",
+      "url": null,
+      "verification": "deduced"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-PAR-E-004",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "question": "Сколько часов длится вечеринка с 20:00 до 01:00 следующего дня?",
+    "answer": 5,
+    "unit": "ч",
+    "explanation": "4 часа до полуночи и ещё 1.",
+    "points": 10,
+    "source": {
+      "title": "Самодостаточное вычисление",
+      "url": null,
+      "verification": "deduced"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-PAR-E-005",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "question": "Сколько минут займут 8 песен по 3 минуты?",
+    "answer": 24,
+    "unit": "мин",
+    "explanation": "8 × 3.",
+    "points": 10,
+    "source": {
+      "title": "Самодостаточное вычисление",
+      "url": null,
+      "verification": "deduced"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-PAR-E-006",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "question": "Сколько ударов прозвучит за минуту при темпе 100 BPM?",
+    "answer": 100,
+    "unit": "ударов",
+    "explanation": "BPM означает удары в минуту.",
+    "points": 10,
+    "source": {
+      "title": "Элементарная теория музыки / музыкальная терминология",
+      "url": null,
+      "verification": "standard_reference"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-PAR-E-007",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "question": "Сколько пар получится из 18 танцоров?",
+    "answer": 9,
+    "unit": "пар",
+    "explanation": "18 / 2.",
+    "points": 10,
+    "source": {
+      "title": "Самодостаточное вычисление",
+      "url": null,
+      "verification": "deduced"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-PAR-E-008",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "question": "Сколько исполнителей обычно в квинтете?",
+    "answer": 5,
+    "unit": "исполнителей",
+    "explanation": "Квинтет — пять исполнителей.",
+    "points": 10,
+    "source": {
+      "title": "Элементарная теория музыки / музыкальная терминология",
+      "url": null,
+      "verification": "standard_reference"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-PAR-E-009",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "question": "Сколько куплетов прозвучит в пяти песнях, если в каждой три куплета?",
+    "answer": 15,
+    "unit": "куплетов",
+    "explanation": "5 × 3.",
+    "points": 10,
+    "source": {
+      "title": "Самодостаточное вычисление",
+      "url": null,
+      "verification": "deduced"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-PAR-E-010",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "question": "Сколько секунд занимает обратный отсчёт в две минуты?",
+    "answer": 120,
+    "unit": "с",
+    "explanation": "2 × 60.",
+    "points": 10,
+    "source": {
+      "title": "Introduction to Time and Frequency Metrology concepts",
+      "url": "https://tf.nist.gov/sim/2017_Seminar/TyFintroduction.pdf#page=14",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-PAR-M-001",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "question": "В каком году вышел фильм «Титаник» режиссёра Джеймса Кэмерона?",
+    "answer": 1997,
+    "unit": "год",
+    "explanation": "Фильм выпущен в 1997 году.",
+    "points": 20,
+    "source": {
+      "title": "Титаник фильм, 1997, дата выхода трейлеры актеры отзывы описание на Кинопоиске",
+      "url": "https://www.kinopoisk.ru/film/2213/",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-PAR-M-002",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "question": "Сколько минут длятся семь музыкальных треков по 4 мин 30 с каждый?",
+    "answer": 31.5,
+    "unit": "мин",
+    "explanation": "7 × 4,5.",
+    "points": 20,
+    "source": {
+      "title": "Самодостаточное вычисление",
+      "url": null,
+      "verification": "deduced"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-PAR-M-003",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "question": "Сколько долей в 16 тактах размера 4/4?",
+    "answer": 64,
+    "unit": "долей",
+    "explanation": "16 × 4.",
+    "points": 20,
+    "source": {
+      "title": "Элементарная теория музыки / музыкальная терминология",
+      "url": null,
+      "verification": "standard_reference"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-PAR-M-004",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "question": "Сколько граммов весит десерт, если 12 одинаковых порций по 125 г?",
+    "answer": 1500,
+    "unit": "г",
+    "explanation": "12 × 125.",
+    "points": 20,
+    "source": {
+      "title": "Самодостаточное вычисление",
+      "url": null,
+      "verification": "deduced"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-PAR-M-005",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "question": "Сколько секунд идёт танец на 64 доли при темпе 128 BPM?",
+    "answer": 30,
+    "unit": "с",
+    "explanation": "64 / 128 × 60.",
+    "points": 20,
+    "source": {
+      "title": "Самодостаточное вычисление",
+      "url": null,
+      "verification": "deduced"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-PAR-M-006",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "question": "Сколько музыкантов в октете?",
+    "answer": 8,
+    "unit": "человек",
+    "explanation": "Октет — восемь исполнителей.",
+    "points": 20,
+    "source": {
+      "title": "Элементарная теория музыки / музыкальная терминология",
+      "url": null,
+      "verification": "standard_reference"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-PAR-M-007",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "question": "В каком году был выпущен первый полнометражный фильм «Шрек»?",
+    "answer": 2001,
+    "unit": "год",
+    "explanation": "Фильм DreamWorks вышел в 2001 году.",
+    "points": 20,
+    "source": {
+      "title": "Шрэк мультфильм, 2001, дата выхода трейлеры актеры отзывы описание на Кинопоиске",
+      "url": "https://www.kinopoisk.ru/film/430/",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-PAR-M-008",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "question": "Сколько секунд занимает ролик из 900 кадров при 30 кадрах в секунду?",
+    "answer": 30,
+    "unit": "с",
+    "explanation": "900 / 30.",
+    "points": 20,
+    "source": {
+      "title": "Самодостаточное вычисление",
+      "url": null,
+      "verification": "deduced"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-PAR-M-009",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "question": "Сколько разных последовательностей выступлений можно составить для четырёх артистов?",
+    "answer": 24,
+    "unit": "варианта",
+    "explanation": "4! = 24.",
+    "points": 20,
+    "source": {
+      "title": "Самодостатимое математическое правило",
+      "url": null,
+      "verification": "deduced"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-PAR-M-010",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "question": "Сколько хроматических полутонов в октаве западной равномерно темперированной системы?",
+    "answer": 12,
+    "unit": "полутонов",
+    "explanation": "В октаве 12 равных полутонов.",
+    "points": 20,
+    "source": {
+      "title": "Элементарная теория музыки / музыкальная терминология",
+      "url": null,
+      "verification": "standard_reference"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-PAR-H-001",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "question": "Сколько долларов составляет касса вымышленного клуба при 175 билетах по 18 долларов?",
+    "answer": 3150,
+    "unit": "долларов",
+    "explanation": "175 × 18.",
+    "points": 30,
+    "source": {
+      "title": "Самодостаточное вычисление",
+      "url": null,
+      "verification": "deduced"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-PAR-H-002",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "question": "Сколько минут нужно для 256 тактов размера 4/4 в темпе 128 BPM?",
+    "answer": 8,
+    "unit": "мин",
+    "explanation": "256 × 4 / 128.",
+    "points": 30,
+    "source": {
+      "title": "Элементарная теория музыки / музыкальная терминология",
+      "url": null,
+      "verification": "standard_reference"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-PAR-H-003",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "question": "В каком году вышел первый фильм трилогии «Властелин колец» Питера Джексона?",
+    "answer": 2001,
+    "unit": "год",
+    "explanation": "«Братство кольца» вышло в 2001 году.",
+    "points": 30,
+    "source": {
+      "title": "Властелин колец: Братство кольца фильм, 2001, дата выхода трейлеры актеры отзывы описание на Кинопоиске",
+      "url": "https://www.kinopoisk.ru/film/328/",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-PAR-H-004",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "question": "Сколько белых клавиш на стандартном фортепиано с 88 клавишами?",
+    "answer": 52,
+    "unit": "клавиш",
+    "explanation": "36 чёрных и 52 белых.",
+    "points": 30,
+    "source": {
+      "title": "Элементарная теория музыки / музыкальная терминология",
+      "url": null,
+      "verification": "standard_reference"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-PAR-H-005",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "question": "Сколько чёрных клавиш на стандартном фортепиано с 88 клавишами?",
+    "answer": 36,
+    "unit": "клавиш",
+    "explanation": "88 − 52 = 36.",
+    "points": 30,
+    "source": {
+      "title": "Элементарная теория музыки / музыкальная терминология",
+      "url": null,
+      "verification": "standard_reference"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-PAR-H-006",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "question": "В каком году был выпущен фильм «Назад в будущее»?",
+    "answer": 1985,
+    "unit": "год",
+    "explanation": "Первая часть вышла в 1985 году.",
+    "points": 30,
+    "source": {
+      "title": "Назад в будущее фильм, 1985, дата выхода трейлеры актеры отзывы описание на Кинопоиске",
+      "url": "https://www.kinopoisk.ru/film/476/",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-PAR-H-007",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "question": "Сколько номинаций на «Оскар» получил фильм «Титаник» 1997 года?",
+    "answer": 14,
+    "unit": "номинаций",
+    "explanation": "На 70-й церемонии получил 14 номинаций.",
+    "points": 30,
+    "source": {
+      "title": "Academy Awards 1998",
+      "url": "https://www.oscars.org/oscars/ceremonies/1998/memorable-moments",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-PAR-H-008",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "question": "Сколько секунд длится ролик из 3600 кадров при 24 кадрах в секунду?",
+    "answer": 150,
+    "unit": "с",
+    "explanation": "3600 / 24.",
+    "points": 30,
+    "source": {
+      "title": "Самодостаточное вычисление",
+      "url": null,
+      "verification": "deduced"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-PAR-H-009",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "question": "Сколько минут понадобится для 35 треков по 4:12 каждый?",
+    "answer": 147,
+    "unit": "мин",
+    "explanation": "35 × 4,2 = 147.",
+    "points": 30,
+    "source": {
+      "title": "Самодостаточное вычисление",
+      "url": null,
+      "verification": "deduced"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-PAR-H-010",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "question": "Сколько герц имеет нота ля первой октавы в международном стандарте A440?",
+    "answer": 440,
+    "unit": "Гц",
+    "explanation": "Стандартная опорная частота A4 — 440 Гц.",
+    "points": 30,
+    "source": {
+      "title": "Элементарная теория музыки / музыкальная терминология",
+      "url": null,
+      "verification": "standard_reference"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QN-ADU-E-001",
+    "category": "18+",
+    "difficulty": "EASY",
+    "question": "Какого числа февраля отмечают День святого Валентина?",
+    "answer": 14,
+    "unit": "число месяца",
+    "explanation": "Традиционная дата — 14 февраля.",
+    "points": 10,
+    "source": {
+      "title": "Григорианский календарь",
+      "url": null,
+      "verification": "standard_reference"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QN-ADU-E-002",
+    "category": "18+",
+    "difficulty": "EASY",
+    "question": "После скольких лет брака отмечают серебряную свадьбу?",
+    "answer": 25,
+    "unit": "лет",
+    "explanation": "Серебряная годовщина — 25 лет брака.",
+    "points": 10,
+    "source": {
+      "title": "Распространённые названия годовщин свадьбы",
+      "url": null,
+      "verification": "standard_reference"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QN-ADU-E-003",
+    "category": "18+",
+    "difficulty": "EASY",
+    "question": "Сколько лет брака отмечают золотой свадьбой?",
+    "answer": 50,
+    "unit": "лет",
+    "explanation": "Золотая годовщина — 50 лет.",
+    "points": 10,
+    "source": {
+      "title": "Распространённые названия годовщин свадьбы",
+      "url": null,
+      "verification": "standard_reference"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QN-ADU-E-004",
+    "category": "18+",
+    "difficulty": "EASY",
+    "question": "Сколько миллилитров содержится в бутылке игристого номиналом 0,75 л?",
+    "answer": 750,
+    "unit": "мл",
+    "explanation": "0,75 × 1000.",
+    "points": 10,
+    "source": {
+      "title": "Definition of milliliter - NCI Dictionary of Cancer Terms - NCI",
+      "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/milliliter",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QN-ADU-E-005",
+    "category": "18+",
+    "difficulty": "EASY",
+    "question": "Сколько роз в двух дюжинах?",
+    "answer": 24,
+    "unit": "розы",
+    "explanation": "2 × 12.",
+    "points": 10,
+    "source": {
+      "title": "Самодостаточное вычисление",
+      "url": null,
+      "verification": "deduced"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QN-ADU-E-006",
+    "category": "18+",
+    "difficulty": "EASY",
+    "question": "Сколько участников в романтическом треугольнике по буквальному смыслу?",
+    "answer": 3,
+    "unit": "человека",
+    "explanation": "Три стороны треугольника.",
+    "points": 10,
+    "source": {
+      "title": "Самодостаточное вычисление",
+      "url": null,
+      "verification": "deduced"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QN-ADU-E-007",
+    "category": "18+",
+    "difficulty": "EASY",
+    "question": "Сколько минут займёт свидание с 19:15 до 21:00?",
+    "answer": 105,
+    "unit": "мин",
+    "explanation": "1 час 45 минут.",
+    "points": 10,
+    "source": {
+      "title": "Самодостаточное вычисление",
+      "url": null,
+      "verification": "deduced"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QN-ADU-E-008",
+    "category": "18+",
+    "difficulty": "EASY",
+    "question": "Сколько частей в серии фильмов «Пятьдесят оттенков», выпущенных с 2015 по 2018 годы?",
+    "answer": 3,
+    "unit": "фильма",
+    "explanation": "Основная кинотрилогия включает три фильма.",
+    "points": 10,
+    "source": {
+      "title": "Сколько всего частей у фильма «Пятьдесят оттенков серого»? - Kinoafisha.info",
+      "url": "https://www.kinoafisha.info/question/filmy/skolko-vsego-chastey-u-filma-pyatdesyat-ottenkov-serogo/",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QN-ADU-E-009",
+    "category": "18+",
+    "difficulty": "EASY",
+    "question": "В каком году открылось знаменитое парижское кабаре «Мулен Руж»?",
+    "answer": 1889,
+    "unit": "год",
+    "explanation": "Официальная история кабаре указывает 1889 год.",
+    "points": 10,
+    "source": {
+      "title": "Moulin Rouge, официальная история",
+      "url": "https://www.moulinrouge.fr/faq/",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QN-ADU-E-010",
+    "category": "18+",
+    "difficulty": "EASY",
+    "question": "Сколько лет брака отмечают бриллиантовой свадьбой по распространённой российской традиции?",
+    "answer": 60,
+    "unit": "лет",
+    "explanation": "Обычно бриллиантовая годовщина — 60 лет; традиции могут различаться.",
+    "points": 10,
+    "source": {
+      "title": "Распространённые названия годовщин свадьбы",
+      "url": null,
+      "verification": "standard_reference"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QN-ADU-M-001",
+    "category": "18+",
+    "difficulty": "MEDIUM",
+    "question": "Сколько хромосом обычно содержат зрелые человеческие половые клетки?",
+    "answer": 23,
+    "unit": "хромосом",
+    "explanation": "Стандартный гаплоидный набор человека — 23.",
+    "points": 20,
+    "source": {
+      "title": "OpenStax Anatomy and Physiology 2e",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QN-ADU-M-002",
+    "category": "18+",
+    "difficulty": "MEDIUM",
+    "question": "Сколько хромосом в типичной ядросодержащей соматической клетке человека?",
+    "answer": 46,
+    "unit": "хромосом",
+    "explanation": "23 пары.",
+    "points": 20,
+    "source": {
+      "title": "OpenStax Anatomy and Physiology 2e",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QN-ADU-M-003",
+    "category": "18+",
+    "difficulty": "MEDIUM",
+    "question": "В каком году вышел фильм «Красотка» с Джулией Робертс?",
+    "answer": 1990,
+    "unit": "год",
+    "explanation": "Фильм Pretty Woman вышел в 1990 году.",
+    "points": 20,
+    "source": {
+      "title": "Красотка фильм, 1990, дата выхода трейлеры актеры отзывы описание на Кинопоиске",
+      "url": "https://www.kinopoisk.ru/film/8125/",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QN-ADU-M-004",
+    "category": "18+",
+    "difficulty": "MEDIUM",
+    "question": "Сколько лет длится брак к моменту рубиновой свадьбы?",
+    "answer": 40,
+    "unit": "лет",
+    "explanation": "Рубиновая годовщина — 40 лет.",
+    "points": 20,
+    "source": {
+      "title": "Распространённые названия годовщин свадьбы",
+      "url": null,
+      "verification": "standard_reference"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QN-ADU-M-005",
+    "category": "18+",
+    "difficulty": "MEDIUM",
+    "question": "Сколько миллилитров вина находится в бутылке объёмом 1,5 л?",
+    "answer": 1500,
+    "unit": "мл",
+    "explanation": "1,5 × 1000.",
+    "points": 20,
+    "source": {
+      "title": "Definition of milliliter - NCI Dictionary of Cancer Terms - NCI",
+      "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/milliliter",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QN-ADU-M-006",
+    "category": "18+",
+    "difficulty": "MEDIUM",
+    "question": "В каком году вышел фильм «Пятьдесят оттенков серого»?",
+    "answer": 2015,
+    "unit": "год",
+    "explanation": "Первая киноэкранизация вышла в 2015 году.",
+    "points": 20,
+    "source": {
+      "title": "Пятьдесят оттенков серого фильм, 2015, дата выхода трейлеры актеры отзывы описание на Кинопоиске",
+      "url": "https://www.kinopoisk.ru/film/688832/",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QN-ADU-M-007",
+    "category": "18+",
+    "difficulty": "MEDIUM",
+    "question": "В каком году впервые вышел фильм «Грязные танцы»?",
+    "answer": 1987,
+    "unit": "год",
+    "explanation": "Dirty Dancing выпущен в 1987 году.",
+    "points": 20,
+    "source": {
+      "title": "Грязные танцы фильм, 1987, дата выхода трейлеры актеры отзывы описание на Кинопоиске",
+      "url": "https://www.kinopoisk.ru/film/1996/",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QN-ADU-M-008",
+    "category": "18+",
+    "difficulty": "MEDIUM",
+    "question": "Сколько рублей составит счёт на двоих по 1850 ₽ плюс 10% чаевых от общей суммы?",
+    "answer": 4070,
+    "unit": "₽",
+    "explanation": "3700 × 1,1.",
+    "points": 20,
+    "source": {
+      "title": "Самодостаточное вычисление",
+      "url": null,
+      "verification": "deduced"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QN-ADU-M-009",
+    "category": "18+",
+    "difficulty": "MEDIUM",
+    "question": "Сколько частей в классическом трактате «Камасутра» Ватсьяяны?",
+    "answer": 7,
+    "unit": "частей",
+    "explanation": "Текст традиционно делят на семь частей.",
+    "points": 20,
+    "source": {
+      "title": "Project Gutenberg: The Kama Sutra of Vatsyayana",
+      "url": "https://www.gutenberg.org/ebooks/27827",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QN-ADU-M-010",
+    "category": "18+",
+    "difficulty": "MEDIUM",
+    "question": "Сколько возможных пар из шести вымышленных персонажей без учёта порядка?",
+    "answer": 15,
+    "unit": "пар",
+    "explanation": "6 × 5 / 2.",
+    "points": 20,
+    "source": {
+      "title": "Самодостатимое математическое правило",
+      "url": null,
+      "verification": "deduced"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QN-ADU-H-001",
+    "category": "18+",
+    "difficulty": "HARD",
+    "question": "В каком году впервые опубликован роман «Госпожа Бовари» отдельной книгой?",
+    "answer": 1857,
+    "unit": "год",
+    "explanation": "Книжное издание вышло в 1857 году, журнальная публикация — в 1856.",
+    "points": 30,
+    "source": {
+      "title": "Госпожа Бовари (роман) — энциклопедия «Знание.Вики»",
+      "url": "https://znanierussia.ru/articles/%D0%93%D0%BE%D1%81%D0%BF%D0%BE%D0%B6%D0%B0_%D0%91%D0%BE%D0%B2%D0%B0%D1%80%D0%B8_%28%D1%80%D0%BE%D0%BC%D0%B0%D0%BD%29",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QN-ADU-H-002",
+    "category": "18+",
+    "difficulty": "HARD",
+    "question": "В каком году Роберт Мэпплторп родился в Нью-Йорке?",
+    "answer": 1946,
+    "unit": "год",
+    "explanation": "Фотограф родился 4 ноября 1946 года.",
+    "points": 30,
+    "source": {
+      "title": "Biography - Mapplethorpe Foundation",
+      "url": "https://mapplethorpe.org/biography",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QN-ADU-H-003",
+    "category": "18+",
+    "difficulty": "HARD",
+    "question": "В каком году вышел фильм «Основной инстинкт»?",
+    "answer": 1992,
+    "unit": "год",
+    "explanation": "Basic Instinct выпущен в 1992 году.",
+    "points": 30,
+    "source": {
+      "title": "Основной инстинкт, 1992 — смотреть фильм онлайн в хорошем качестве на русском — Кинопоиск",
+      "url": "https://www.kinopoisk.ru/film/2441/",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QN-ADU-H-004",
+    "category": "18+",
+    "difficulty": "HARD",
+    "question": "В каком году состоялась премьера балета «Лебединое озеро» в Москве?",
+    "answer": 1877,
+    "unit": "год",
+    "explanation": "Первая постановка в Большом театре состоялась в 1877 году.",
+    "points": 30,
+    "source": {
+      "title": "Премьера балета «Лебединое озеро»: когда состоялась?",
+      "url": "https://www.culture.ru/s/vopros/ozero/",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QN-ADU-H-005",
+    "category": "18+",
+    "difficulty": "HARD",
+    "question": "Сколько дней прошло от 14 февраля до 8 марта в невисокосном году, не считая 14 февраля?",
+    "answer": 22,
+    "unit": "дня",
+    "explanation": "14 оставшихся дней февраля + 8 марта.",
+    "points": 30,
+    "source": {
+      "title": "Григорианский календарь",
+      "url": null,
+      "verification": "standard_reference"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QN-ADU-H-006",
+    "category": "18+",
+    "difficulty": "HARD",
+    "question": "Сколько вариантов последовательности свиданий у вымышленного героя с пятью разными персонажами, если каждое ровно один раз?",
+    "answer": 120,
+    "unit": "вариантов",
+    "explanation": "5! = 120.",
+    "points": 30,
+    "source": {
+      "title": "Самодостатимое математическое правило",
+      "url": null,
+      "verification": "deduced"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QN-ADU-H-007",
+    "category": "18+",
+    "difficulty": "HARD",
+    "question": "Сколько сонетов вошло в сборник сонетов Шекспира, опубликованный в 1609 году?",
+    "answer": 154,
+    "unit": "сонета",
+    "explanation": "В издание 1609 года включены 154 сонета.",
+    "points": 30,
+    "source": {
+      "title": "Shakespeare Birthplace Trust: Shakespeare’s Poems",
+      "url": "https://www.shakespeare.org.uk/explore-shakespeare/shakespedia/shakespeares-poems/",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QN-ADU-H-008",
+    "category": "18+",
+    "difficulty": "HARD",
+    "question": "В каком году вышел фильм «Дневник Бриджит Джонс»?",
+    "answer": 2001,
+    "unit": "год",
+    "explanation": "Фильм вышел в 2001 году.",
+    "points": 30,
+    "source": {
+      "title": "Дневник Бриджит Джонс фильм, 2001, дата выхода трейлеры актеры отзывы описание на Кинопоиске",
+      "url": "https://www.kinopoisk.ru/film/621/",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QN-ADU-H-009",
+    "category": "18+",
+    "difficulty": "HARD",
+    "question": "В каком году вышел фильм «Мулен Руж!» База Лурмана?",
+    "answer": 2001,
+    "unit": "год",
+    "explanation": "Кинофильм выпущен в 2001 году.",
+    "points": 30,
+    "source": {
+      "title": "Moulin Rouge, официальная история",
+      "url": "https://www.moulinrouge.fr/faq/",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QN-ADU-H-010",
+    "category": "18+",
+    "difficulty": "HARD",
+    "question": "В каком году состоялась премьера оперы «Кармен» Жоржа Бизе?",
+    "answer": 1875,
+    "unit": "год",
+    "explanation": "Премьера в Париже состоялась в 1875 году.",
+    "points": 30,
+    "source": {
+      "title": "Кармен",
+      "url": "https://www.mariinsky.ru/playbill/repertoire/opera/carmen_2016/",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QN-UND-E-001",
+    "category": "UNDERGROUND",
+    "difficulty": "EASY",
+    "question": "В каком году пала Берлинская стена?",
+    "answer": 1989,
+    "unit": "год",
+    "explanation": "Граница была открыта в ноябре 1989 года.",
+    "points": 10,
+    "source": {
+      "title": "Berlin Wall Foundation",
+      "url": "https://www.stiftung-berliner-mauer.de/en/topics/berlin-wall",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QN-UND-E-002",
+    "category": "UNDERGROUND",
+    "difficulty": "EASY",
+    "question": "Сколько ступеней в известной программе «Двенадцать шагов»?",
+    "answer": 12,
+    "unit": "шагов",
+    "explanation": "Число указано в названии программы.",
+    "points": 10,
+    "source": {
+      "title": "Общепринятое определение",
+      "url": null,
+      "verification": "standard_reference"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QN-UND-E-003",
+    "category": "UNDERGROUND",
+    "difficulty": "EASY",
+    "question": "Сколько лет составляет век?",
+    "answer": 100,
+    "unit": "лет",
+    "explanation": "В одном веке сто лет.",
+    "points": 10,
+    "source": {
+      "title": "Григорианский календарь",
+      "url": null,
+      "verification": "standard_reference"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QN-UND-E-004",
+    "category": "UNDERGROUND",
+    "difficulty": "EASY",
+    "question": "Сколько кругов ада описано в «Божественной комедии» Данте?",
+    "answer": 9,
+    "unit": "кругов",
+    "explanation": "Ад Данте разделён на девять кругов.",
+    "points": 10,
+    "source": {
+      "title": "Алигьери Д. (Дуранте дельи Алигьери) «Божественная комедия» • Литература | Фоксфорд Учебник",
+      "url": "https://foxford.ru/wiki/literatura/the-divine-comedy",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QN-UND-E-005",
+    "category": "UNDERGROUND",
+    "difficulty": "EASY",
+    "question": "Сколько рублей теряет вымышленный бюджет при трёх бессмысленных покупках по 250 ₽?",
+    "answer": 750,
+    "unit": "₽",
+    "explanation": "3 × 250.",
+    "points": 10,
+    "source": {
+      "title": "Самодостаточное вычисление",
+      "url": null,
+      "verification": "deduced"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QN-UND-E-006",
+    "category": "UNDERGROUND",
+    "difficulty": "EASY",
+    "question": "Сколько дней в обычном феврале?",
+    "answer": 28,
+    "unit": "дней",
+    "explanation": "В невисокосном году февраль имеет 28 дней.",
+    "points": 10,
+    "source": {
+      "title": "Григорианский календарь",
+      "url": null,
+      "verification": "standard_reference"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QN-UND-E-007",
+    "category": "UNDERGROUND",
+    "difficulty": "EASY",
+    "question": "Сколько заповедей первоначально написали животные в романе «Скотный двор» Джорджа Оруэлла?",
+    "answer": 7,
+    "unit": "заповедей",
+    "explanation": "В главе II устанавливаются семь заповедей.",
+    "points": 10,
+    "source": {
+      "title": "AF - Ch2: Commandments",
+      "url": "https://www.eslreading.org/resources/Orwell/AF_Ch2_Commandments.pdf#page=1",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QN-UND-E-008",
+    "category": "UNDERGROUND",
+    "difficulty": "EASY",
+    "question": "В каком году вышел роман «Скотный двор» Джорджа Оруэлла?",
+    "answer": 1945,
+    "unit": "год",
+    "explanation": "Первая публикация состоялась в 1945 году.",
+    "points": 10,
+    "source": {
+      "title": "Скотный двор",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BA%D0%BE%D1%82%D0%BD%D1%8B%D0%B9_%D0%B4%D0%B2%D0%BE%D1%80",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QN-UND-E-009",
+    "category": "UNDERGROUND",
+    "difficulty": "EASY",
+    "question": "Сколько лет просуществовала Берлинская стена, если считать разницу годов начала строительства и падения?",
+    "answer": 28,
+    "unit": "лет",
+    "explanation": "1989 − 1961 = 28.",
+    "points": 10,
+    "source": {
+      "title": "Berlin Wall Foundation",
+      "url": "https://www.stiftung-berliner-mauer.de/en/topics/berlin-wall",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QN-UND-E-010",
+    "category": "UNDERGROUND",
+    "difficulty": "EASY",
+    "question": "В каком году вышел дебютный студийный альбом группы Sex Pistols?",
+    "answer": 1977,
+    "unit": "год",
+    "explanation": "Альбом Never Mind the Bollocks вышел в октябре 1977.",
+    "points": 10,
+    "source": {
+      "title": "Yale: Guide to the British Punk Archive",
+      "url": "https://ead-pdfs.library.yale.edu/11816.pdf",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QN-UND-M-001",
+    "category": "UNDERGROUND",
+    "difficulty": "MEDIUM",
+    "question": "В каком году впервые опубликован роман Оруэлла «1984»?",
+    "answer": 1949,
+    "unit": "год",
+    "explanation": "Книга впервые опубликована в 1949 году.",
+    "points": 20,
+    "source": {
+      "title": "1984 (роман)",
+      "url": "https://ru.wikipedia.org/wiki/1984_%28%D1%80%D0%BE%D0%BC%D0%B0%D0%BD%29",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QN-UND-M-002",
+    "category": "UNDERGROUND",
+    "difficulty": "MEDIUM",
+    "question": "В каком году вышел фильм «Матрица»?",
+    "answer": 1999,
+    "unit": "год",
+    "explanation": "Фильм вышел в 1999 году.",
+    "points": 20,
+    "source": {
+      "title": "Матрица фильм, 1999, дата выхода трейлеры актеры отзывы описание на Кинопоиске",
+      "url": "https://www.kinopoisk.ru/film/301/",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QN-UND-M-003",
+    "category": "UNDERGROUND",
+    "difficulty": "MEDIUM",
+    "question": "Сколько процентов составляет 30 000 ₽ от фиктивной сметы в 120 000 ₽?",
+    "answer": 25,
+    "unit": "%",
+    "explanation": "30000 / 120000 × 100.",
+    "points": 20,
+    "source": {
+      "title": "Самодостаточное вычисление",
+      "url": null,
+      "verification": "deduced"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QN-UND-M-004",
+    "category": "UNDERGROUND",
+    "difficulty": "MEDIUM",
+    "question": "Какова была общая протяжённость стены вокруг Западного Берлина, округлённо?",
+    "answer": 155,
+    "unit": "км",
+    "explanation": "Фонд Берлинской стены указывает 155 км.",
+    "points": 20,
+    "source": {
+      "title": "Berlin Wall Foundation",
+      "url": "https://www.stiftung-berliner-mauer.de/en/topics/berlin-wall",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QN-UND-M-005",
+    "category": "UNDERGROUND",
+    "difficulty": "MEDIUM",
+    "question": "Сколько строк в типичной колонке знаменитой Библии Гутенберга?",
+    "answer": 42,
+    "unit": "строки",
+    "explanation": "Издание известно как 42-строчная Библия.",
+    "points": 20,
+    "source": {
+      "title": "Gutenberg Museum: Gutenberg Bible",
+      "url": "https://www.gutenberg.de/en/bibel/",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QN-UND-M-006",
+    "category": "UNDERGROUND",
+    "difficulty": "MEDIUM",
+    "question": "В каком году состоялась премьера комедии Гоголя «Ревизор»?",
+    "answer": 1836,
+    "unit": "год",
+    "explanation": "Первая постановка датируется 1836 годом.",
+    "points": 20,
+    "source": {
+      "title": "\"Ревизор\", 19.04.1836",
+      "url": "https://collection.alexandrinsky.ru/entity/SPEKTACL/3625081",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QN-UND-M-007",
+    "category": "UNDERGROUND",
+    "difficulty": "MEDIUM",
+    "question": "Сколько рублей в месяц останется при фиктивном бюджете 42000 ₽ и аренде 18500 ₽?",
+    "answer": 23500,
+    "unit": "₽",
+    "explanation": "42000 − 18500.",
+    "points": 20,
+    "source": {
+      "title": "Самодостаточное вычисление",
+      "url": null,
+      "verification": "deduced"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QN-UND-M-008",
+    "category": "UNDERGROUND",
+    "difficulty": "MEDIUM",
+    "question": "Сколько разных последовательностей из трёх докладчиков возможно на абсурдном совещании?",
+    "answer": 6,
+    "unit": "вариантов",
+    "explanation": "3! = 6.",
+    "points": 20,
+    "source": {
+      "title": "Самодостатимое математическое правило",
+      "url": null,
+      "verification": "deduced"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QN-UND-M-009",
+    "category": "UNDERGROUND",
+    "difficulty": "MEDIUM",
+    "question": "В каком году вышел первый фильм «Безумный Макс»?",
+    "answer": 1979,
+    "unit": "год",
+    "explanation": "Фильм Джорджа Миллера вышел в 1979 году.",
+    "points": 20,
+    "source": {
+      "title": "Безумный Макс фильм, 1979, дата выхода трейлеры актеры отзывы описание на Кинопоиске",
+      "url": "https://www.kinopoisk.ru/film/15067/",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QN-UND-M-010",
+    "category": "UNDERGROUND",
+    "difficulty": "MEDIUM",
+    "question": "Сколько месяцев составляют вымышленные 15 лет ожидания очереди в кабинет?",
+    "answer": 180,
+    "unit": "месяцев",
+    "explanation": "15 × 12.",
+    "points": 20,
+    "source": {
+      "title": "Самодостаточное вычисление",
+      "url": null,
+      "verification": "deduced"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QN-UND-H-001",
+    "category": "UNDERGROUND",
+    "difficulty": "HARD",
+    "question": "В каком году впервые вышел роман Кафки «Процесс» отдельной книгой?",
+    "answer": 1925,
+    "unit": "год",
+    "explanation": "Опубликован посмертно в 1925 году.",
+    "points": 30,
+    "source": {
+      "title": "Процесс (роман)",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81_%28%D1%80%D0%BE%D0%BC%D0%B0%D0%BD%29",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QN-UND-H-002",
+    "category": "UNDERGROUND",
+    "difficulty": "HARD",
+    "question": "В каком году возникло движение дадаизм в Цюрихе?",
+    "answer": 1916,
+    "unit": "год",
+    "explanation": "Кабаре Вольтер стало центром движения в 1916 году.",
+    "points": 30,
+    "source": {
+      "title": "Дадаизм — Google Искусство и культура",
+      "url": "https://artsandculture.google.com/entity/m0298q?hl=ru",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QN-UND-H-003",
+    "category": "UNDERGROUND",
+    "difficulty": "HARD",
+    "question": "Сколько минут суммарно тратят 24 вымышленных чиновника, если каждый сидит на совещании 95 минут?",
+    "answer": 2280,
+    "unit": "человеко-минут",
+    "explanation": "24 × 95.",
+    "points": 30,
+    "source": {
+      "title": "Самодостаточное вычисление",
+      "url": null,
+      "verification": "deduced"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QN-UND-H-004",
+    "category": "UNDERGROUND",
+    "difficulty": "HARD",
+    "question": "Сколько лет прошло между публикациями романов Оруэлла «Скотный двор» (1945) и «1984» (1949)?",
+    "answer": 4,
+    "unit": "года",
+    "explanation": "1949 − 1945.",
+    "points": 30,
+    "source": {
+      "title": "Скотный двор",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BA%D0%BE%D1%82%D0%BD%D1%8B%D0%B9_%D0%B4%D0%B2%D0%BE%D1%80",
+      "verification": "source_checked",
+      "additionalUrl": "https://ru.wikipedia.org/wiki/1984_%28%D1%80%D0%BE%D0%BC%D0%B0%D0%BD%29"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QN-UND-H-005",
+    "category": "UNDERGROUND",
+    "difficulty": "HARD",
+    "question": "В каком году вышел фильм «Бойцовский клуб» Дэвида Финчера?",
+    "answer": 1999,
+    "unit": "год",
+    "explanation": "Фильм выпущен в 1999 году.",
+    "points": 30,
+    "source": {
+      "title": "Бойцовский клуб фильм, 1999, дата выхода трейлеры актеры отзывы описание на Кинопоиске",
+      "url": "https://www.kinopoisk.ru/film/361/",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QN-UND-H-006",
+    "category": "UNDERGROUND",
+    "difficulty": "HARD",
+    "question": "Сколько рублей было бы израсходовано за год по фиктивной смете 13700 ₽ ежемесячно?",
+    "answer": 164400,
+    "unit": "₽",
+    "explanation": "13700 × 12.",
+    "points": 30,
+    "source": {
+      "title": "Самодостаточное вычисление",
+      "url": null,
+      "verification": "deduced"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QN-UND-H-007",
+    "category": "UNDERGROUND",
+    "difficulty": "HARD",
+    "question": "Сколько процентов останется в бюджете после трёх последовательных сокращений на 20% от текущего остатка?",
+    "answer": 51.2,
+    "unit": "%",
+    "explanation": "100 × 0,8³.",
+    "points": 30,
+    "source": {
+      "title": "Самодостаточное вычисление",
+      "url": null,
+      "verification": "deduced"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QN-UND-H-008",
+    "category": "UNDERGROUND",
+    "difficulty": "HARD",
+    "question": "В каком году началось строительство Берлинской стены?",
+    "answer": 1961,
+    "unit": "год",
+    "explanation": "Начало строительства относится к августу 1961 года.",
+    "points": 30,
+    "source": {
+      "title": "Berlin Wall Foundation",
+      "url": "https://www.stiftung-berliner-mauer.de/en/topics/berlin-wall",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QN-UND-H-009",
+    "category": "UNDERGROUND",
+    "difficulty": "HARD",
+    "question": "В каком году вышел фильм «Доктор Стрейнджлав» Стэнли Кубрика?",
+    "answer": 1964,
+    "unit": "год",
+    "explanation": "Фильм вышел в 1964 году.",
+    "points": 30,
+    "source": {
+      "title": "AFI|Catalog",
+      "url": "https://catalog.afi.com/Catalog/MovieDetails/23082",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QN-UND-H-010",
+    "category": "UNDERGROUND",
+    "difficulty": "HARD",
+    "question": "Сколько возможных комбинаций из двух разных должностей можно выбрать из 25 фиктивных вакансий, если порядок не важен?",
+    "answer": 300,
+    "unit": "комбинаций",
+    "explanation": "25 × 24 / 2.",
+    "points": 30,
+    "source": {
+      "title": "Самодостатимое математическое правило",
+      "url": null,
+      "verification": "deduced"
+    },
+    "adultOnly": true
+  }
+]

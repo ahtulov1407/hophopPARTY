@@ -1,17 +1,18 @@
+import {adapt} from '../js/content.js'
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import fs from 'node:fs'
 import * as E from '../js/engine.js'
 const files=['words','forfeits','quiz_exact','quiz_estimation','rap_words']
 const read=p=>JSON.parse(fs.readFileSync(new URL('../'+p,import.meta.url)))
-const db=Object.fromEntries(files.map(k=>[k,read('data/'+k+'.json')]))
+const db=Object.fromEntries(files.map(k=>[k,adapt(k,read('data/r02/'+k+'.json'))]))
 const cfg=(game,n=4,team=true)=>({game,players:Array.from({length:n},(_,i)=>({name:'И'+i,team:i%2})),team,cats:['FAMILY'],ranked:true,time:{1:30,2:30,3:30},difficulty:'MIXED',goal:10,quiz:Object.fromEntries(['exact','estimation'].map(k=>[k,{count:5,diff:'MIXED',seconds:15}]))})
 for(const [i,key] of files.entries())test('Матрица и уникальность '+key,()=>{
  let r=db[key];assert.equal(new Set(r.map(x=>x.id)).size,r.length);assert.equal(new Set(r.map(x=>E.norm(x.text??x.question))).size,r.length)
  for(const c of E.cats){const items=r.filter(x=>x.audience===c);assert.equal(items.length,[120,40,30,30,100][i])
  if(i<4)assert.deepEqual(E.levels.map(l=>items.filter(x=>x.difficulty===l).length),[[40,40,40],[14,13,13],[10,10,10],[10,10,10]][i])}
 })
-test('Утверждённый FAMILY и пасхалка',()=>{assert.deepEqual(db.words.slice(0,120),read('spec/family.json'));assert.equal(db.words.filter(x=>x.text==='Мёртвая шалава'&&x.audience==='UNDERGROUND'&&x.difficulty==='MEDIUM').length,1)})
+test('Утверждённый FAMILY и пасхалка',()=>{assert.deepEqual(read('data/r02/words.json').slice(0,360),read('spec/r02/approved_360.json'));assert.equal(db.words.filter(x=>x.text==='Мёртвая шалава'&&x.audience==='UNDERGROUND'&&x.difficulty==='MEDIUM').length,1)})
 for(const [a,b,x,y] of [[100,90,30,0],[80,100,0,30],[90,110,30,30],[100,100,30,30],[500,1000,30,0],[0,200,30,30],[999,null,30,0],[null,999,0,30],[null,null,0,0]])test('Оценка '+a+' / '+b,()=>assert.deepEqual(E.estimates([a,b],100,30),[x,y]))
 for(const [n,r,a,w] of [[4,4,0,4],[4,4,3,7],[4,4,12,8],[8,6,10,14],[10,0,15,10],[20,20,80,40],[0,0,0,0]])test('Рэп '+[n,r,a],()=>assert.equal(E.rapScore(n,r,[a]),w))
 test('Групповые награды',()=>{for(let n=2;n<=8;n++){let cursor=0,total=Array(n).fill(0);for(let turn=0;turn<n;turn++){const [s,c]=E.splitPoints(10,n,cursor);cursor=c;assert.equal(s.reduce((a,b)=>a+b),10);s.forEach((v,i)=>total[i]+=v)}assert.deepEqual(total,Array(n).fill(10))}})
@@ -41,10 +42,24 @@ test('Ручной зачёт и истечение времени в точно
  let points=E.reward(s.card.difficulty);E.quizAnswer(s,db,s.draft,true);assert.equal(s.scores[id],points)
  E.reveal(s,db);E.timeout(s,db);assert.equal(s.scores[id],points)
 })
-test('Смешанная сложность при узком тематическом фильтре',()=>{const c=cfg(4);c.topics={exact:'Спорт и игры',estimation:'Спорт и игры'};c.cats=['FRIENDS'];let s=E.create(c,db)
- while(s.phase!=='table'){assert.equal(s.card.topic,'Спорт и игры');E.reveal(s,db);E.timeout(s,db)}
+test('Смешанная сложность при узком тематическом фильтре',()=>{const c=cfg(4);c.topics={exact:'Спорт',estimation:'Все темы'};c.cats=['FRIENDS'];let s=E.create(c,db)
+ while(s.phase!=='table'){if(s.qtype==='exact')assert.equal(s.card.topic,'Спорт');E.reveal(s,db);E.timeout(s,db)}
 })
 test('Равный счёт ведёт в равный дополнительный круг',()=>{let s=E.create(cfg(3),db);while(s.phase!=='table'){E.reveal(s,db);E.endTurn(s)}E.advance(s,db);assert.ok(s.tiebreak);assert.equal(s.order.length,2)
  E.reveal(s,db);E.actionCard(s,db,'ok');E.endTurn(s);assert.equal(s.phase,'handoff');E.reveal(s,db);E.endTurn(s);E.advance(s,db);assert.equal(s.phase,'end')})
 test('Вне зачёта изменения очков отключены',()=>{let c=cfg(1);c.ranked=false;let s=E.create(c,db);E.reveal(s,db);E.actionCard(s,db,'fault');assert.deepEqual(s.scores,[0,0])})
 test('Фанты, персональный отказ и ноль за незавершённое задание',()=>{let s=E.create(cfg(2,4,false),db);E.reveal(s,db);let id=s.people.find(p=>p.id!==s.actor).id;s.cast=[s.actor,id];E.actionCard(s,db,'skip',id);assert.equal(s.scores[s.sides.findIndex(t=>t.includes(id))],-10);const before=[...s.scores];E.timeout(s,db);assert.deepEqual(s.scores,before)})
+test('Числовая ничья при десятичной записи, близкие ответы различимы',()=>{
+ assert.deepEqual(E.estimates(['0.1','0.3'],0.2,30),[30,30])
+ assert.deepEqual(E.estimates(['1.00000000000000001','1'],1,10),[0,10])
+ assert.deepEqual(E.estimates(['-0.31','-.29'],-0.3,20),[20,20])
+ assert.deepEqual(E.estimates(['0',null],0.001,10),[10,0])
+})
+test('Совместимые Unicode-формы',()=>assert.equal(E.norm('  ПЁТР  Ⅰ '),E.norm('Петр I')))
+test('Рэп: ровно пять разных слов на границе пула, пять минут на ход',()=>{
+ const s=E.create(cfg(7),db);assert.equal(s.remaining,300000)
+ const set=db.rap_words.filter(x=>x.audience==='FAMILY');s.used.rap_words=set.slice(0,98).map(x=>x.id)
+ E.reveal(s,db);assert.equal(new Set(s.block).size,5)
+ assert.deepEqual(new Set(s.block.slice(0,2)),new Set(set.slice(98).map(x=>x.text)))
+ E.block(s,db);assert.equal(s.remaining,300000);E.timeout(s,db);assert.equal(s.phase,'mcHandoff')
+})

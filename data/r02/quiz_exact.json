@@ -1,0 +1,3136 @@
+[
+  {
+    "id": "QE-FAM-E-001",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "question": "Как называют детёныша коровы?",
+    "answer": "Телёнок",
+    "acceptedAnswers": [
+      "Телёнок",
+      "теленок"
+    ],
+    "topic": "Наука",
+    "subject": "Животные",
+    "points": 10,
+    "explanation": "Молодняк крупного рогатого скота называют телятами.",
+    "source": {
+      "title": "Телёнок",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B5%D0%BB%D1%91%D0%BD%D0%BE%D0%BA",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-FAM-E-002",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "question": "Какой город является столицей России?",
+    "answer": "Москва",
+    "acceptedAnswers": [
+      "Москва"
+    ],
+    "topic": "География",
+    "subject": "География",
+    "points": 10,
+    "explanation": "Москва — столица Российской Федерации.",
+    "source": {
+      "title": "Москва",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-FAM-E-003",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "question": "Какой цвет получается при смешивании красной и жёлтой красок?",
+    "answer": "Оранжевый",
+    "acceptedAnswers": [
+      "Оранжевый",
+      "оранжевый цвет"
+    ],
+    "topic": "Наука",
+    "subject": "Цвет",
+    "points": 10,
+    "explanation": "В традиционной палитре красок красная и жёлтая краски дают оранжевый оттенок.",
+    "source": {
+      "title": "Cambridge Learner’s Dictionary — orange",
+      "url": "https://dictionary.cambridge.org/us/dictionary/learner-english/orange",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-FAM-E-004",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "question": "Как называется единственный естественный спутник Земли?",
+    "answer": "Луна",
+    "acceptedAnswers": [
+      "Луна"
+    ],
+    "topic": "Наука",
+    "subject": "Космос",
+    "points": 10,
+    "explanation": "Луна обращается вокруг Земли и является её естественным спутником.",
+    "source": {
+      "title": "Луна",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9B%D1%83%D0%BD%D0%B0",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-FAM-E-005",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "question": "Кто в сказке Шарля Перро потерял хрустальную туфельку?",
+    "answer": "Золушка",
+    "acceptedAnswers": [
+      "Золушка"
+    ],
+    "topic": "Общие знания",
+    "subject": "Сказки",
+    "points": 10,
+    "explanation": "В версии сказки Шарля Перро потерянная Золушкой хрустальная туфелька помогает узнать её.",
+    "source": {
+      "title": "Золушка",
+      "url": "https://ru.wikipedia.org/wiki/%D0%97%D0%BE%D0%BB%D1%83%D1%88%D0%BA%D0%B0",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-FAM-E-006",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "question": "Как называется домик пчёл, построенный человеком?",
+    "answer": "Улей",
+    "acceptedAnswers": [
+      "Улей"
+    ],
+    "topic": "Наука",
+    "subject": "Животные",
+    "points": 10,
+    "explanation": "Для содержания пчелиной семьи пасечник устраивает улей.",
+    "source": {
+      "title": "Улей",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A3%D0%BB%D0%B5%D0%B9",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-FAM-E-007",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "question": "Какой фрукт обычно изображён на эмблеме Apple?",
+    "answer": "Яблоко",
+    "acceptedAnswers": [
+      "Яблоко"
+    ],
+    "topic": "Технологии",
+    "subject": "Технологии",
+    "points": 10,
+    "explanation": "Эмблема Apple изображает силуэт надкушенного яблока.",
+    "source": {
+      "title": "United States of America",
+      "url": "https://ttabvue.uspto.gov/ttabvue/ttabvue-91235530-OPP-1.pdf#page=173",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-FAM-E-008",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "question": "Как называется замёрзшая вода?",
+    "answer": "Лёд",
+    "acceptedAnswers": [
+      "Лёд",
+      "лед"
+    ],
+    "topic": "Наука",
+    "subject": "Наука",
+    "points": 10,
+    "explanation": "При замерзании жидкая вода превращается в лёд.",
+    "source": {
+      "title": "Лёд",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9B%D1%91%D0%B4",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-FAM-E-009",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "question": "Как называется детёныш лошади?",
+    "answer": "Жеребёнок",
+    "acceptedAnswers": [
+      "Жеребёнок",
+      "жеребенок"
+    ],
+    "topic": "Наука",
+    "subject": "Животные",
+    "points": 10,
+    "explanation": "Детёныш лошади — жеребёнок.",
+    "source": {
+      "title": "жеребёнок | Толковый словарь Ефремовой Т. Ф. | ΛΓΩ",
+      "url": "https://lexicography.online/explanatory/efremova/%D0%B6/%D0%B6%D0%B5%D1%80%D0%B5%D0%B1%D1%91%D0%BD%D0%BE%D0%BA",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-FAM-E-010",
+    "category": "FAMILY",
+    "difficulty": "EASY",
+    "question": "Какой месяц следует за декабрём?",
+    "answer": "Январь",
+    "acceptedAnswers": [
+      "Январь"
+    ],
+    "topic": "Общие знания",
+    "subject": "Календарь",
+    "points": 10,
+    "explanation": "Декабрь завершает календарный год, январь открывает следующий.",
+    "source": {
+      "title": "Январь",
+      "url": "https://ru.wikipedia.org/wiki/%D0%AF%D0%BD%D0%B2%D0%B0%D1%80%D1%8C",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-FAM-M-001",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "question": "Какой океан самый большой по площади?",
+    "answer": "Тихий океан",
+    "acceptedAnswers": [
+      "Тихий океан",
+      "тихий"
+    ],
+    "topic": "География",
+    "subject": "География",
+    "points": 20,
+    "explanation": "Тихий океан занимает наибольшую площадь среди океанов Земли.",
+    "source": {
+      "title": "Тихий океан",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B8%D1%85%D0%B8%D0%B9_%D0%BE%D0%BA%D0%B5%D0%B0%D0%BD",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-FAM-M-002",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "question": "Какой орган человека перекачивает кровь?",
+    "answer": "Сердце",
+    "acceptedAnswers": [
+      "Сердце"
+    ],
+    "topic": "Наука",
+    "subject": "Анатомия",
+    "points": 20,
+    "explanation": "Сокращения сердечной мышцы обеспечивают движение крови по сосудам.",
+    "source": {
+      "title": "Сердце",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D1%80%D0%B4%D1%86%D0%B5",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-FAM-M-003",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "question": "Как называется нелетающая морская птица с чёрно-белым оперением, символ Антарктиды?",
+    "answer": "Пингвин",
+    "acceptedAnswers": [
+      "Пингвин"
+    ],
+    "topic": "Наука",
+    "subject": "Животные",
+    "points": 20,
+    "explanation": "Пингвины — морские птицы, приспособленные к плаванию и утратившие способность летать.",
+    "source": {
+      "title": "Пингвиновые",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B8%D0%BD%D0%B3%D0%B2%D0%B8%D0%BD%D0%BE%D0%B2%D1%8B%D0%B5",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-FAM-M-004",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "question": "Кто написал сказку об Алёнушке и братце Иванушке: конкретный автор или народ?",
+    "answer": "Народ",
+    "acceptedAnswers": [
+      "Народ",
+      "русский народ",
+      "народная сказка",
+      "народное творчество"
+    ],
+    "topic": "Общие знания",
+    "subject": "Сказки",
+    "points": 20,
+    "explanation": "«Сестрица Алёнушка и братец Иванушка» известна как народная сказка в разных записях и обработках.",
+    "source": {
+      "title": "Сестрица Алёнушка и братец Иванушка",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D1%81%D1%82%D1%80%D0%B8%D1%86%D0%B0_%D0%90%D0%BB%D1%91%D0%BD%D1%83%D1%88%D0%BA%D0%B0_%D0%B8_%D0%B1%D1%80%D0%B0%D1%82%D0%B5%D1%86_%D0%98%D0%B2%D0%B0%D0%BD%D1%83%D1%88%D0%BA%D0%B0",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-FAM-M-005",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "question": "Как называется превращение жидкости в пар с её поверхности?",
+    "answer": "Испарение",
+    "acceptedAnswers": [
+      "Испарение"
+    ],
+    "topic": "Наука",
+    "subject": "Наука",
+    "points": 20,
+    "explanation": "При испарении частицы покидают поверхность жидкости.",
+    "source": {
+      "title": "Испарение",
+      "url": "https://ru.wikipedia.org/wiki/%D0%98%D1%81%D0%BF%D0%B0%D1%80%D0%B5%D0%BD%D0%B8%D0%B5",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-FAM-M-006",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "question": "Какое животное изображено на гербе Австралии рядом с эму?",
+    "answer": "Кенгуру",
+    "acceptedAnswers": [
+      "Кенгуру"
+    ],
+    "topic": "География",
+    "subject": "География",
+    "points": 20,
+    "explanation": "На гербе Австралии щит поддерживают кенгуру и эму. Эму и африканский страус — разные птицы.",
+    "source": {
+      "title": "Герб Австралии",
+      "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B5%D1%80%D0%B1_%D0%90%D0%B2%D1%81%D1%82%D1%80%D0%B0%D0%BB%D0%B8%D0%B8",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-FAM-M-007",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "question": "В какой стране находится Пизанская башня?",
+    "answer": "Италия",
+    "acceptedAnswers": [
+      "Италия"
+    ],
+    "topic": "География",
+    "subject": "География",
+    "points": 20,
+    "explanation": "Знаменитая наклонная колокольня находится в итальянском городе Пиза.",
+    "source": {
+      "title": "Пизанская башня",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B8%D0%B7%D0%B0%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%B1%D0%B0%D1%88%D0%BD%D1%8F",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-FAM-M-008",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "question": "Как называется музыкальный инструмент с клавишами, струнами и молоточками?",
+    "answer": "Фортепиано",
+    "acceptedAnswers": [
+      "Фортепиано",
+      "пианино",
+      "рояль"
+    ],
+    "topic": "Музыка",
+    "subject": "Музыка",
+    "points": 20,
+    "explanation": "Фортепиано объединяет рояли и пианино: при нажатии клавиши молоточек ударяет по струне.",
+    "source": {
+      "title": "Фортепиано",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A4%D0%BE%D1%80%D1%82%D0%B5%D0%BF%D0%B8%D0%B0%D0%BD%D0%BE",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-FAM-M-009",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "question": "Как называется высочайшая вершина Земли, на границе Непала и Китая?",
+    "answer": "Эверест",
+    "acceptedAnswers": [
+      "Эверест",
+      "джомолунгма",
+      "сагарматха"
+    ],
+    "topic": "География",
+    "subject": "География",
+    "points": 20,
+    "explanation": "Эверест, или Джомолунгма, — высочайшая вершина по отметке над уровнем моря.",
+    "source": {
+      "title": "Джомолунгма",
+      "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B6%D0%BE%D0%BC%D0%BE%D0%BB%D1%83%D0%BD%D0%B3%D0%BC%D0%B0",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-FAM-M-010",
+    "category": "FAMILY",
+    "difficulty": "MEDIUM",
+    "question": "Как называется зелёный пигмент, участвующий в фотосинтезе?",
+    "answer": "Хлорофилл",
+    "acceptedAnswers": [
+      "Хлорофилл"
+    ],
+    "topic": "Наука",
+    "subject": "Наука",
+    "points": 20,
+    "explanation": "Хлорофилл поглощает свет, необходимый для фотосинтеза.",
+    "source": {
+      "title": "Хлорофилл",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A5%D0%BB%D0%BE%D1%80%D0%BE%D1%84%D0%B8%D0%BB%D0%BB",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-FAM-H-001",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "question": "Какой газ растения используют как источник углерода при фотосинтезе?",
+    "answer": "Углекислый газ",
+    "acceptedAnswers": [
+      "Углекислый газ",
+      "диоксид углерода",
+      "co2",
+      "углекислый газ"
+    ],
+    "topic": "Наука",
+    "subject": "Наука",
+    "points": 30,
+    "explanation": "Углерод для синтеза органических веществ поступает растениям из углекислого газа.",
+    "source": {
+      "title": "Photosynthesis",
+      "url": "https://en.wikipedia.org/wiki/Photosynthesis",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-FAM-H-002",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "question": "Как называется воображаемая линия, делящая Землю на Северное и Южное полушария?",
+    "answer": "Экватор",
+    "acceptedAnswers": [
+      "Экватор"
+    ],
+    "topic": "География",
+    "subject": "География",
+    "points": 30,
+    "explanation": "Экватору соответствует нулевая географическая широта.",
+    "source": {
+      "title": "Экватор",
+      "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BA%D0%B2%D0%B0%D1%82%D0%BE%D1%80",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-FAM-H-003",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "question": "Какой металл обозначается химическим символом Fe?",
+    "answer": "Железо",
+    "acceptedAnswers": [
+      "Железо"
+    ],
+    "topic": "Наука",
+    "subject": "Наука",
+    "points": 30,
+    "explanation": "Обозначение Fe восходит к латинскому названию железа ferrum.",
+    "source": {
+      "title": "Iron",
+      "url": "https://en.wikipedia.org/wiki/Iron",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-FAM-H-004",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "question": "Как называется наука о звёздах и небесных телах?",
+    "answer": "Астрономия",
+    "acceptedAnswers": [
+      "Астрономия"
+    ],
+    "topic": "Наука",
+    "subject": "Наука",
+    "points": 30,
+    "explanation": "Астрономия изучает небесные тела и явления во Вселенной.",
+    "source": {
+      "title": "Astronomy",
+      "url": "https://en.wikipedia.org/wiki/Astronomy",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-FAM-H-005",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "question": "Как называется ближайшая к Солнцу планета?",
+    "answer": "Меркурий",
+    "acceptedAnswers": [
+      "Меркурий"
+    ],
+    "topic": "Наука",
+    "subject": "Космос",
+    "points": 30,
+    "explanation": "Орбита Меркурия расположена ближе к Солнцу, чем орбиты остальных планет.",
+    "source": {
+      "title": "Космические объекты | Большой новосибирский планетарий",
+      "url": "https://nebo-nsk.ru/pcosmoobjects",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-FAM-H-006",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "question": "Какой русский писатель написал «Сказку о рыбаке и рыбке»?",
+    "answer": "Александр Пушкин",
+    "acceptedAnswers": [
+      "Александр Пушкин",
+      "Пушкин",
+      "Александр Сергеевич Пушкин",
+      "а с пушкин"
+    ],
+    "topic": "Общие знания",
+    "subject": "Литература",
+    "points": 30,
+    "explanation": "«Сказка о рыбаке и рыбке» — стихотворная сказка Александра Пушкина.",
+    "source": {
+      "title": "The Tale of the Fisherman and the Fish",
+      "url": "https://en.wikipedia.org/wiki/The_Tale_of_the_Fisherman_and_the_Fish",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-FAM-H-007",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "question": "Какой прибор измеряет атмосферное давление?",
+    "answer": "Барометр",
+    "acceptedAnswers": [
+      "Барометр"
+    ],
+    "topic": "Наука",
+    "subject": "Наука",
+    "points": 30,
+    "explanation": "Показание барометра зависит от атмосферного давления.",
+    "source": {
+      "title": "Barometer",
+      "url": "https://en.wikipedia.org/wiki/Barometer",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-FAM-H-008",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "question": "Как называется переход вещества из твёрдого состояния сразу в газообразное?",
+    "answer": "Сублимация",
+    "acceptedAnswers": [
+      "Сублимация",
+      "возгонка"
+    ],
+    "topic": "Наука",
+    "subject": "Наука",
+    "points": 30,
+    "explanation": "Сублимация, или возгонка, — переход твёрдого вещества непосредственно в газ.",
+    "source": {
+      "title": "Сублимация (физика)",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83%D0%B1%D0%BB%D0%B8%D0%BC%D0%B0%D1%86%D0%B8%D1%8F_%28%D1%84%D0%B8%D0%B7%D0%B8%D0%BA%D0%B0%29",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-FAM-H-009",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "question": "Как называется самая большая планета Солнечной системы?",
+    "answer": "Юпитер",
+    "acceptedAnswers": [
+      "Юпитер"
+    ],
+    "topic": "Наука",
+    "subject": "Космос",
+    "points": 30,
+    "explanation": "Юпитер занимает первое место среди планет Солнечной системы по размеру и массе.",
+    "source": {
+      "title": "Jupiter",
+      "url": "https://en.wikipedia.org/wiki/Jupiter",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-FAM-H-010",
+    "category": "FAMILY",
+    "difficulty": "HARD",
+    "question": "Как называется точка на небесной сфере прямо над наблюдателем?",
+    "answer": "Зенит",
+    "acceptedAnswers": [
+      "Зенит"
+    ],
+    "topic": "Наука",
+    "subject": "Космос",
+    "points": 30,
+    "explanation": "Зенит лежит в направлении вертикали вверх от наблюдателя.",
+    "source": {
+      "title": "Зенит",
+      "url": "https://ru.wikipedia.org/wiki/%D0%97%D0%B5%D0%BD%D0%B8%D1%82",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-FRI-E-001",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "question": "Как называется итальянское блюдо в виде лепёшки с начинкой?",
+    "answer": "Пицца",
+    "acceptedAnswers": [
+      "Пицца"
+    ],
+    "topic": "Общие знания",
+    "subject": "Еда",
+    "points": 10,
+    "explanation": "Для пиццы начинку выкладывают поверх основы из теста и запекают.",
+    "source": {
+      "title": "Пицца",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B8%D1%86%D1%86%D0%B0",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-FRI-E-002",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "question": "Как называется фотография самого себя?",
+    "answer": "Селфи",
+    "acceptedAnswers": [
+      "Селфи",
+      "селфи фото"
+    ],
+    "topic": "Технологии",
+    "subject": "Технологии",
+    "points": 10,
+    "explanation": "Селфи — фотографический автопортрет.",
+    "source": {
+      "title": "Селфи",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D0%BB%D1%84%D0%B8",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-FRI-E-003",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "question": "Какой праздник отмечают 1 января?",
+    "answer": "Новый год",
+    "acceptedAnswers": [
+      "Новый год"
+    ],
+    "topic": "Общие знания",
+    "subject": "Календарь",
+    "points": 10,
+    "explanation": "Первый день января открывает новый год по григорианскому календарю.",
+    "source": {
+      "title": "Новый год",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%BE%D0%B2%D1%8B%D0%B9_%D0%B3%D0%BE%D0%B4",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-FRI-E-004",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "question": "Как называют устройство, раздающее домашний Wi-Fi?",
+    "answer": "Роутер",
+    "acceptedAnswers": [
+      "Роутер",
+      "маршрутизатор",
+      "вайфай роутер"
+    ],
+    "topic": "Технологии",
+    "subject": "Технологии",
+    "points": 10,
+    "explanation": "Беспроводной роутер совмещает маршрутизацию с функцией точки доступа Wi-Fi.",
+    "source": {
+      "title": "Wireless router",
+      "url": "https://en.wikipedia.org/wiki/Wireless_router",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-FRI-E-005",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "question": "Как называют человека, управляющего автомобилем такси?",
+    "answer": "Таксист",
+    "acceptedAnswers": [
+      "Таксист",
+      "водитель такси"
+    ],
+    "topic": "Общие знания",
+    "subject": "Общие знания",
+    "points": 10,
+    "explanation": "Таксист перевозит пассажиров на такси.",
+    "source": {
+      "title": "таксист | это... Что такое таксист?",
+      "url": "https://noun_ru.academic.ru/10090/%D1%82%D0%B0%D0%BA%D1%81%D0%B8%D1%81%D1%82",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-FRI-E-006",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "question": "Какой напиток готовят из молотых обжаренных кофейных зёрен?",
+    "answer": "Кофе",
+    "acceptedAnswers": [
+      "Кофе"
+    ],
+    "topic": "Общие знания",
+    "subject": "Еда",
+    "points": 10,
+    "explanation": "Кофейный напиток готовят из обжаренных зёрен кофейного дерева.",
+    "source": {
+      "title": "Coffee",
+      "url": "https://en.wikipedia.org/wiki/Coffee",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-FRI-E-007",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "question": "Как называют способ приготовления мяса на решётке над жаром, а также встречу, на которой так готовят?",
+    "answer": "Барбекю",
+    "acceptedAnswers": [
+      "Барбекю",
+      "гриль"
+    ],
+    "topic": "Общие знания",
+    "subject": "Еда",
+    "points": 10,
+    "explanation": "Барбекю называют как способ готовки на огне или углях, так и встречу с таким угощением.",
+    "source": {
+      "title": "Barbecue",
+      "url": "https://en.wikipedia.org/wiki/Barbecue",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-FRI-E-008",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "question": "Как называется площадка для катания на коньках?",
+    "answer": "Каток",
+    "acceptedAnswers": [
+      "Каток"
+    ],
+    "topic": "Спорт",
+    "subject": "Спорт",
+    "points": 10,
+    "explanation": "Каток имеет ледяную поверхность для катания на коньках.",
+    "source": {
+      "title": "Ice rink",
+      "url": "https://en.wikipedia.org/wiki/Ice_rink",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-FRI-E-009",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "question": "Как называется игра, в которой нужно без слов показать загаданное слово?",
+    "answer": "Крокодил",
+    "acceptedAnswers": [
+      "Крокодил",
+      "шарады",
+      "пантомима"
+    ],
+    "topic": "Общие знания",
+    "subject": "Игры",
+    "points": 10,
+    "explanation": "В «Крокодиле» игрок показывает слово жестами, а остальные угадывают.",
+    "source": {
+      "title": "Правила «Крокодила», с. 8",
+      "url": "https://hobbygames.ru/download/rules/Crocodile_2021_Rules.pdf#page=8",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-FRI-E-010",
+    "category": "FRIENDS",
+    "difficulty": "EASY",
+    "question": "Какой злак является основой суши?",
+    "answer": "Рис",
+    "acceptedAnswers": [
+      "Рис"
+    ],
+    "topic": "Общие знания",
+    "subject": "Еда",
+    "points": 10,
+    "explanation": "Рис, приправленный уксусом, — основа суши; начинка может быть разной.",
+    "source": {
+      "title": "Sushi",
+      "url": "https://en.wikipedia.org/wiki/Sushi",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-FRI-M-001",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "question": "В какой стране находится город Барселона?",
+    "answer": "Испания",
+    "acceptedAnswers": [
+      "Испания"
+    ],
+    "topic": "География",
+    "subject": "География",
+    "points": 20,
+    "explanation": "Барселона — столица Каталонии в Испании.",
+    "source": {
+      "title": "Barcelona",
+      "url": "https://en.wikipedia.org/wiki/Barcelona",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-FRI-M-002",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "question": "Какой гласный ударный в слове «звонит»?",
+    "answer": "И",
+    "acceptedAnswers": [
+      "И",
+      "и",
+      "буква и"
+    ],
+    "topic": "Общие знания",
+    "subject": "Русский язык",
+    "points": 20,
+    "explanation": "Нормативное ударение — звонИт.",
+    "source": {
+      "title": "Грамота.ру, ответ 220735",
+      "url": "https://gramota.ru/spravka/vopros/220735",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-FRI-M-003",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "question": "Как называется программа для просмотра веб-страниц?",
+    "answer": "Браузер",
+    "acceptedAnswers": [
+      "Браузер",
+      "веб браузер"
+    ],
+    "topic": "Технологии",
+    "subject": "Технологии",
+    "points": 20,
+    "explanation": "Браузер загружает и отображает веб-страницы.",
+    "source": {
+      "title": "Браузер",
+      "url": "https://ru.wikipedia.org/wiki/%D0%91%D1%80%D0%B0%D1%83%D0%B7%D0%B5%D1%80",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-FRI-M-004",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "question": "В каком командном виде спорта шайбу передвигают клюшками по льду?",
+    "answer": "Хоккей",
+    "acceptedAnswers": [
+      "Хоккей",
+      "хоккей с шайбой"
+    ],
+    "topic": "Спорт",
+    "subject": "Спорт",
+    "points": 20,
+    "explanation": "В хоккее с шайбой игроки передвигают шайбу клюшками.",
+    "source": {
+      "title": "Ice hockey",
+      "url": "https://en.wikipedia.org/wiki/Ice_hockey",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-FRI-M-005",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "question": "Первый император России?",
+    "answer": "Пётр I",
+    "acceptedAnswers": [
+      "Пётр I",
+      "петр 1",
+      "пётр первый",
+      "петр первый",
+      "петр великий",
+      "пётр великий"
+    ],
+    "topic": "История",
+    "subject": "История",
+    "points": 20,
+    "explanation": "Пётр I принял императорский титул в 1721 году.",
+    "source": {
+      "title": "Peter the Great",
+      "url": "https://en.wikipedia.org/wiki/Peter_the_Great",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-FRI-M-006",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "question": "Как называется японское искусство складывания фигур из бумаги?",
+    "answer": "Оригами",
+    "acceptedAnswers": [
+      "Оригами"
+    ],
+    "topic": "Общие знания",
+    "subject": "Культура",
+    "points": 20,
+    "explanation": "Оригами создаёт фигуры путём складывания бумаги.",
+    "source": {
+      "title": "Оригами",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9E%D1%80%D0%B8%D0%B3%D0%B0%D0%BC%D0%B8",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-FRI-M-007",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "question": "Какой город называют Северной столицей России?",
+    "answer": "Санкт-Петербург",
+    "acceptedAnswers": [
+      "Санкт-Петербург",
+      "петербург",
+      "санкт петербург",
+      "спб",
+      "питер"
+    ],
+    "topic": "География",
+    "subject": "География",
+    "points": 20,
+    "explanation": "Северная столица — устойчивое неофициальное название Санкт-Петербурга.",
+    "source": {
+      "title": "Санкт-Петербург – Официальный сайт Ассоциации «Международная Ассамблея столиц и крупных городов СНГ (МАГ)»",
+      "url": "https://e-gorod.ru/%D1%81%D0%B0%D0%BD%D0%BA%D1%82-%D0%BF%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3/",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-FRI-M-008",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "question": "Как называется игрок в волейболе, специализирующийся на защите и носящий форму другого цвета?",
+    "answer": "Либеро",
+    "acceptedAnswers": [
+      "Либеро"
+    ],
+    "topic": "Спорт",
+    "subject": "Спорт",
+    "points": 20,
+    "explanation": "Либеро специализируется на игре в защите; правила требуют форму отличительного цвета.",
+    "source": {
+      "title": "FIVB, правила 19.1 и 19.2",
+      "url": "https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN.pdf#page=44",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-FRI-M-009",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "question": "Какой прибор служит для измерения температуры?",
+    "answer": "Термометр",
+    "acceptedAnswers": [
+      "Термометр",
+      "градусник"
+    ],
+    "topic": "Наука",
+    "subject": "Наука",
+    "points": 20,
+    "explanation": "Термометр служит для измерения температуры.",
+    "source": {
+      "title": "Термометр",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B5%D1%80%D0%BC%D0%BE%D0%BC%D0%B5%D1%82%D1%80",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-FRI-M-010",
+    "category": "FRIENDS",
+    "difficulty": "MEDIUM",
+    "question": "Какая технология ближней связи позволяет оплатить покупку, поднеся смартфон к терминалу? Назовите аббревиатуру.",
+    "answer": "NFC",
+    "acceptedAnswers": [
+      "NFC",
+      "нфс",
+      "эн эф си"
+    ],
+    "topic": "Технологии",
+    "subject": "Технологии",
+    "points": 20,
+    "explanation": "NFC — технология ближней бесконтактной связи, которую применяют в том числе для платежей смартфоном.",
+    "source": {
+      "title": "Что такое NFC в смартфоне: функции, возможности, как настроить и начать пользоваться | Samsung РОССИЯ",
+      "url": "https://www.samsung.com/ru/explore/life-hacks/nfc-in-a-smartphone-what-is-it-why-is-it-needed-and-how-to-set-up-contactless-payment/",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-FRI-H-001",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "question": "Какой английской аббревиатурой обозначают центральный процессор компьютера?",
+    "answer": "CPU",
+    "acceptedAnswers": [
+      "CPU",
+      "цпу",
+      "процессор",
+      "центральный процессор"
+    ],
+    "topic": "Технологии",
+    "subject": "Технологии",
+    "points": 30,
+    "explanation": "CPU расшифровывается как central processing unit — центральный процессор.",
+    "source": {
+      "title": "Central processing unit",
+      "url": "https://en.wikipedia.org/wiki/Central_processing_unit",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-FRI-H-002",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "question": "Как называется потеря ценности денег из-за общего роста цен?",
+    "answer": "Инфляция",
+    "acceptedAnswers": [
+      "Инфляция"
+    ],
+    "topic": "Общие знания",
+    "subject": "Экономика",
+    "points": 30,
+    "explanation": "При инфляции растёт общий уровень цен и снижается покупательная способность денег.",
+    "source": {
+      "title": "Инфляция",
+      "url": "https://ru.wikipedia.org/wiki/%D0%98%D0%BD%D1%84%D0%BB%D1%8F%D1%86%D0%B8%D1%8F",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-FRI-H-003",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "question": "Какой писатель написал роман «Мастер и Маргарита»?",
+    "answer": "Михаил Булгаков",
+    "acceptedAnswers": [
+      "Михаил Булгаков",
+      "булгаков",
+      "михаил афанасьевич булгаков"
+    ],
+    "topic": "Общие знания",
+    "subject": "Литература",
+    "points": 30,
+    "explanation": "«Мастер и Маргарита» — роман Михаила Булгакова.",
+    "source": {
+      "title": "The Master and Margarita",
+      "url": "https://en.wikipedia.org/wiki/The_Master_and_Margarita",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-FRI-H-004",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "question": "Как называется футбольный удар с одиннадцатиметровой отметки?",
+    "answer": "Пенальти",
+    "acceptedAnswers": [
+      "Пенальти",
+      "одиннадцатиметровый удар"
+    ],
+    "topic": "Спорт",
+    "subject": "Спорт",
+    "points": 30,
+    "explanation": "Одиннадцатиметровый удар в футболе называется пенальти.",
+    "source": {
+      "title": "Пенальти — Большая российская энциклопедия (БРЭ)",
+      "url": "https://bre.ruwiki.ru/wiki/%D0%9F%D0%B5%D0%BD%D0%B0%D0%BB%D1%8C%D1%82%D0%B8",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-FRI-H-005",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "question": "Какое государство занимает остров Исландия?",
+    "answer": "Исландия",
+    "acceptedAnswers": [
+      "Исландия"
+    ],
+    "topic": "География",
+    "subject": "География",
+    "points": 30,
+    "explanation": "Остров Исландия входит в состав одноимённого государства.",
+    "source": {
+      "title": "Исландия",
+      "url": "https://ru.wikipedia.org/wiki/%D0%98%D1%81%D0%BB%D0%B0%D0%BD%D0%B4%D0%B8%D1%8F",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-FRI-H-006",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "question": "Как называется единица электрической мощности?",
+    "answer": "Ватт",
+    "acceptedAnswers": [
+      "Ватт",
+      "w",
+      "вт"
+    ],
+    "topic": "Наука",
+    "subject": "Наука",
+    "points": 30,
+    "explanation": "Ватт — единица мощности в Международной системе единиц.",
+    "source": {
+      "title": "Ватт",
+      "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B0%D1%82%D1%82",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-FRI-H-007",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "question": "Как называется столица Канады?",
+    "answer": "Оттава",
+    "acceptedAnswers": [
+      "Оттава"
+    ],
+    "topic": "География",
+    "subject": "География",
+    "points": 30,
+    "explanation": "Столица Канады — Оттава в провинции Онтарио.",
+    "source": {
+      "title": "Ottawa",
+      "url": "https://en.wikipedia.org/wiki/Ottawa",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-FRI-H-008",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "question": "Как называется традиционная японская борьба, где нужно вытолкнуть соперника из круга?",
+    "answer": "Сумо",
+    "acceptedAnswers": [
+      "Сумо"
+    ],
+    "topic": "Спорт",
+    "subject": "Спорт",
+    "points": 30,
+    "explanation": "В сумо можно победить, вытеснив соперника за пределы дохё.",
+    "source": {
+      "title": "Sumo",
+      "url": "https://en.wikipedia.org/wiki/Sumo",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-FRI-H-009",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "question": "Как называется фигура в шахматах, которая ходит буквой Г?",
+    "answer": "Конь",
+    "acceptedAnswers": [
+      "Конь"
+    ],
+    "topic": "Спорт",
+    "subject": "Спорт",
+    "points": 30,
+    "explanation": "Конь смещается на две клетки по одной оси и на одну по другой.",
+    "source": {
+      "title": "Конь (шахматы)",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BD%D1%8C_%28%D1%88%D0%B0%D1%85%D0%BC%D0%B0%D1%82%D1%8B%29",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-FRI-H-010",
+    "category": "FRIENDS",
+    "difficulty": "HARD",
+    "question": "Как называется музыкальный термин, обозначающий постепенное усиление громкости?",
+    "answer": "Крещендо",
+    "acceptedAnswers": [
+      "Крещендо",
+      "crescendo"
+    ],
+    "topic": "Музыка",
+    "subject": "Музыка",
+    "points": 30,
+    "explanation": "Крещендо означает постепенное нарастание громкости.",
+    "source": {
+      "title": "БСЭ1/Crescendo — Викитека",
+      "url": "https://ru.wikisource.org/wiki/%D0%91%D0%A1%D0%AD1/Crescendo",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-PAR-E-001",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "question": "Как называют человека, который сводит музыкальные треки на вечеринке?",
+    "answer": "Диджей",
+    "acceptedAnswers": [
+      "Диджей",
+      "dj",
+      "ди джей"
+    ],
+    "topic": "Музыка",
+    "subject": "Музыка",
+    "points": 10,
+    "explanation": "Диджей выбирает и сводит музыкальные записи для слушателей.",
+    "source": {
+      "title": "Disc jockey",
+      "url": "https://en.wikipedia.org/wiki/Disc_jockey",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-PAR-E-002",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "question": "Как называются разноцветные бумажные кусочки, которые разбрасывают на празднике?",
+    "answer": "Конфетти",
+    "acceptedAnswers": [
+      "Конфетти"
+    ],
+    "topic": "Общие знания",
+    "subject": "Культура",
+    "points": 10,
+    "explanation": "Конфетти — мелкие разноцветные кусочки лёгкого материала для праздника.",
+    "source": {
+      "title": "Конфетти",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BD%D1%84%D0%B5%D1%82%D1%82%D0%B8",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-PAR-E-003",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "question": "Как называют публичное пение под инструментальное сопровождение с текстом на экране?",
+    "answer": "Караоке",
+    "acceptedAnswers": [
+      "Караоке"
+    ],
+    "topic": "Музыка",
+    "subject": "Музыка",
+    "points": 10,
+    "explanation": "В караоке участник поёт под готовый аккомпанемент, часто следя за текстом на экране.",
+    "source": {
+      "title": "Караоке",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%80%D0%B0%D0%BE%D0%BA%D0%B5",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-PAR-E-004",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "question": "Как называется музыкальный инструмент, которым обычно отбивают ритм двумя палочками?",
+    "answer": "Барабан",
+    "acceptedAnswers": [
+      "Барабан",
+      "барабаны",
+      "ударные"
+    ],
+    "topic": "Музыка",
+    "subject": "Музыка",
+    "points": 10,
+    "explanation": "Барабан звучит при ударе по натянутой мембране.",
+    "source": {
+      "title": "Малый барабан",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D0%BB%D1%8B%D0%B9_%D0%B1%D0%B0%D1%80%D0%B0%D0%B1%D0%B0%D0%BD",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-PAR-E-005",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "question": "Как называется предмет, закрывающий горлышко бутылки шампанского?",
+    "answer": "Пробка",
+    "acceptedAnswers": [
+      "Пробка"
+    ],
+    "topic": "Общие знания",
+    "subject": "Общие знания",
+    "points": 10,
+    "explanation": "Пробка удерживает содержимое бутылки; у игристого вина её обычно фиксируют проволокой.",
+    "source": {
+      "title": "Champagne",
+      "url": "https://en.wikipedia.org/wiki/Champagne",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-PAR-E-006",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "question": "Как называют хлопки зрителей в знак одобрения?",
+    "answer": "Аплодисменты",
+    "acceptedAnswers": [
+      "Аплодисменты",
+      "овации"
+    ],
+    "topic": "Общие знания",
+    "subject": "Культура",
+    "points": 10,
+    "explanation": "Аплодисменты выражают одобрение ритмичными хлопками.",
+    "source": {
+      "title": "Applause",
+      "url": "https://en.wikipedia.org/wiki/Applause",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-PAR-E-007",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "question": "Как называют костюмированный бал с масками?",
+    "answer": "Маскарад",
+    "acceptedAnswers": [
+      "Маскарад"
+    ],
+    "topic": "Общие знания",
+    "subject": "Культура",
+    "points": 10,
+    "explanation": "Бал, участники которого надевают костюмы и маски, называется маскарадом.",
+    "source": {
+      "title": "Masquerade ball",
+      "url": "https://en.wikipedia.org/wiki/Masquerade_ball",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-PAR-E-008",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "question": "Как называется человек, выступающий с фокусами?",
+    "answer": "Фокусник",
+    "acceptedAnswers": [
+      "Фокусник",
+      "иллюзионист",
+      "маг"
+    ],
+    "topic": "Общие знания",
+    "subject": "Культура",
+    "points": 10,
+    "explanation": "Фокусник показывает публике иллюзионные номера.",
+    "source": {
+      "title": "Иллюзионизм",
+      "url": "https://ru.wikipedia.org/wiki/%D0%98%D0%BB%D0%BB%D1%8E%D0%B7%D0%B8%D0%BE%D0%BD%D0%B8%D0%B7%D0%BC",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-PAR-E-009",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "question": "Как называется танцевальная площадка в клубе?",
+    "answer": "Танцпол",
+    "acceptedAnswers": [
+      "Танцпол"
+    ],
+    "topic": "Общие знания",
+    "subject": "Культура",
+    "points": 10,
+    "explanation": "Танцпол — место, выделенное для танцев.",
+    "source": {
+      "title": "Танцпол",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B0%D0%BD%D1%86%D0%BF%D0%BE%D0%BB",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-PAR-E-010",
+    "category": "PARTY",
+    "difficulty": "EASY",
+    "question": "Как называется музыкальное вступление перед основным текстом песни?",
+    "answer": "Интро",
+    "acceptedAnswers": [
+      "Интро",
+      "вступление"
+    ],
+    "topic": "Музыка",
+    "subject": "Музыка",
+    "points": 10,
+    "explanation": "Интро — начальный раздел композиции.",
+    "source": {
+      "title": "Вступление (музыка)",
+      "url": "https://ru.wikipedia.org/wiki/%D0%92%D1%81%D1%82%D1%83%D0%BF%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5_(%D0%BC%D1%83%D0%B7%D1%8B%D0%BA%D0%B0)",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-PAR-M-001",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "question": "Как называют исполнение песен другого артиста в собственной версии?",
+    "answer": "Кавер",
+    "acceptedAnswers": [
+      "Кавер",
+      "кавер версия",
+      "cover"
+    ],
+    "topic": "Музыка",
+    "subject": "Музыка",
+    "points": 20,
+    "explanation": "Кавер-версия представляет уже существующую песню в новом исполнении.",
+    "source": {
+      "title": "Кавер-версия",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D0%B2%D0%B5%D1%80-%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-PAR-M-002",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "question": "Какой инструмент имеет тарелки, бас-барабан и малый барабан?",
+    "answer": "Ударная установка",
+    "acceptedAnswers": [
+      "Ударная установка",
+      "барабанная установка",
+      "барабаны"
+    ],
+    "topic": "Музыка",
+    "subject": "Музыка",
+    "points": 20,
+    "explanation": "Ударная установка объединяет барабаны и тарелки для одного исполнителя.",
+    "source": {
+      "title": "Drum kit",
+      "url": "https://en.wikipedia.org/wiki/Drum_kit",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-PAR-M-003",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "question": "Как называется танец из Аргентины, который исполняют парами?",
+    "answer": "Танго",
+    "acceptedAnswers": [
+      "Танго",
+      "аргентинское танго"
+    ],
+    "topic": "Общие знания",
+    "subject": "Культура",
+    "points": 20,
+    "explanation": "Танго сформировалось в регионе Рио-де-ла-Плата, в том числе в Аргентине и Уругвае.",
+    "source": {
+      "title": "Танго",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B0%D0%BD%D0%B3%D0%BE",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-PAR-M-004",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "question": "Как называется выступление без заранее подготовленного текста?",
+    "answer": "Импровизация",
+    "acceptedAnswers": [
+      "Импровизация",
+      "импровизированное выступление"
+    ],
+    "topic": "Общие знания",
+    "subject": "Культура",
+    "points": 20,
+    "explanation": "При импровизации исполнитель создаёт свою реплику или номер непосредственно во время выступления.",
+    "source": {
+      "title": "Improvisation",
+      "url": "https://en.wikipedia.org/wiki/Improvisation",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-PAR-M-005",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "question": "Как обычно называют оживших мертвецов в фильмах ужасов?",
+    "answer": "Зомби",
+    "acceptedAnswers": [
+      "Зомби"
+    ],
+    "topic": "Кино",
+    "subject": "Кино",
+    "points": 20,
+    "explanation": "В хорроре зомби — распространённый образ ожившего мертвеца.",
+    "source": {
+      "title": "Зомби",
+      "url": "https://ru.wikipedia.org/wiki/%D0%97%D0%BE%D0%BC%D0%B1%D0%B8",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-PAR-M-006",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "question": "Как называется жанр с ритмической речью под бит?",
+    "answer": "Рэп",
+    "acceptedAnswers": [
+      "Рэп",
+      "рэп музыка",
+      "rap"
+    ],
+    "topic": "Музыка",
+    "subject": "Музыка",
+    "points": 20,
+    "explanation": "Для рэпа характерно ритмическое речевое исполнение.",
+    "source": {
+      "title": "Рэп",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A0%D1%8D%D0%BF",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-PAR-M-007",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "question": "Каким возгласом зрители просят артиста повторить номер?",
+    "answer": "Бис",
+    "acceptedAnswers": [
+      "Бис",
+      "на бис"
+    ],
+    "topic": "Общие знания",
+    "subject": "Культура",
+    "points": 20,
+    "explanation": "Возгласом «бис!» публика просит повторения или дополнительного номера.",
+    "source": {
+      "title": "«бис» в словарях: написание, значение, ударение, словоизменение | Метасловарь Грамота.ру",
+      "url": "https://gramota.ru/meta/bis",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-PAR-M-008",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "question": "Как называется музыкальная группа из четырёх исполнителей?",
+    "answer": "Квартет",
+    "acceptedAnswers": [
+      "Квартет"
+    ],
+    "topic": "Музыка",
+    "subject": "Музыка",
+    "points": 20,
+    "explanation": "Квартет состоит из четырёх исполнителей.",
+    "source": {
+      "title": "Quartet",
+      "url": "https://en.wikipedia.org/wiki/Quartet",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-PAR-M-009",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "question": "Как называется кинофестиваль, главный приз которого — «Золотая пальмовая ветвь»?",
+    "answer": "Каннский кинофестиваль",
+    "acceptedAnswers": [
+      "Каннский кинофестиваль",
+      "канны",
+      "каннский фестиваль"
+    ],
+    "topic": "Кино",
+    "subject": "Кино",
+    "points": 20,
+    "explanation": "На Каннском фестивале «Золотую пальмовую ветвь» присуждают лучшему фильму основного конкурса.",
+    "source": {
+      "title": "The Palme d'or - Festival de Cannes",
+      "url": "https://www.festival-cannes.com/en/the-festival/the-palme-d-or/",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-PAR-M-010",
+    "category": "PARTY",
+    "difficulty": "MEDIUM",
+    "question": "Какой музыкальный инструмент ассоциируется с волынщиком?",
+    "answer": "Волынка",
+    "acceptedAnswers": [
+      "Волынка"
+    ],
+    "topic": "Музыка",
+    "subject": "Музыка",
+    "points": 20,
+    "explanation": "У волынки есть запас воздуха в мешке и звучащие трубки.",
+    "source": {
+      "title": "Волынка",
+      "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%BE%D0%BB%D1%8B%D0%BD%D0%BA%D0%B0",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-PAR-H-001",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "question": "Как зовут режиссёра фильма «Титаник» 1997 года?",
+    "answer": "Джеймс Кэмерон",
+    "acceptedAnswers": [
+      "Джеймс Кэмерон",
+      "кэмерон",
+      "камерон",
+      "джеймс камерон"
+    ],
+    "topic": "Кино",
+    "subject": "Кино",
+    "points": 30,
+    "explanation": "Режиссёр «Титаника» 1997 года — Джеймс Кэмерон.",
+    "source": {
+      "title": "Титаник (фильм, 1997)",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B8%D1%82%D0%B0%D0%BD%D0%B8%D0%BA_%28%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%2C_1997%29",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-PAR-H-002",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "question": "Как называется музыкальная скорость исполнения, измеряемая в BPM?",
+    "answer": "Темп",
+    "acceptedAnswers": [
+      "Темп"
+    ],
+    "topic": "Музыка",
+    "subject": "Музыка",
+    "points": 30,
+    "explanation": "Темп задаёт скорость следования долей; BPM означает число долей в минуту.",
+    "source": {
+      "title": "Tempo",
+      "url": "https://en.wikipedia.org/wiki/Tempo",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-PAR-H-003",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "question": "Как называется момент электронной композиции, когда после нарастания вступает основная ударная партия?",
+    "answer": "Дроп",
+    "acceptedAnswers": [
+      "Дроп",
+      "drop"
+    ],
+    "topic": "Музыка",
+    "subject": "Музыка",
+    "points": 30,
+    "explanation": "Дроп — момент смены фактуры после нарастания, часто с возвращением баса и ударных.",
+    "source": {
+      "title": "LSA - EDM Essentials Primer Book",
+      "url": "https://indianmi.org/wp-content/uploads/2025/03/LSA-EDM-Essentials-Primer-Book-H.pdf#page=19",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-PAR-H-004",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "question": "Как называют вымышленное имя, которое артист использует вместо настоящего?",
+    "answer": "Псевдоним",
+    "acceptedAnswers": [
+      "Псевдоним",
+      "сценическое имя",
+      "сценический псевдоним"
+    ],
+    "topic": "Общие знания",
+    "subject": "Культура",
+    "points": 30,
+    "explanation": "Псевдоним заменяет настоящее имя автора или исполнителя.",
+    "source": {
+      "title": "Псевдоним",
+      "url": "https://feb-web.ru/feb/litenc/encyclop/le9/le9-3522.htm?cmd=p&istext=1",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-PAR-H-005",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "question": "Как называют персонажа Арнольда Шварценеггера в фильме 1984 года о киборге из будущего?",
+    "answer": "Терминатор",
+    "acceptedAnswers": [
+      "Терминатор",
+      "t-800",
+      "т 800",
+      "т800",
+      "терминатор т 800"
+    ],
+    "topic": "Кино",
+    "subject": "Кино",
+    "points": 30,
+    "explanation": "Шварценеггер сыграл киборга, вынесенного в название фильма «Терминатор».",
+    "source": {
+      "title": "The Terminator",
+      "url": "https://en.wikipedia.org/wiki/The_Terminator",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-PAR-H-006",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "question": "Как называется жанр фильма, в котором поют и танцуют как часть сюжета?",
+    "answer": "Мюзикл",
+    "acceptedAnswers": [
+      "Мюзикл",
+      "музыкальный фильм"
+    ],
+    "topic": "Кино",
+    "subject": "Кино",
+    "points": 30,
+    "explanation": "В киномюзикле музыкальные номера становятся частью повествования.",
+    "source": {
+      "title": "Музыкальный фильм",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9C%D1%83%D0%B7%D1%8B%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%84%D0%B8%D0%BB%D1%8C%D0%BC",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-PAR-H-007",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "question": "Как называется музыкальный знак, повышающий ноту на полутон?",
+    "answer": "Диез",
+    "acceptedAnswers": [
+      "Диез"
+    ],
+    "topic": "Музыка",
+    "subject": "Музыка",
+    "points": 30,
+    "explanation": "Диез повышает высоту звука на полутон.",
+    "source": {
+      "title": "ЭСБЕ/Диез, музыкальный знак — Викитека",
+      "url": "https://ru.wikisource.org/wiki/%D0%AD%D0%A1%D0%91%D0%95/%D0%94%D0%B8%D0%B5%D0%B7%2C_%D0%BC%D1%83%D0%B7%D1%8B%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%B7%D0%BD%D0%B0%D0%BA",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-PAR-H-008",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "question": "Как называется быстрое повторение одного звука или чередование двух звуков в музыке, часто на струнных?",
+    "answer": "Тремоло",
+    "acceptedAnswers": [
+      "Тремоло"
+    ],
+    "topic": "Музыка",
+    "subject": "Музыка",
+    "points": 30,
+    "explanation": "Тремоло создаёт эффект дрожания быстрыми повторениями или чередованием звуков.",
+    "source": {
+      "title": "МСР/ВТ/Тремоло — Викитека",
+      "url": "https://ru.wikisource.org/wiki/%D0%9C%D0%A1%D0%A0/%D0%92%D0%A2/%D0%A2%D1%80%D0%B5%D0%BC%D0%BE%D0%BB%D0%BE",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-PAR-H-009",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "question": "Как называется парк развлечений под Парижем, связанный с Микки Маусом?",
+    "answer": "Диснейленд",
+    "acceptedAnswers": [
+      "Диснейленд",
+      "диснейленд париж",
+      "disneyland"
+    ],
+    "topic": "Общие знания",
+    "subject": "Культура",
+    "points": 30,
+    "explanation": "Disneyland Paris расположен к востоку от Парижа.",
+    "source": {
+      "title": "Отдых в Парке развлечений «Диснейленд»",
+      "url": "https://www.pac.ru/guide/france/ile-de-france/disneyland-paris/",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-PAR-H-010",
+    "category": "PARTY",
+    "difficulty": "HARD",
+    "question": "Как называется классический музыкальный жанр произведения для солирующего инструмента с оркестром?",
+    "answer": "Концерт",
+    "acceptedAnswers": [
+      "Концерт",
+      "инструментальный концерт"
+    ],
+    "topic": "Музыка",
+    "subject": "Музыка",
+    "points": 30,
+    "explanation": "В инструментальном концерте солирующий инструмент взаимодействует с оркестром.",
+    "source": {
+      "title": "Концерт (произведение)",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BD%D1%86%D0%B5%D1%80%D1%82_%28%D0%BF%D1%80%D0%BE%D0%B8%D0%B7%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5%29",
+      "verification": "source_checked"
+    },
+    "adultOnly": false
+  },
+  {
+    "id": "QE-ADU-E-001",
+    "category": "18+",
+    "difficulty": "EASY",
+    "question": "Как называется магазин, специализирующийся на товарах для взрослых?",
+    "answer": "Секс-шоп",
+    "acceptedAnswers": [
+      "Секс-шоп",
+      "секс шоп",
+      "интим магазин"
+    ],
+    "topic": "Общие знания",
+    "subject": "Общие знания",
+    "points": 10,
+    "explanation": "Секс-шоп специализируется на продаже товаров для взрослых.",
+    "source": {
+      "title": "SEX SHOP | English meaning - Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/sex-shop",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QE-ADU-E-002",
+    "category": "18+",
+    "difficulty": "EASY",
+    "question": "Как называется чувство, когда человек боится потерять внимание партнёра в пользу соперника?",
+    "answer": "Ревность",
+    "acceptedAnswers": [
+      "Ревность"
+    ],
+    "topic": "Общие знания",
+    "subject": "Отношения",
+    "points": 10,
+    "explanation": "Ревность может возникать при ощущении угрозы значимым отношениям со стороны соперника.",
+    "source": {
+      "title": "Ревность",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B5%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D1%8C",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QE-ADU-E-003",
+    "category": "18+",
+    "difficulty": "EASY",
+    "question": "Как называется игристое вино из одноимённого региона Франции?",
+    "answer": "Шампанское",
+    "acceptedAnswers": [
+      "Шампанское",
+      "champagne"
+    ],
+    "topic": "Общие знания",
+    "subject": "Еда",
+    "points": 10,
+    "explanation": "Шампанское производят в регионе Шампань по правилам защищённого наименования.",
+    "source": {
+      "title": "Champagne",
+      "url": "https://en.wikipedia.org/wiki/Champagne",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QE-ADU-E-004",
+    "category": "18+",
+    "difficulty": "EASY",
+    "question": "Как называют человека, предпочитающего отдых без одежды на специально предназначенных для этого местах?",
+    "answer": "Нудист",
+    "acceptedAnswers": [
+      "Нудист",
+      "натурист"
+    ],
+    "topic": "Общие знания",
+    "subject": "Культура",
+    "points": 10,
+    "explanation": "Нудисты практикуют отдых без одежды, в том числе на специально отведённых пляжах.",
+    "source": {
+      "title": "Перевод «нудист» на Английский",
+      "url": "https://activedictionary.com/ru/dictionary/russian-english/%D0%BD%D1%83%D0%B4%D0%B8%D1%81%D1%82",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QE-ADU-E-005",
+    "category": "18+",
+    "difficulty": "EASY",
+    "question": "Как называется французский танец, прославивший парижское кабаре «Мулен Руж»?",
+    "answer": "Канкан",
+    "acceptedAnswers": [
+      "Канкан",
+      "френч канкан",
+      "французский канкан"
+    ],
+    "topic": "Общие знания",
+    "subject": "Культура",
+    "points": 10,
+    "explanation": "Французский канкан — один из самых узнаваемых номеров «Мулен Руж».",
+    "source": {
+      "title": "French Cancan: the flagship dance of the Moulin Rouge show",
+      "url": "https://www.moulinrouge.fr/en/french-cancan-2/",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QE-ADU-E-006",
+    "category": "18+",
+    "difficulty": "EASY",
+    "question": "Как называется танцевальный жанр с постепенным снятием одежды?",
+    "answer": "Стриптиз",
+    "acceptedAnswers": [
+      "Стриптиз"
+    ],
+    "topic": "Общие знания",
+    "subject": "Культура",
+    "points": 10,
+    "explanation": "Стриптиз — жанр сценического танца с постепенным снятием одежды.",
+    "source": {
+      "title": "Стриптиз",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A1%D1%82%D1%80%D0%B8%D0%BF%D1%82%D0%B8%D0%B7",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QE-ADU-E-007",
+    "category": "18+",
+    "difficulty": "EASY",
+    "question": "Как называется мужской журнал, известный эмблемой с кроликом в галстуке-бабочке?",
+    "answer": "Playboy",
+    "acceptedAnswers": [
+      "Playboy",
+      "плейбой",
+      "плэйбой"
+    ],
+    "topic": "Общие знания",
+    "subject": "Культура",
+    "points": 10,
+    "explanation": "На эмблеме Playboy изображена голова кролика с галстуком-бабочкой.",
+    "source": {
+      "title": "United States of America",
+      "url": "https://ttabvue.uspto.gov/ttabvue/ttabvue-91293593-OPP-1.pdf#page=45",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QE-ADU-E-008",
+    "category": "18+",
+    "difficulty": "EASY",
+    "question": "Как называется роман одного из супругов с другим человеком?",
+    "answer": "Измена",
+    "acceptedAnswers": [
+      "Измена",
+      "супружеская измена",
+      "адюльтер"
+    ],
+    "topic": "Общие знания",
+    "subject": "Отношения",
+    "points": 10,
+    "explanation": "Изменой называют нарушение принятых в паре обязательств верности.",
+    "source": {
+      "title": "Infidelity",
+      "url": "https://en.wikipedia.org/wiki/Infidelity",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QE-ADU-E-009",
+    "category": "18+",
+    "difficulty": "EASY",
+    "question": "Как в быту называют плохое самочувствие наутро после застолья?",
+    "answer": "Похмелье",
+    "acceptedAnswers": [
+      "Похмелье",
+      "бодун"
+    ],
+    "topic": "Общие знания",
+    "subject": "Общие знания",
+    "points": 10,
+    "explanation": "Похмелье — совокупность неприятных последствий употребления алкоголя.",
+    "source": {
+      "title": "Похмелье",
+      "url": "https://www.niaaa.nih.gov/sites/default/files/publications/Hangovers_Russian.pdf#page=1",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QE-ADU-E-010",
+    "category": "18+",
+    "difficulty": "EASY",
+    "question": "Как называют встречу двух людей, которые заранее не знакомы лично, если её устраивают как романтическую?",
+    "answer": "Свидание вслепую",
+    "acceptedAnswers": [
+      "Свидание вслепую"
+    ],
+    "topic": "Общие знания",
+    "subject": "Отношения",
+    "points": 10,
+    "explanation": "На свидании вслепую встречаются люди, ранее незнакомые лично.",
+    "source": {
+      "title": "Свидание вслепую",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B2%D0%B8%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5_%D0%B2%D1%81%D0%BB%D0%B5%D0%BF%D1%83%D1%8E",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QE-ADU-M-001",
+    "category": "18+",
+    "difficulty": "MEDIUM",
+    "question": "Как называется древнеиндийский трактат об отношениях и любви?",
+    "answer": "Камасутра",
+    "acceptedAnswers": [
+      "Камасутра",
+      "кама сутра"
+    ],
+    "topic": "Общие знания",
+    "subject": "Культура",
+    "points": 20,
+    "explanation": "Камасутра — древнеиндийский текст на санскрите, посвящённый в том числе любви и отношениям.",
+    "source": {
+      "title": "Kama Sutra",
+      "url": "https://en.wikipedia.org/wiki/Kama_Sutra",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QE-ADU-M-002",
+    "category": "18+",
+    "difficulty": "MEDIUM",
+    "question": "Как называют условленное слово, которым участник может остановить ролевую игру?",
+    "answer": "Стоп-слово",
+    "acceptedAnswers": [
+      "Стоп-слово",
+      "стоп слово",
+      "сейфворд",
+      "safe word"
+    ],
+    "topic": "Общие знания",
+    "subject": "Отношения",
+    "points": 20,
+    "explanation": "Стоп-слово — заранее согласованный сигнал для остановки происходящего.",
+    "source": {
+      "title": "Safeword",
+      "url": "https://en.wikipedia.org/wiki/Safeword",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QE-ADU-M-003",
+    "category": "18+",
+    "difficulty": "MEDIUM",
+    "question": "Как называется первый роман серии о Кристиане Грее и Анастейше Стил?",
+    "answer": "Пятьдесят оттенков серого",
+    "acceptedAnswers": [
+      "Пятьдесят оттенков серого",
+      "50 оттенков серого"
+    ],
+    "topic": "Кино",
+    "subject": "Кино",
+    "points": 20,
+    "explanation": "«Пятьдесят оттенков серого» — первый роман серии «Пятьдесят оттенков».",
+    "source": {
+      "title": "Fifty Shades (novel series)",
+      "url": "https://en.wikipedia.org/wiki/Fifty_Shades_(novel_series)",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QE-ADU-M-004",
+    "category": "18+",
+    "difficulty": "MEDIUM",
+    "question": "Как называют согласованную модель отношений, допускающую несколько романтических партнёров одновременно?",
+    "answer": "Полиамория",
+    "acceptedAnswers": [
+      "Полиамория"
+    ],
+    "topic": "Общие знания",
+    "subject": "Отношения",
+    "points": 20,
+    "explanation": "Полиамория предполагает согласие участников на возможность нескольких романтических отношений.",
+    "source": {
+      "title": "Полиамория",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BB%D0%B8%D0%B0%D0%BC%D0%BE%D1%80%D0%B8%D1%8F",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QE-ADU-M-005",
+    "category": "18+",
+    "difficulty": "MEDIUM",
+    "question": "Как называют область медицины, изучающую женскую репродуктивную систему?",
+    "answer": "Гинекология",
+    "acceptedAnswers": [
+      "Гинекология"
+    ],
+    "topic": "Наука",
+    "subject": "Анатомия",
+    "points": 20,
+    "explanation": "Гинекология занимается здоровьем женской репродуктивной системы.",
+    "source": {
+      "title": "Gynaecology",
+      "url": "https://en.wikipedia.org/wiki/Gynaecology",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QE-ADU-M-006",
+    "category": "18+",
+    "difficulty": "MEDIUM",
+    "question": "Какой гормон часто называют «гормоном привязанности», хотя его функции гораздо шире?",
+    "answer": "Окситоцин",
+    "acceptedAnswers": [
+      "Окситоцин"
+    ],
+    "topic": "Наука",
+    "subject": "Наука",
+    "points": 20,
+    "explanation": "Окситоцин участвует в процессах социальной привязанности, а также выполняет другие физиологические функции.",
+    "source": {
+      "title": "Oxytocin: What It Is, Function & Effects",
+      "url": "https://my.clevelandclinic.org/health/articles/22618-oxytocin",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QE-ADU-M-007",
+    "category": "18+",
+    "difficulty": "MEDIUM",
+    "question": "Какое слово описывает исключительные отношения с одним партнёром?",
+    "answer": "Моногамия",
+    "acceptedAnswers": [
+      "Моногамия"
+    ],
+    "topic": "Общие знания",
+    "subject": "Отношения",
+    "points": 20,
+    "explanation": "При моногамии человек имеет одного партнёра в данный период.",
+    "source": {
+      "title": "Monogamy",
+      "url": "https://en.wikipedia.org/wiki/Monogamy",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QE-ADU-M-008",
+    "category": "18+",
+    "difficulty": "MEDIUM",
+    "question": "Как называется город, где находится знаменитое кабаре «Мулен Руж»?",
+    "answer": "Париж",
+    "acceptedAnswers": [
+      "Париж"
+    ],
+    "topic": "География",
+    "subject": "География",
+    "points": 20,
+    "explanation": "Кабаре «Мулен Руж» находится на бульваре Клиши в Париже.",
+    "source": {
+      "title": "Мулен Руж",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9C%D1%83%D0%BB%D0%B5%D0%BD_%D0%A0%D1%83%D0%B6",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QE-ADU-M-009",
+    "category": "18+",
+    "difficulty": "MEDIUM",
+    "question": "Как называется романс или песня, исполняемая под окном возлюбленного?",
+    "answer": "Серенада",
+    "acceptedAnswers": [
+      "Серенада"
+    ],
+    "topic": "Музыка",
+    "subject": "Музыка",
+    "points": 20,
+    "explanation": "Серенада в традиционном значении — песенное обращение к возлюбленной, часто под её окном.",
+    "source": {
+      "title": "серенада | Толковый словарь Ушакова Д. Н. | ΛΓΩ",
+      "url": "https://lexicography.online/explanatory/ushakov/%D1%81/%D1%81%D0%B5%D1%80%D0%B5%D0%BD%D0%B0%D0%B4%D0%B0",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QE-ADU-M-010",
+    "category": "18+",
+    "difficulty": "MEDIUM",
+    "question": "Как называли в европейской истории женщину, связанную с высшим светом и содержанием состоятельными покровителями?",
+    "answer": "Куртизанка",
+    "acceptedAnswers": [
+      "Куртизанка"
+    ],
+    "topic": "Общие знания",
+    "subject": "Культура",
+    "points": 20,
+    "explanation": "Историческое название «куртизанка» связано с состоятельной клиентурой и придворным обществом.",
+    "source": {
+      "title": "Courtesan",
+      "url": "https://en.wikipedia.org/wiki/Courtesan",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QE-ADU-H-001",
+    "category": "18+",
+    "difficulty": "HARD",
+    "question": "Как назывался французский дворец, связанный с двором Людовика XIV и светскими интригами?",
+    "answer": "Версаль",
+    "acceptedAnswers": [
+      "Версаль",
+      "версальский дворец"
+    ],
+    "topic": "История",
+    "subject": "История",
+    "points": 30,
+    "explanation": "Версальский дворец служил резиденцией Людовика XIV.",
+    "source": {
+      "title": "Palace of Versailles",
+      "url": "https://en.wikipedia.org/wiki/Palace_of_Versailles",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QE-ADU-H-002",
+    "category": "18+",
+    "difficulty": "HARD",
+    "question": "Как называется состояние добровольного отказа от вступления в брак, особенно в религиозном контексте?",
+    "answer": "Целибат",
+    "acceptedAnswers": [
+      "Целибат",
+      "обет безбрачия"
+    ],
+    "topic": "Общие знания",
+    "subject": "Культура",
+    "points": 30,
+    "explanation": "Целибат — безбрачие, в частности по религиозному обязательству.",
+    "source": {
+      "title": "Celibacy",
+      "url": "https://en.wikipedia.org/wiki/Celibacy",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QE-ADU-H-003",
+    "category": "18+",
+    "difficulty": "HARD",
+    "question": "Какой французский писатель создал роман «Госпожа Бовари»?",
+    "answer": "Гюстав Флобер",
+    "acceptedAnswers": [
+      "Гюстав Флобер",
+      "флобер"
+    ],
+    "topic": "Общие знания",
+    "subject": "Литература",
+    "points": 30,
+    "explanation": "Автор «Госпожи Бовари» — французский писатель Гюстав Флобер.",
+    "source": {
+      "title": "Госпожа Бовари",
+      "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%BE%D1%81%D0%BF%D0%BE%D0%B6%D0%B0_%D0%91%D0%BE%D0%B2%D0%B0%D1%80%D0%B8",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QE-ADU-H-004",
+    "category": "18+",
+    "difficulty": "HARD",
+    "question": "Как называется греческая богиня любви и красоты?",
+    "answer": "Афродита",
+    "acceptedAnswers": [
+      "Афродита"
+    ],
+    "topic": "Общие знания",
+    "subject": "Мифология",
+    "points": 30,
+    "explanation": "Афродита почиталась в древнегреческой мифологии как богиня любви и красоты.",
+    "source": {
+      "title": "АФРОДИТА",
+      "url": "https://www.pravenc.ru/text/%D0%90%D1%84%D1%80%D0%BE%D0%B4%D0%B8%D1%82%D0%BE%D0%B9%20.html",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QE-ADU-H-005",
+    "category": "18+",
+    "difficulty": "HARD",
+    "question": "Какой древнеримский поэт написал «Науку любви»?",
+    "answer": "Овидий",
+    "acceptedAnswers": [
+      "Овидий",
+      "публий овидий назон"
+    ],
+    "topic": "Общие знания",
+    "subject": "Литература",
+    "points": 30,
+    "explanation": "«Наука любви», или Ars amatoria, написана Овидием.",
+    "source": {
+      "title": "Наука любви",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B0%D1%83%D0%BA%D0%B0_%D0%BB%D1%8E%D0%B1%D0%B2%D0%B8",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QE-ADU-H-006",
+    "category": "18+",
+    "difficulty": "HARD",
+    "question": "Как называется мужская репродуктивная железа, также именуемая предстательной?",
+    "answer": "Простата",
+    "acceptedAnswers": [
+      "Простата",
+      "предстательная железа"
+    ],
+    "topic": "Наука",
+    "subject": "Анатомия",
+    "points": 30,
+    "explanation": "Простата — анатомическое название предстательной железы.",
+    "source": {
+      "title": "Предстательная железа",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%B6%D0%B5%D0%BB%D0%B5%D0%B7%D0%B0",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QE-ADU-H-007",
+    "category": "18+",
+    "difficulty": "HARD",
+    "question": "Как одним словом называют потерю памяти, независимо от её причины?",
+    "answer": "Амнезия",
+    "acceptedAnswers": [
+      "Амнезия",
+      "потеря памяти"
+    ],
+    "topic": "Общие знания",
+    "subject": "Общие знания",
+    "points": 30,
+    "explanation": "Потерю памяти в медицине называют амнезией.",
+    "source": {
+      "title": "Амнезия",
+      "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BC%D0%BD%D0%B5%D0%B7%D0%B8%D1%8F",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QE-ADU-H-008",
+    "category": "18+",
+    "difficulty": "HARD",
+    "question": "Как называют любовь, в которой нет сексуальной составляющей, по имени древнегреческого философа?",
+    "answer": "Платоническая любовь",
+    "acceptedAnswers": [
+      "Платоническая любовь",
+      "платонические отношения"
+    ],
+    "topic": "Общие знания",
+    "subject": "Культура",
+    "points": 30,
+    "explanation": "В современном употреблении платонической называют любовь, основанную на духовной близости без сексуальных отношений.",
+    "source": {
+      "title": "Платоническая любовь",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BB%D0%B0%D1%82%D0%BE%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BB%D1%8E%D0%B1%D0%BE%D0%B2%D1%8C",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QE-ADU-H-009",
+    "category": "18+",
+    "difficulty": "HARD",
+    "question": "Как называется французское слово для супружеской неверности, заимствованное русским языком?",
+    "answer": "Адюльтер",
+    "acceptedAnswers": [
+      "Адюльтер"
+    ],
+    "topic": "Общие знания",
+    "subject": "Отношения",
+    "points": 30,
+    "explanation": "Адюльтер — заимствованное из французского название супружеской неверности.",
+    "source": {
+      "title": "Значение слова адюльтер - Толковый словарь",
+      "url": "https://rustxt.ru/dict/%D0%B0%D0%B4%D1%8E%D0%BB%D1%8C%D1%82%D0%B5%D1%80",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QE-ADU-H-010",
+    "category": "18+",
+    "difficulty": "HARD",
+    "question": "Как звали главную героиню романа и фильма «Дневник Бриджит Джонс»?",
+    "answer": "Бриджит Джонс",
+    "acceptedAnswers": [
+      "Бриджит Джонс",
+      "бриджит",
+      "бриджет джонс"
+    ],
+    "topic": "Кино",
+    "subject": "Кино",
+    "points": 30,
+    "explanation": "Героиня книги Хелен Филдинг и её экранизации ведёт дневник от имени Бриджит Джонс.",
+    "source": {
+      "title": "Дневник Бриджит Джонс (фильм)",
+      "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%BD%D0%B5%D0%B2%D0%BD%D0%B8%D0%BA_%D0%91%D1%80%D0%B8%D0%B4%D0%B6%D0%B8%D1%82_%D0%94%D0%B6%D0%BE%D0%BD%D1%81_%28%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%29",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QE-UND-E-001",
+    "category": "UNDERGROUND",
+    "difficulty": "EASY",
+    "question": "Как называется человек, который проводит вскрытия для изучения причин болезни и смерти в медицинском учреждении?",
+    "answer": "Патологоанатом",
+    "acceptedAnswers": [
+      "Патологоанатом"
+    ],
+    "topic": "Общие знания",
+    "subject": "Общие знания",
+    "points": 10,
+    "explanation": "Патологоанатом исследует изменения органов и тканей; в его работу могут входить клинические вскрытия.",
+    "source": {
+      "title": "Врач-патологоанатом Сергей Андреев: «Мы не властны над смертью. Поэтому, жизнь нужно прожить достойно, оставив за собой след»",
+      "url": "https://m.gorod.cn.ua/news_83454.html",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QE-UND-E-002",
+    "category": "UNDERGROUND",
+    "difficulty": "EASY",
+    "question": "Как называют нелегальную переправку товаров через границу?",
+    "answer": "Контрабанда",
+    "acceptedAnswers": [
+      "Контрабанда"
+    ],
+    "topic": "Общие знания",
+    "subject": "Общие знания",
+    "points": 10,
+    "explanation": "Контрабанда — незаконное перемещение товаров или других предметов через границу.",
+    "source": {
+      "title": "Контрабанда",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BD%D1%82%D1%80%D0%B0%D0%B1%D0%B0%D0%BD%D0%B4%D0%B0",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QE-UND-E-003",
+    "category": "UNDERGROUND",
+    "difficulty": "EASY",
+    "question": "Как называется стиль музыки, с которым связывают ирокез и группы Sex Pistols и Ramones?",
+    "answer": "Панк",
+    "acceptedAnswers": [
+      "Панк",
+      "панк рок",
+      "punk"
+    ],
+    "topic": "Музыка",
+    "subject": "Музыка",
+    "points": 10,
+    "explanation": "Ramones и Sex Pistols относятся к ранним известным группам панк-рока.",
+    "source": {
+      "title": "Punk rock",
+      "url": "https://en.wikipedia.org/wiki/Punk_rock",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QE-UND-E-004",
+    "category": "UNDERGROUND",
+    "difficulty": "EASY",
+    "question": "Как называют денежное или иное вознаграждение должностному лицу за незаконное содействие?",
+    "answer": "Взятка",
+    "acceptedAnswers": [
+      "Взятка"
+    ],
+    "topic": "Общие знания",
+    "subject": "Общие знания",
+    "points": 10,
+    "explanation": "Взятка — незаконное вознаграждение в связи с использованием должностных полномочий.",
+    "source": {
+      "title": "Взятка",
+      "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B7%D1%8F%D1%82%D0%BA%D0%B0",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QE-UND-E-005",
+    "category": "UNDERGROUND",
+    "difficulty": "EASY",
+    "question": "Как называют место под землёй, созданное как защищённое убежище?",
+    "answer": "Бункер",
+    "acceptedAnswers": [
+      "Бункер",
+      "убежище"
+    ],
+    "topic": "Общие знания",
+    "subject": "Общие знания",
+    "points": 10,
+    "explanation": "Бункер — укреплённое защитное сооружение, часто расположенное под землёй.",
+    "source": {
+      "title": "Бункер",
+      "url": "https://ru.wikipedia.org/wiki/%D0%91%D1%83%D0%BD%D0%BA%D0%B5%D1%80",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QE-UND-E-006",
+    "category": "UNDERGROUND",
+    "difficulty": "EASY",
+    "question": "Как называют обманщика, который завладевает чужими деньгами путём обмана?",
+    "answer": "Мошенник",
+    "acceptedAnswers": [
+      "Мошенник",
+      "аферист"
+    ],
+    "topic": "Общие знания",
+    "subject": "Общие знания",
+    "points": 10,
+    "explanation": "Мошенник завладевает чужим имуществом через обман или злоупотребление доверием.",
+    "source": {
+      "title": "Мошенничество",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%88%D0%B5%D0%BD%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D1%82%D0%B2%D0%BE",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QE-UND-E-007",
+    "category": "UNDERGROUND",
+    "difficulty": "EASY",
+    "question": "Как называют религиозный обряд изгнания злого духа?",
+    "answer": "Экзорцизм",
+    "acceptedAnswers": [
+      "Экзорцизм",
+      "изгнание бесов"
+    ],
+    "topic": "Общие знания",
+    "subject": "Культура",
+    "points": 10,
+    "explanation": "Экзорцизм — обряд, который в религиозных представлениях служит для изгнания духа.",
+    "source": {
+      "title": "Экзорцизм",
+      "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BA%D0%B7%D0%BE%D1%80%D1%86%D0%B8%D0%B7%D0%BC",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QE-UND-E-008",
+    "category": "UNDERGROUND",
+    "difficulty": "EASY",
+    "question": "Как называется причёска, напоминающая вертикальный гребень на голове?",
+    "answer": "Ирокез",
+    "acceptedAnswers": [
+      "Ирокез"
+    ],
+    "topic": "Общие знания",
+    "subject": "Культура",
+    "points": 10,
+    "explanation": "При классическом ирокезе центральная полоса волос образует гребень.",
+    "source": {
+      "title": "Ирокез (причёска)",
+      "url": "https://ru.wikipedia.org/wiki/%D0%98%D1%80%D0%BE%D0%BA%D0%B5%D0%B7_(%D0%BF%D1%80%D0%B8%D1%87%D1%91%D1%81%D0%BA%D0%B0)",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QE-UND-E-009",
+    "category": "UNDERGROUND",
+    "difficulty": "EASY",
+    "question": "Как называют учреждение, куда сдают вещи под залог денег?",
+    "answer": "Ломбард",
+    "acceptedAnswers": [
+      "Ломбард"
+    ],
+    "topic": "Общие знания",
+    "subject": "Общие знания",
+    "points": 10,
+    "explanation": "В ломбарде заём выдают под залог вещи.",
+    "source": {
+      "title": "Ломбард",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%BE%D0%BC%D0%B1%D0%B0%D1%80%D0%B4",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QE-UND-E-010",
+    "category": "UNDERGROUND",
+    "difficulty": "EASY",
+    "question": "Как называется жанр юмора, обыгрывающий трагические или мрачные темы?",
+    "answer": "Чёрный юмор",
+    "acceptedAnswers": [
+      "Чёрный юмор",
+      "черный юмор"
+    ],
+    "topic": "Общие знания",
+    "subject": "Культура",
+    "points": 10,
+    "explanation": "Чёрный юмор использует мрачные или трагические темы для комического эффекта.",
+    "source": {
+      "title": "Чёрный юмор",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A7%D1%91%D1%80%D0%BD%D1%8B%D0%B9_%D1%8E%D0%BC%D0%BE%D1%80",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QE-UND-M-001",
+    "category": "UNDERGROUND",
+    "difficulty": "MEDIUM",
+    "question": "Как называется форма правления, при которой верховная власть сосредоточена в руках одного правителя?",
+    "answer": "Автократия",
+    "acceptedAnswers": [
+      "Автократия",
+      "Единовластие",
+      "Самодержавие"
+    ],
+    "topic": "История",
+    "subject": "История",
+    "points": 20,
+    "explanation": "Автократия означает сосредоточение верховной власти в руках одного правителя.",
+    "source": {
+      "title": "Автократия",
+      "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%B2%D1%82%D0%BE%D0%BA%D1%80%D0%B0%D1%82%D0%B8%D1%8F",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QE-UND-M-002",
+    "category": "UNDERGROUND",
+    "difficulty": "MEDIUM",
+    "question": "Как называется роман Джорджа Оруэлла о Большом Брате?",
+    "answer": "1984",
+    "acceptedAnswers": [
+      "1984",
+      "тысяча девятьсот восемьдесят четыре"
+    ],
+    "topic": "Общие знания",
+    "subject": "Литература",
+    "points": 20,
+    "explanation": "Большой Брат — образ власти в романе Джорджа Оруэлла «1984».",
+    "source": {
+      "title": "Nineteen Eighty-Four",
+      "url": "https://en.wikipedia.org/wiki/Nineteen_Eighty-Four",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QE-UND-M-003",
+    "category": "UNDERGROUND",
+    "difficulty": "MEDIUM",
+    "question": "Как называется мошенническая схема, когда выплаты старым участникам происходят за счёт новых?",
+    "answer": "Финансовая пирамида",
+    "acceptedAnswers": [
+      "Финансовая пирамида",
+      "пирамида",
+      "схема понци"
+    ],
+    "topic": "Общие знания",
+    "subject": "Экономика",
+    "points": 20,
+    "explanation": "В финансовой пирамиде приток средств новых участников обеспечивает выплаты прежним.",
+    "source": {
+      "title": "Финансовая пирамида",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BD%D1%81%D0%BE%D0%B2%D0%B0%D1%8F_%D0%BF%D0%B8%D1%80%D0%B0%D0%BC%D0%B8%D0%B4%D0%B0",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QE-UND-M-004",
+    "category": "UNDERGROUND",
+    "difficulty": "MEDIUM",
+    "question": "Как называют назначение родственников на должности по личным связям?",
+    "answer": "Кумовство",
+    "acceptedAnswers": [
+      "Кумовство",
+      "непотизм"
+    ],
+    "topic": "Общие знания",
+    "subject": "Общие знания",
+    "points": 20,
+    "explanation": "Предпочтение родственникам при назначениях называют непотизмом, или кумовством.",
+    "source": {
+      "title": "Антикоррупционный словарь",
+      "url": "https://ilns.ranepa.ru/dopolnitelnoe-obrazovanie/antikorruptsionniy-slovar/kumovstvo/",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QE-UND-M-005",
+    "category": "UNDERGROUND",
+    "difficulty": "MEDIUM",
+    "question": "Как называется подделка бумажных денег или монет?",
+    "answer": "Фальшивомонетничество",
+    "acceptedAnswers": [
+      "Фальшивомонетничество",
+      "подделка денег"
+    ],
+    "topic": "Общие знания",
+    "subject": "Общие знания",
+    "points": 20,
+    "explanation": "Фальшивомонетничество охватывает подделку монет и бумажных денежных знаков.",
+    "source": {
+      "title": "Фальшивомонетничество",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B0%D0%BB%D1%8C%D1%88%D0%B8%D0%B2%D0%BE%D0%BC%D0%BE%D0%BD%D0%B5%D1%82%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D1%82%D0%B2%D0%BE",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QE-UND-M-006",
+    "category": "UNDERGROUND",
+    "difficulty": "MEDIUM",
+    "question": "Как называется фильм 1999 года о Нео и искусственной реальности?",
+    "answer": "Матрица",
+    "acceptedAnswers": [
+      "Матрица",
+      "the matrix"
+    ],
+    "topic": "Кино",
+    "subject": "Кино",
+    "points": 20,
+    "explanation": "В «Матрице» герой по имени Нео узнаёт об искусственной природе знакомого ему мира.",
+    "source": {
+      "title": "The Matrix",
+      "url": "https://en.wikipedia.org/wiki/The_Matrix",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QE-UND-M-007",
+    "category": "UNDERGROUND",
+    "difficulty": "MEDIUM",
+    "question": "Как называется высказывание с намеренной насмешливой колкостью?",
+    "answer": "Сарказм",
+    "acceptedAnswers": [
+      "Сарказм"
+    ],
+    "topic": "Общие знания",
+    "subject": "Русский язык",
+    "points": 20,
+    "explanation": "Сарказм выражает язвительную, колкую насмешку.",
+    "source": {
+      "title": "«сарказм» в словарях: написание, значение, ударение, словоизменение | Метасловарь Грамота.ру",
+      "url": "https://gramota.ru/meta/sarkazm",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QE-UND-M-008",
+    "category": "UNDERGROUND",
+    "difficulty": "MEDIUM",
+    "question": "Как называется убеждение в превосходстве людей на основании их расы?",
+    "answer": "Расизм",
+    "acceptedAnswers": [
+      "Расизм"
+    ],
+    "topic": "Общие знания",
+    "subject": "Общие знания",
+    "points": 20,
+    "explanation": "Представление о превосходстве одних расовых групп над другими относится к расизму.",
+    "source": {
+      "title": "Racism",
+      "url": "https://en.wikipedia.org/wiki/Racism",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QE-UND-M-009",
+    "category": "UNDERGROUND",
+    "difficulty": "MEDIUM",
+    "question": "Как называлась античная философская школа Диогена Синопского?",
+    "answer": "Киники",
+    "acceptedAnswers": [
+      "Киники",
+      "кинизм",
+      "школа киников"
+    ],
+    "topic": "Общие знания",
+    "subject": "Культура",
+    "points": 20,
+    "explanation": "Диоген Синопский — один из наиболее известных представителей школы киников.",
+    "source": {
+      "title": "Киники, Античная философия. Энциклопедический словарь – отв. ред. М.А. Солопова",
+      "url": "https://azbyka.ru/otechnik/filosofija/antichnaja-filosofija-entsiklopedicheskij-slovar/184",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QE-UND-M-010",
+    "category": "UNDERGROUND",
+    "difficulty": "MEDIUM",
+    "question": "Как называется нелегальный или скрытый рынок товаров и услуг?",
+    "answer": "Чёрный рынок",
+    "acceptedAnswers": [
+      "Чёрный рынок",
+      "черный рынок"
+    ],
+    "topic": "Общие знания",
+    "subject": "Экономика",
+    "points": 20,
+    "explanation": "Чёрный рынок объединяет сделки, которые совершаются вне установленных законом правил.",
+    "source": {
+      "title": "Black market",
+      "url": "https://en.wikipedia.org/wiki/Black_market",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QE-UND-H-001",
+    "category": "UNDERGROUND",
+    "difficulty": "HARD",
+    "question": "Кто написал сатирическую комедию «Ревизор»?",
+    "answer": "Николай Гоголь",
+    "acceptedAnswers": [
+      "Николай Гоголь",
+      "гоголь",
+      "николай васильевич гоголь"
+    ],
+    "topic": "Общие знания",
+    "subject": "Литература",
+    "points": 30,
+    "explanation": "Комедию «Ревизор» написал Николай Гоголь.",
+    "source": {
+      "title": "Гоголь Н. В. «Ревизор» • Литература | Фоксфорд Учебник",
+      "url": "https://foxford.ru/wiki/literatura/gogol-revizor",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QE-UND-H-002",
+    "category": "UNDERGROUND",
+    "difficulty": "HARD",
+    "question": "Как одним словом называют административную волокиту и чрезмерную приверженность формальностям?",
+    "answer": "Бюрократизм",
+    "acceptedAnswers": [
+      "Бюрократизм",
+      "Бюрократия",
+      "Канцелярщина"
+    ],
+    "topic": "Общие знания",
+    "subject": "Общие знания",
+    "points": 30,
+    "explanation": "В переносном смысле бюрократизм — чрезмерный формализм и административная волокита.",
+    "source": {
+      "title": "Глава 1. Бюрократия как общественное явление.",
+      "url": "https://portal.bgsha.ru/upload/iblock/c02/Kirsanov-DA.pdf#page=4",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QE-UND-H-003",
+    "category": "UNDERGROUND",
+    "difficulty": "HARD",
+    "question": "Как называется поджанр научной фантастики, соединяющий высокие технологии и социальное неблагополучие?",
+    "answer": "Киберпанк",
+    "acceptedAnswers": [
+      "Киберпанк"
+    ],
+    "topic": "Общие знания",
+    "subject": "Культура",
+    "points": 30,
+    "explanation": "Киберпанк часто сочетает технологический прогресс с социальным неблагополучием.",
+    "source": {
+      "title": "Киберпанк",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B8%D0%B1%D0%B5%D1%80%D0%BF%D0%B0%D0%BD%D0%BA",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QE-UND-H-004",
+    "category": "UNDERGROUND",
+    "difficulty": "HARD",
+    "question": "Как называется политическое учение, связывающее идеал общества с отсутствием государственной власти?",
+    "answer": "Анархизм",
+    "acceptedAnswers": [
+      "Анархизм"
+    ],
+    "topic": "Общие знания",
+    "subject": "Культура",
+    "points": 30,
+    "explanation": "Анархизм объединяет течения, выступающие за общественное устройство без государственной власти.",
+    "source": {
+      "title": "Энциклопедия права. АНАРХИЗМ",
+      "url": "https://law.niv.ru/doc/encyclopedia/laws/articles/549/anarhizm.htm",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QE-UND-H-005",
+    "category": "UNDERGROUND",
+    "difficulty": "HARD",
+    "question": "Кто написал роман «Процесс» о герое, которого преследует абсурдная судебная система?",
+    "answer": "Франц Кафка",
+    "acceptedAnswers": [
+      "Франц Кафка",
+      "кафка"
+    ],
+    "topic": "Общие знания",
+    "subject": "Литература",
+    "points": 30,
+    "explanation": "В романе Франца Кафки «Процесс» Йозеф К. сталкивается с непроницаемой судебной системой.",
+    "source": {
+      "title": "The Trial",
+      "url": "https://en.wikipedia.org/wiki/The_Trial",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QE-UND-H-006",
+    "category": "UNDERGROUND",
+    "difficulty": "HARD",
+    "question": "Как называют придание преступным доходам вида законно полученных средств?",
+    "answer": "Отмывание денег",
+    "acceptedAnswers": [
+      "Отмывание денег",
+      "легализация преступных доходов",
+      "отмывание"
+    ],
+    "topic": "Общие знания",
+    "subject": "Экономика",
+    "points": 30,
+    "explanation": "Отмывание денег скрывает преступное происхождение средств, придавая им вид законных.",
+    "source": {
+      "title": "Предыстория отмывания денег",
+      "url": "https://www.fincen.gov/system/files/shared/mlp_rus_prevention_guide.pdf#page=6",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QE-UND-H-007",
+    "category": "UNDERGROUND",
+    "difficulty": "HARD",
+    "question": "Как называют применение разных критериев к сопоставимым ситуациям в зависимости от того, кому это выгодно?",
+    "answer": "Двойные стандарты",
+    "acceptedAnswers": [
+      "Двойные стандарты"
+    ],
+    "topic": "Общие знания",
+    "subject": "Общие знания",
+    "points": 30,
+    "explanation": "При двойных стандартах к сопоставимым случаям применяют разные критерии.",
+    "source": {
+      "title": "Двойные стандарты",
+      "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B2%D0%BE%D0%B9%D0%BD%D1%8B%D0%B5_%D1%81%D1%82%D0%B0%D0%BD%D0%B4%D0%B0%D1%80%D1%82%D1%8B",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QE-UND-H-008",
+    "category": "UNDERGROUND",
+    "difficulty": "HARD",
+    "question": "Как называется публичное возвеличивание правителя до уровня непогрешимого вождя?",
+    "answer": "Культ личности",
+    "acceptedAnswers": [
+      "Культ личности"
+    ],
+    "topic": "История",
+    "subject": "История",
+    "points": 30,
+    "explanation": "Культ личности публично приписывает лидеру исключительные заслуги и непогрешимость.",
+    "source": {
+      "title": "Культ личности (Орлов, 2012) | Понятия и категории",
+      "url": "https://www.ponjatija.ru/node/3320",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QE-UND-H-009",
+    "category": "UNDERGROUND",
+    "difficulty": "HARD",
+    "question": "Как называется авангардное художественное движение, возникшее в Цюрихе в 1916 году и связанное с абсурдом?",
+    "answer": "Дадаизм",
+    "acceptedAnswers": [
+      "Дадаизм",
+      "дада"
+    ],
+    "topic": "Общие знания",
+    "subject": "Культура",
+    "points": 30,
+    "explanation": "Одним из первых центров дадаизма стало цюрихское «Кабаре Вольтер» в 1916 году.",
+    "source": {
+      "title": "«Дадаи́зм» — происхождение и значение слова",
+      "url": "https://www.culture.ru/s/slovo-dnya/dadaizm/",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  },
+  {
+    "id": "QE-UND-H-010",
+    "category": "UNDERGROUND",
+    "difficulty": "HARD",
+    "question": "Какой термин обозначает возврат болезни после улучшения, а в уголовном праве — повторное преступление при предусмотренных законом условиях?",
+    "answer": "Рецидив",
+    "acceptedAnswers": [
+      "Рецидив"
+    ],
+    "topic": "Общие знания",
+    "subject": "Общие знания",
+    "points": 30,
+    "explanation": "Слово «рецидив» употребляется и для возвращения болезни, и в уголовно-правовом контексте.",
+    "source": {
+      "title": "РЕЦИДИВ | это... Что такое РЕЦИДИВ?",
+      "url": "https://psychomotor.academic.ru/10964/%D0%A0%D0%95%D0%A6%D0%98%D0%94%D0%98%D0%92",
+      "verification": "source_checked"
+    },
+    "adultOnly": true
+  }
+]

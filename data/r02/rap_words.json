@@ -1,0 +1,3002 @@
+[
+  {
+    "id": "RB-FAM-001",
+    "category": "FAMILY",
+    "text": "Кот",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-002",
+    "category": "FAMILY",
+    "text": "Рот",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-003",
+    "category": "FAMILY",
+    "text": "Дом",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-004",
+    "category": "FAMILY",
+    "text": "Гном",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-005",
+    "category": "FAMILY",
+    "text": "Снег",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-006",
+    "category": "FAMILY",
+    "text": "Бег",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-007",
+    "category": "FAMILY",
+    "text": "Лес",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-008",
+    "category": "FAMILY",
+    "text": "Лист",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-009",
+    "category": "FAMILY",
+    "text": "Мяч",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-010",
+    "category": "FAMILY",
+    "text": "Врач",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-011",
+    "category": "FAMILY",
+    "text": "Кит",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-012",
+    "category": "FAMILY",
+    "text": "Щит",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-013",
+    "category": "FAMILY",
+    "text": "Жук",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-014",
+    "category": "FAMILY",
+    "text": "Лук",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-015",
+    "category": "FAMILY",
+    "text": "Сыр",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-016",
+    "category": "FAMILY",
+    "text": "Мир",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-017",
+    "category": "FAMILY",
+    "text": "Каша",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-018",
+    "category": "FAMILY",
+    "text": "Чаша",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-019",
+    "category": "FAMILY",
+    "text": "Речка",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-020",
+    "category": "FAMILY",
+    "text": "Печка",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-021",
+    "category": "FAMILY",
+    "text": "Луна",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-022",
+    "category": "FAMILY",
+    "text": "Весна",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-023",
+    "category": "FAMILY",
+    "text": "Ракета",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-024",
+    "category": "FAMILY",
+    "text": "Планета",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-025",
+    "category": "FAMILY",
+    "text": "Звезда",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-026",
+    "category": "FAMILY",
+    "text": "Вода",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-027",
+    "category": "FAMILY",
+    "text": "Мороз",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-028",
+    "category": "FAMILY",
+    "text": "Паровоз",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-029",
+    "category": "FAMILY",
+    "text": "Слон",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-030",
+    "category": "FAMILY",
+    "text": "Балкон",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-031",
+    "category": "FAMILY",
+    "text": "Медведь",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-032",
+    "category": "FAMILY",
+    "text": "Тетрадь",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-033",
+    "category": "FAMILY",
+    "text": "Кружка",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-034",
+    "category": "FAMILY",
+    "text": "Игрушка",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-035",
+    "category": "FAMILY",
+    "text": "Сказка",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-036",
+    "category": "FAMILY",
+    "text": "Краска",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-037",
+    "category": "FAMILY",
+    "text": "Корабль",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-038",
+    "category": "FAMILY",
+    "text": "Фонарь",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-039",
+    "category": "FAMILY",
+    "text": "Радуга",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-040",
+    "category": "FAMILY",
+    "text": "Подруга",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-041",
+    "category": "FAMILY",
+    "text": "Велосипед",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-042",
+    "category": "FAMILY",
+    "text": "Обед",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-043",
+    "category": "FAMILY",
+    "text": "Карандаш",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-044",
+    "category": "FAMILY",
+    "text": "Шалаш",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-045",
+    "category": "FAMILY",
+    "text": "Подарок",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-046",
+    "category": "FAMILY",
+    "text": "Фонарик",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-047",
+    "category": "FAMILY",
+    "text": "Арбуз",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-048",
+    "category": "FAMILY",
+    "text": "Карапуз",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-049",
+    "category": "FAMILY",
+    "text": "Рыба",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-050",
+    "category": "FAMILY",
+    "text": "Улыбка",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-051",
+    "category": "FAMILY",
+    "text": "Дождь",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-052",
+    "category": "FAMILY",
+    "text": "Плащ",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-053",
+    "category": "FAMILY",
+    "text": "Ветер",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-054",
+    "category": "FAMILY",
+    "text": "Вечер",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-055",
+    "category": "FAMILY",
+    "text": "Солнце",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-056",
+    "category": "FAMILY",
+    "text": "Оконце",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-057",
+    "category": "FAMILY",
+    "text": "Собака",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-058",
+    "category": "FAMILY",
+    "text": "Дорога",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-059",
+    "category": "FAMILY",
+    "text": "Пингвин",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-060",
+    "category": "FAMILY",
+    "text": "Мандарин",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-061",
+    "category": "FAMILY",
+    "text": "Дракон",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-062",
+    "category": "FAMILY",
+    "text": "Батон",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-063",
+    "category": "FAMILY",
+    "text": "Трава",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-064",
+    "category": "FAMILY",
+    "text": "Сова",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-065",
+    "category": "FAMILY",
+    "text": "Бабочка",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-066",
+    "category": "FAMILY",
+    "text": "Ласточка",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-067",
+    "category": "FAMILY",
+    "text": "Пирог",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-068",
+    "category": "FAMILY",
+    "text": "Порог",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-069",
+    "category": "FAMILY",
+    "text": "Чайник",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-070",
+    "category": "FAMILY",
+    "text": "Чай",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-071",
+    "category": "FAMILY",
+    "text": "Кора",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-072",
+    "category": "FAMILY",
+    "text": "Гора",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-073",
+    "category": "FAMILY",
+    "text": "Сани",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-074",
+    "category": "FAMILY",
+    "text": "Карман",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-075",
+    "category": "FAMILY",
+    "text": "Барабан",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-076",
+    "category": "FAMILY",
+    "text": "Океан",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-077",
+    "category": "FAMILY",
+    "text": "Рюкзак",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-078",
+    "category": "FAMILY",
+    "text": "Гамак",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-079",
+    "category": "FAMILY",
+    "text": "Парк",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-080",
+    "category": "FAMILY",
+    "text": "Зоопарк",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-081",
+    "category": "FAMILY",
+    "text": "Семья",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-082",
+    "category": "FAMILY",
+    "text": "Друзья",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-083",
+    "category": "FAMILY",
+    "text": "Песок",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-084",
+    "category": "FAMILY",
+    "text": "Носок",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-085",
+    "category": "FAMILY",
+    "text": "Цветок",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-086",
+    "category": "FAMILY",
+    "text": "Росток",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-087",
+    "category": "FAMILY",
+    "text": "Крыло",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-088",
+    "category": "FAMILY",
+    "text": "Тепло",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-089",
+    "category": "FAMILY",
+    "text": "Молоко",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-090",
+    "category": "FAMILY",
+    "text": "Далеко",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-091",
+    "category": "FAMILY",
+    "text": "Чудо",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-092",
+    "category": "FAMILY",
+    "text": "Блюдо",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-093",
+    "category": "FAMILY",
+    "text": "День",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-094",
+    "category": "FAMILY",
+    "text": "Тень",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-095",
+    "category": "FAMILY",
+    "text": "Огонёк",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-096",
+    "category": "FAMILY",
+    "text": "Ручеёк",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-097",
+    "category": "FAMILY",
+    "text": "Салют",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-098",
+    "category": "FAMILY",
+    "text": "Уют",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-099",
+    "category": "FAMILY",
+    "text": "Зима",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FAM-100",
+    "category": "FAMILY",
+    "text": "Дома",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-001",
+    "category": "FRIENDS",
+    "text": "Диван",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-002",
+    "category": "FRIENDS",
+    "text": "Чемпионат",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-003",
+    "category": "FRIENDS",
+    "text": "Шашлык",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-004",
+    "category": "FRIENDS",
+    "text": "Мужик",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-005",
+    "category": "FRIENDS",
+    "text": "Такси",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-006",
+    "category": "FRIENDS",
+    "text": "Капитан",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-007",
+    "category": "FRIENDS",
+    "text": "Пятница",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-008",
+    "category": "FRIENDS",
+    "text": "Лестница",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-009",
+    "category": "FRIENDS",
+    "text": "Работа",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-010",
+    "category": "FRIENDS",
+    "text": "Забота",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-011",
+    "category": "FRIENDS",
+    "text": "Зарплата",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-012",
+    "category": "FRIENDS",
+    "text": "Халат",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-013",
+    "category": "FRIENDS",
+    "text": "Тапок",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-014",
+    "category": "FRIENDS",
+    "text": "Замок",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-015",
+    "category": "FRIENDS",
+    "text": "Дедлайн",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-016",
+    "category": "FRIENDS",
+    "text": "Онлайн",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-017",
+    "category": "FRIENDS",
+    "text": "Скидка",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-018",
+    "category": "FRIENDS",
+    "text": "Попытка",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-019",
+    "category": "FRIENDS",
+    "text": "Кофе",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-020",
+    "category": "FRIENDS",
+    "text": "Профи",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-021",
+    "category": "FRIENDS",
+    "text": "Мем",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-022",
+    "category": "FRIENDS",
+    "text": "Схема",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-023",
+    "category": "FRIENDS",
+    "text": "Караоке",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-024",
+    "category": "FRIENDS",
+    "text": "Рок",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-025",
+    "category": "FRIENDS",
+    "text": "Сосед",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-026",
+    "category": "FRIENDS",
+    "text": "Самокат",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-027",
+    "category": "FRIENDS",
+    "text": "Пицца",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-028",
+    "category": "FRIENDS",
+    "text": "Спица",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-029",
+    "category": "FRIENDS",
+    "text": "Ремонт",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-030",
+    "category": "FRIENDS",
+    "text": "Горизонт",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-031",
+    "category": "FRIENDS",
+    "text": "Пробка",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-032",
+    "category": "FRIENDS",
+    "text": "Коробка",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-033",
+    "category": "FRIENDS",
+    "text": "Ключи",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-034",
+    "category": "FRIENDS",
+    "text": "Кричи",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-035",
+    "category": "FRIENDS",
+    "text": "Звонок",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-036",
+    "category": "FRIENDS",
+    "text": "Потолок",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-037",
+    "category": "FRIENDS",
+    "text": "Отпуск",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-038",
+    "category": "FRIENDS",
+    "text": "Пропуск",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-039",
+    "category": "FRIENDS",
+    "text": "Пляж",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-040",
+    "category": "FRIENDS",
+    "text": "Мираж",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-041",
+    "category": "FRIENDS",
+    "text": "Баня",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-042",
+    "category": "FRIENDS",
+    "text": "Ваня",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-043",
+    "category": "FRIENDS",
+    "text": "Веник",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-044",
+    "category": "FRIENDS",
+    "text": "Бездельник",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-045",
+    "category": "FRIENDS",
+    "text": "Тренировка",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-046",
+    "category": "FRIENDS",
+    "text": "Сноровка",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-047",
+    "category": "FRIENDS",
+    "text": "Начальник",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-048",
+    "category": "FRIENDS",
+    "text": "Будильник",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-049",
+    "category": "FRIENDS",
+    "text": "Понты",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-050",
+    "category": "FRIENDS",
+    "text": "Мосты",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-051",
+    "category": "FRIENDS",
+    "text": "Храп",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-052",
+    "category": "FRIENDS",
+    "text": "Этап",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-053",
+    "category": "FRIENDS",
+    "text": "Похмелье",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-054",
+    "category": "FRIENDS",
+    "text": "Веселье",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-055",
+    "category": "FRIENDS",
+    "text": "Рассол",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-056",
+    "category": "FRIENDS",
+    "text": "Футбол",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-057",
+    "category": "FRIENDS",
+    "text": "Доширак",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-058",
+    "category": "FRIENDS",
+    "text": "Чудак",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-059",
+    "category": "FRIENDS",
+    "text": "Тёща",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-060",
+    "category": "FRIENDS",
+    "text": "Проще",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-061",
+    "category": "FRIENDS",
+    "text": "Котлета",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-062",
+    "category": "FRIENDS",
+    "text": "Монета",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-063",
+    "category": "FRIENDS",
+    "text": "Пакет",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-064",
+    "category": "FRIENDS",
+    "text": "Секрет",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-065",
+    "category": "FRIENDS",
+    "text": "Рыбалка",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-066",
+    "category": "FRIENDS",
+    "text": "Скакалка",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-067",
+    "category": "FRIENDS",
+    "text": "Гараж",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-068",
+    "category": "FRIENDS",
+    "text": "Кураж",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-069",
+    "category": "FRIENDS",
+    "text": "Качок",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-070",
+    "category": "FRIENDS",
+    "text": "Крючок",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-071",
+    "category": "FRIENDS",
+    "text": "Лайк",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-072",
+    "category": "FRIENDS",
+    "text": "Байк",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-073",
+    "category": "FRIENDS",
+    "text": "Сторис",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-074",
+    "category": "FRIENDS",
+    "text": "Сервис",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-075",
+    "category": "FRIENDS",
+    "text": "Костёр",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-076",
+    "category": "FRIENDS",
+    "text": "Актёр",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-077",
+    "category": "FRIENDS",
+    "text": "Билет",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-078",
+    "category": "FRIENDS",
+    "text": "Привет",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-079",
+    "category": "FRIENDS",
+    "text": "Чат",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-080",
+    "category": "FRIENDS",
+    "text": "Брат",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-081",
+    "category": "FRIENDS",
+    "text": "Компания",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-082",
+    "category": "FRIENDS",
+    "text": "Нельзя",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-083",
+    "category": "FRIENDS",
+    "text": "Салат",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-084",
+    "category": "FRIENDS",
+    "text": "Плакат",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-085",
+    "category": "FRIENDS",
+    "text": "Квартира",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-086",
+    "category": "FRIENDS",
+    "text": "Сатира",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-087",
+    "category": "FRIENDS",
+    "text": "Рубль",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-088",
+    "category": "FRIENDS",
+    "text": "Дубль",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-089",
+    "category": "FRIENDS",
+    "text": "Селфи",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-090",
+    "category": "FRIENDS",
+    "text": "Эльфы",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-091",
+    "category": "FRIENDS",
+    "text": "Офис",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-092",
+    "category": "FRIENDS",
+    "text": "Фокус",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-093",
+    "category": "FRIENDS",
+    "text": "Кредит",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-094",
+    "category": "FRIENDS",
+    "text": "Гранит",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-095",
+    "category": "FRIENDS",
+    "text": "План",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-096",
+    "category": "FRIENDS",
+    "text": "Обман",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-097",
+    "category": "FRIENDS",
+    "text": "Поездка",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-098",
+    "category": "FRIENDS",
+    "text": "Повестка",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-099",
+    "category": "FRIENDS",
+    "text": "Чемодан",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-FRI-100",
+    "category": "FRIENDS",
+    "text": "Ресторан",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-001",
+    "category": "PARTY",
+    "text": "Бит",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-002",
+    "category": "PARTY",
+    "text": "Хит",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-003",
+    "category": "PARTY",
+    "text": "Танцпол",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-004",
+    "category": "PARTY",
+    "text": "Прикол",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-005",
+    "category": "PARTY",
+    "text": "Диджей",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-006",
+    "category": "PARTY",
+    "text": "Свет",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-007",
+    "category": "PARTY",
+    "text": "Клуб",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-008",
+    "category": "PARTY",
+    "text": "Зуб",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-009",
+    "category": "PARTY",
+    "text": "Микрофон",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-010",
+    "category": "PARTY",
+    "text": "Саксофон",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-011",
+    "category": "PARTY",
+    "text": "Неон",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-012",
+    "category": "PARTY",
+    "text": "Миллион",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-013",
+    "category": "PARTY",
+    "text": "Конфетти",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-014",
+    "category": "PARTY",
+    "text": "Лети",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-015",
+    "category": "PARTY",
+    "text": "Диско",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-016",
+    "category": "PARTY",
+    "text": "Блок",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-017",
+    "category": "PARTY",
+    "text": "Шар",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-018",
+    "category": "PARTY",
+    "text": "Угар",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-019",
+    "category": "PARTY",
+    "text": "Маска",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-020",
+    "category": "PARTY",
+    "text": "Пляска",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-021",
+    "category": "PARTY",
+    "text": "Грим",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-022",
+    "category": "PARTY",
+    "text": "Дым",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-023",
+    "category": "PARTY",
+    "text": "Сцена",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-024",
+    "category": "PARTY",
+    "text": "Смена",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-025",
+    "category": "PARTY",
+    "text": "Тост",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-026",
+    "category": "PARTY",
+    "text": "Мост",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-027",
+    "category": "PARTY",
+    "text": "Бокал",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-028",
+    "category": "PARTY",
+    "text": "Вокал",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-029",
+    "category": "PARTY",
+    "text": "Фуршет",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-030",
+    "category": "PARTY",
+    "text": "Куплет",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-031",
+    "category": "PARTY",
+    "text": "Ритм",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-032",
+    "category": "PARTY",
+    "text": "Алгоритм",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-033",
+    "category": "PARTY",
+    "text": "Фристайл",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-034",
+    "category": "PARTY",
+    "text": "Стиль",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-035",
+    "category": "PARTY",
+    "text": "Баттл",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-036",
+    "category": "PARTY",
+    "text": "Паттерн",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-037",
+    "category": "PARTY",
+    "text": "Сальса",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-038",
+    "category": "PARTY",
+    "text": "Пульс",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-039",
+    "category": "PARTY",
+    "text": "Брейк",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-040",
+    "category": "PARTY",
+    "text": "Рейв",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-041",
+    "category": "PARTY",
+    "text": "Косплей",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-042",
+    "category": "PARTY",
+    "text": "Дисплей",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-043",
+    "category": "PARTY",
+    "text": "Корона",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-044",
+    "category": "PARTY",
+    "text": "Ворона",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-045",
+    "category": "PARTY",
+    "text": "Перья",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-046",
+    "category": "PARTY",
+    "text": "Двери",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-047",
+    "category": "PARTY",
+    "text": "Блёстки",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-048",
+    "category": "PARTY",
+    "text": "Подмостки",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-049",
+    "category": "PARTY",
+    "text": "Ремикс",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-050",
+    "category": "PARTY",
+    "text": "Микс",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-051",
+    "category": "PARTY",
+    "text": "Бас",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-052",
+    "category": "PARTY",
+    "text": "Квас",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-053",
+    "category": "PARTY",
+    "text": "Шоу",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-054",
+    "category": "PARTY",
+    "text": "Раунд",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-055",
+    "category": "PARTY",
+    "text": "Вечеринка",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-056",
+    "category": "PARTY",
+    "text": "Пластинка",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-057",
+    "category": "PARTY",
+    "text": "Гирлянда",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-058",
+    "category": "PARTY",
+    "text": "Команда",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-059",
+    "category": "PARTY",
+    "text": "Зал",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-060",
+    "category": "PARTY",
+    "text": "Финал",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-061",
+    "category": "PARTY",
+    "text": "Приз",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-062",
+    "category": "PARTY",
+    "text": "Круиз",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-063",
+    "category": "PARTY",
+    "text": "Кубок",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-064",
+    "category": "PARTY",
+    "text": "Танцор",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-065",
+    "category": "PARTY",
+    "text": "Медаль",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-066",
+    "category": "PARTY",
+    "text": "Педаль",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-067",
+    "category": "PARTY",
+    "text": "Партер",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-068",
+    "category": "PARTY",
+    "text": "Буфет",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-069",
+    "category": "PARTY",
+    "text": "Овации",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-070",
+    "category": "PARTY",
+    "text": "Сенсации",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-071",
+    "category": "PARTY",
+    "text": "Антракт",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-072",
+    "category": "PARTY",
+    "text": "Контакт",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-073",
+    "category": "PARTY",
+    "text": "Шампанское",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-074",
+    "category": "PARTY",
+    "text": "Градус",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-075",
+    "category": "PARTY",
+    "text": "Коктейль",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-076",
+    "category": "PARTY",
+    "text": "Апрель",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-077",
+    "category": "PARTY",
+    "text": "Закуска",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-078",
+    "category": "PARTY",
+    "text": "Тусовка",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-079",
+    "category": "PARTY",
+    "text": "Лимон",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-080",
+    "category": "PARTY",
+    "text": "Чемпион",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-081",
+    "category": "PARTY",
+    "text": "Прожектор",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-082",
+    "category": "PARTY",
+    "text": "Маршрут",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-083",
+    "category": "PARTY",
+    "text": "Фейерверк",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-084",
+    "category": "PARTY",
+    "text": "Тверк",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-085",
+    "category": "PARTY",
+    "text": "Парад",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-086",
+    "category": "PARTY",
+    "text": "Маскарад",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-087",
+    "category": "PARTY",
+    "text": "Дискотека",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-088",
+    "category": "PARTY",
+    "text": "Ипотека",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-089",
+    "category": "PARTY",
+    "text": "Лимбо",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-090",
+    "category": "PARTY",
+    "text": "Зомби",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-091",
+    "category": "PARTY",
+    "text": "Клоун",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-092",
+    "category": "PARTY",
+    "text": "Трон",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-093",
+    "category": "PARTY",
+    "text": "Петарда",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-094",
+    "category": "PARTY",
+    "text": "Бильярд",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-095",
+    "category": "PARTY",
+    "text": "Рулетка",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-096",
+    "category": "PARTY",
+    "text": "Салфетка",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-097",
+    "category": "PARTY",
+    "text": "Заря",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-098",
+    "category": "PARTY",
+    "text": "Короля",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-099",
+    "category": "PARTY",
+    "text": "Взлёт",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-PAR-100",
+    "category": "PARTY",
+    "text": "Полёт",
+    "adultOnly": false
+  },
+  {
+    "id": "RB-ADU-001",
+    "category": "18+",
+    "text": "Флирт",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-002",
+    "category": "18+",
+    "text": "Спирт",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-003",
+    "category": "18+",
+    "text": "Роман",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-004",
+    "category": "18+",
+    "text": "Соблазн",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-005",
+    "category": "18+",
+    "text": "Любовь",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-006",
+    "category": "18+",
+    "text": "Блядство",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-007",
+    "category": "18+",
+    "text": "Страсть",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-008",
+    "category": "18+",
+    "text": "Власть",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-009",
+    "category": "18+",
+    "text": "Ночь",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-010",
+    "category": "18+",
+    "text": "Прочь",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-011",
+    "category": "18+",
+    "text": "Поцелуй",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-012",
+    "category": "18+",
+    "text": "Балуй",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-013",
+    "category": "18+",
+    "text": "Свидание",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-014",
+    "category": "18+",
+    "text": "Признание",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-015",
+    "category": "18+",
+    "text": "Ревность",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-016",
+    "category": "18+",
+    "text": "Верность",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-017",
+    "category": "18+",
+    "text": "Любовник",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-018",
+    "category": "18+",
+    "text": "Виновник",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-019",
+    "category": "18+",
+    "text": "Любовница",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-020",
+    "category": "18+",
+    "text": "Соперница",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-021",
+    "category": "18+",
+    "text": "Курорт",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-022",
+    "category": "18+",
+    "text": "Комфорт",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-023",
+    "category": "18+",
+    "text": "Отель",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-024",
+    "category": "18+",
+    "text": "Постель",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-025",
+    "category": "18+",
+    "text": "Засос",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-026",
+    "category": "18+",
+    "text": "Вопрос",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-027",
+    "category": "18+",
+    "text": "Стриптиз",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-028",
+    "category": "18+",
+    "text": "Каприз",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-029",
+    "category": "18+",
+    "text": "Оргазм",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-030",
+    "category": "18+",
+    "text": "Сарказм",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-031",
+    "category": "18+",
+    "text": "Либидо",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-032",
+    "category": "18+",
+    "text": "Обида",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-033",
+    "category": "18+",
+    "text": "Эротика",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-034",
+    "category": "18+",
+    "text": "Экзотика",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-035",
+    "category": "18+",
+    "text": "Фетиш",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-036",
+    "category": "18+",
+    "text": "Тише",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-037",
+    "category": "18+",
+    "text": "Бюстгальтер",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-038",
+    "category": "18+",
+    "text": "Сиськи",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-039",
+    "category": "18+",
+    "text": "Стринги",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-040",
+    "category": "18+",
+    "text": "Жопа",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-041",
+    "category": "18+",
+    "text": "Бельё",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-042",
+    "category": "18+",
+    "text": "Жильё",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-043",
+    "category": "18+",
+    "text": "Плётка",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-044",
+    "category": "18+",
+    "text": "Решётка",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-045",
+    "category": "18+",
+    "text": "Наручники",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-046",
+    "category": "18+",
+    "text": "Интрига",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-047",
+    "category": "18+",
+    "text": "Повязка",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-048",
+    "category": "18+",
+    "text": "Ласка",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-049",
+    "category": "18+",
+    "text": "Роль",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-050",
+    "category": "18+",
+    "text": "Пароль",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-051",
+    "category": "18+",
+    "text": "Пенис",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-052",
+    "category": "18+",
+    "text": "Полиамория",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-053",
+    "category": "18+",
+    "text": "Клитор",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-054",
+    "category": "18+",
+    "text": "Сексапил",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-055",
+    "category": "18+",
+    "text": "Вибратор",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-056",
+    "category": "18+",
+    "text": "Камасутра",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-057",
+    "category": "18+",
+    "text": "Презерватив",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-058",
+    "category": "18+",
+    "text": "Мотив",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-059",
+    "category": "18+",
+    "text": "Смазка",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-060",
+    "category": "18+",
+    "text": "Дилдо",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-061",
+    "category": "18+",
+    "text": "Соски",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-062",
+    "category": "18+",
+    "text": "Соблазнитель",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-063",
+    "category": "18+",
+    "text": "Анус",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-064",
+    "category": "18+",
+    "text": "Шибари",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-065",
+    "category": "18+",
+    "text": "Табу",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-066",
+    "category": "18+",
+    "text": "Дрочка",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-067",
+    "category": "18+",
+    "text": "Супруг",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-068",
+    "category": "18+",
+    "text": "Соблазнение",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-069",
+    "category": "18+",
+    "text": "Измена",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-070",
+    "category": "18+",
+    "text": "Арена",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-071",
+    "category": "18+",
+    "text": "Адюльтер",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-072",
+    "category": "18+",
+    "text": "БДСМ",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-073",
+    "category": "18+",
+    "text": "Афродизиак",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-074",
+    "category": "18+",
+    "text": "Коньяк",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-075",
+    "category": "18+",
+    "text": "Сутенёр",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-076",
+    "category": "18+",
+    "text": "Шофёр",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-077",
+    "category": "18+",
+    "text": "Куртизанка",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-078",
+    "category": "18+",
+    "text": "Приманка",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-079",
+    "category": "18+",
+    "text": "Пошляк",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-080",
+    "category": "18+",
+    "text": "Френдзона",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-081",
+    "category": "18+",
+    "text": "Шлюха",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-082",
+    "category": "18+",
+    "text": "Супруга",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-083",
+    "category": "18+",
+    "text": "Рогоносец",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-084",
+    "category": "18+",
+    "text": "Свингер",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-085",
+    "category": "18+",
+    "text": "Кобель",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-086",
+    "category": "18+",
+    "text": "Нудист",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-087",
+    "category": "18+",
+    "text": "Импотенция",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-088",
+    "category": "18+",
+    "text": "Тенденция",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-089",
+    "category": "18+",
+    "text": "Госпожа",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-090",
+    "category": "18+",
+    "text": "Дрожь",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-091",
+    "category": "18+",
+    "text": "Ошейник",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-092",
+    "category": "18+",
+    "text": "Разбойник",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-093",
+    "category": "18+",
+    "text": "Холостяк",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-094",
+    "category": "18+",
+    "text": "Оргия",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-095",
+    "category": "18+",
+    "text": "Бодун",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-096",
+    "category": "18+",
+    "text": "Поцелуи",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-097",
+    "category": "18+",
+    "text": "Перегар",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-098",
+    "category": "18+",
+    "text": "Смазливый",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-099",
+    "category": "18+",
+    "text": "Алкаш",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-ADU-100",
+    "category": "18+",
+    "text": "Массаж",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-001",
+    "category": "UNDERGROUND",
+    "text": "Пиздец",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-002",
+    "category": "UNDERGROUND",
+    "text": "Конец",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-003",
+    "category": "UNDERGROUND",
+    "text": "Долбоёб",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-004",
+    "category": "UNDERGROUND",
+    "text": "Сатирик",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-005",
+    "category": "UNDERGROUND",
+    "text": "Мудак",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-006",
+    "category": "UNDERGROUND",
+    "text": "Бардак",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-007",
+    "category": "UNDERGROUND",
+    "text": "Еблан",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-008",
+    "category": "UNDERGROUND",
+    "text": "Капкан",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-009",
+    "category": "UNDERGROUND",
+    "text": "Похуизм",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-010",
+    "category": "UNDERGROUND",
+    "text": "Цинизм",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-011",
+    "category": "UNDERGROUND",
+    "text": "Распиздяй",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-012",
+    "category": "UNDERGROUND",
+    "text": "Сарай",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-013",
+    "category": "UNDERGROUND",
+    "text": "Жополиз",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-014",
+    "category": "UNDERGROUND",
+    "text": "Кризис",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-015",
+    "category": "UNDERGROUND",
+    "text": "Бомж",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-016",
+    "category": "UNDERGROUND",
+    "text": "Нож",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-017",
+    "category": "UNDERGROUND",
+    "text": "Дебош",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-018",
+    "category": "UNDERGROUND",
+    "text": "Палаш",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-019",
+    "category": "UNDERGROUND",
+    "text": "Притон",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-020",
+    "category": "UNDERGROUND",
+    "text": "Бетон",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-021",
+    "category": "UNDERGROUND",
+    "text": "Бордель",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-022",
+    "category": "UNDERGROUND",
+    "text": "Картель",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-023",
+    "category": "UNDERGROUND",
+    "text": "Доза",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-024",
+    "category": "UNDERGROUND",
+    "text": "Угроза",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-025",
+    "category": "UNDERGROUND",
+    "text": "Ломка",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-026",
+    "category": "UNDERGROUND",
+    "text": "Громко",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-027",
+    "category": "UNDERGROUND",
+    "text": "Спайс",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-028",
+    "category": "UNDERGROUND",
+    "text": "Прайс",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-029",
+    "category": "UNDERGROUND",
+    "text": "ЛСД",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-030",
+    "category": "UNDERGROUND",
+    "text": "Везде",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-031",
+    "category": "UNDERGROUND",
+    "text": "Кокаин",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-032",
+    "category": "UNDERGROUND",
+    "text": "Карантин",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-033",
+    "category": "UNDERGROUND",
+    "text": "Шантаж",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-034",
+    "category": "UNDERGROUND",
+    "text": "Саботаж",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-035",
+    "category": "UNDERGROUND",
+    "text": "Коллектор",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-036",
+    "category": "UNDERGROUND",
+    "text": "Директор",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-037",
+    "category": "UNDERGROUND",
+    "text": "Ломбард",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-038",
+    "category": "UNDERGROUND",
+    "text": "Миллиард",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-039",
+    "category": "UNDERGROUND",
+    "text": "Нищета",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-040",
+    "category": "UNDERGROUND",
+    "text": "Суета",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-041",
+    "category": "UNDERGROUND",
+    "text": "Дефицит",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-042",
+    "category": "UNDERGROUND",
+    "text": "Бандит",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-043",
+    "category": "UNDERGROUND",
+    "text": "Взятка",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-044",
+    "category": "UNDERGROUND",
+    "text": "Раскладка",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-045",
+    "category": "UNDERGROUND",
+    "text": "Откат",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-046",
+    "category": "UNDERGROUND",
+    "text": "Депутат",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-047",
+    "category": "UNDERGROUND",
+    "text": "Распил",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-048",
+    "category": "UNDERGROUND",
+    "text": "Дебил",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-049",
+    "category": "UNDERGROUND",
+    "text": "Бюджет",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-050",
+    "category": "UNDERGROUND",
+    "text": "Туалет",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-051",
+    "category": "UNDERGROUND",
+    "text": "Доносы",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-052",
+    "category": "UNDERGROUND",
+    "text": "Вопросы",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-053",
+    "category": "UNDERGROUND",
+    "text": "Коррупция",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-054",
+    "category": "UNDERGROUND",
+    "text": "Революция",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-055",
+    "category": "UNDERGROUND",
+    "text": "Диктатор",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-056",
+    "category": "UNDERGROUND",
+    "text": "Куратор",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-057",
+    "category": "UNDERGROUND",
+    "text": "Казарма",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-058",
+    "category": "UNDERGROUND",
+    "text": "Карма",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-059",
+    "category": "UNDERGROUND",
+    "text": "Дембель",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-060",
+    "category": "UNDERGROUND",
+    "text": "Китель",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-061",
+    "category": "UNDERGROUND",
+    "text": "Рапорт",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-062",
+    "category": "UNDERGROUND",
+    "text": "Паспорт",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-063",
+    "category": "UNDERGROUND",
+    "text": "Сугроб",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-064",
+    "category": "UNDERGROUND",
+    "text": "Озноб",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-065",
+    "category": "UNDERGROUND",
+    "text": "Приказ",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-066",
+    "category": "UNDERGROUND",
+    "text": "Отказ",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-067",
+    "category": "UNDERGROUND",
+    "text": "Труп",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-068",
+    "category": "UNDERGROUND",
+    "text": "Налёт",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-069",
+    "category": "UNDERGROUND",
+    "text": "Мрак",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-070",
+    "category": "UNDERGROUND",
+    "text": "Торг",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-071",
+    "category": "UNDERGROUND",
+    "text": "Крематорий",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-072",
+    "category": "UNDERGROUND",
+    "text": "Санаторий",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-073",
+    "category": "UNDERGROUND",
+    "text": "Поминки",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-074",
+    "category": "UNDERGROUND",
+    "text": "Ботинки",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-075",
+    "category": "UNDERGROUND",
+    "text": "Покойник",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-076",
+    "category": "UNDERGROUND",
+    "text": "Подельник",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-077",
+    "category": "UNDERGROUND",
+    "text": "Завещание",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-078",
+    "category": "UNDERGROUND",
+    "text": "Обещание",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-079",
+    "category": "UNDERGROUND",
+    "text": "Секта",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-080",
+    "category": "UNDERGROUND",
+    "text": "Пентаграмма",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-081",
+    "category": "UNDERGROUND",
+    "text": "Экзорцизм",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-082",
+    "category": "UNDERGROUND",
+    "text": "Атеизм",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-083",
+    "category": "UNDERGROUND",
+    "text": "Апокалипсис",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-084",
+    "category": "UNDERGROUND",
+    "text": "Синопсис",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-085",
+    "category": "UNDERGROUND",
+    "text": "Рай",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-086",
+    "category": "UNDERGROUND",
+    "text": "Грех",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-087",
+    "category": "UNDERGROUND",
+    "text": "Смех",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-088",
+    "category": "UNDERGROUND",
+    "text": "Панк",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-089",
+    "category": "UNDERGROUND",
+    "text": "Танк",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-090",
+    "category": "UNDERGROUND",
+    "text": "Гот",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-091",
+    "category": "UNDERGROUND",
+    "text": "Компот",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-092",
+    "category": "UNDERGROUND",
+    "text": "Ирокез",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-093",
+    "category": "UNDERGROUND",
+    "text": "Протез",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-094",
+    "category": "UNDERGROUND",
+    "text": "Даркнет",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-095",
+    "category": "UNDERGROUND",
+    "text": "Запрет",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-096",
+    "category": "UNDERGROUND",
+    "text": "Бункер",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-097",
+    "category": "UNDERGROUND",
+    "text": "Юнкер",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-098",
+    "category": "UNDERGROUND",
+    "text": "Ядерный",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-099",
+    "category": "UNDERGROUND",
+    "text": "Лицемер",
+    "adultOnly": true
+  },
+  {
+    "id": "RB-UND-100",
+    "category": "UNDERGROUND",
+    "text": "Миллионер",
+    "adultOnly": true
+  }
+]
